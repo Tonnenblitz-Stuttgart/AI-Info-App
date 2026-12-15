@@ -4,6 +4,7 @@ Web-App (PWA) für GitHub Pages. Auf dem iPhone in Safari öffnen → Teilen →
 
 - **Heute**: Schlagzeile, Kurse, Chart, Änderungen, Markt, Abstand zum Hoch, Quellen
 - **Aktien**: Detailseite je Aktie mit Kursverlauf, News und begründeter Tendenz
+- **Entdecken**: Branchen mit frischem positivem Auslöser
 - **Watchlist**: weitere Ticker vorschlagen (öffnet ein GitHub-Issue `Watchlist: +TICKER` bzw. `Watchlist: -TICKER`)
 - **Archiv**: alle früheren Morgenausgaben
 
@@ -38,6 +39,9 @@ Keine Anlageberatung.
 ```
 
 `lage`: 6–8 belegte Fakten der letzten Tage, neueste zuerst; erscheint als „Was gerade passiert“ oben im Tab Heute (leer = ausgeblendet). `tl` beginnt mit „Lage:“, `why` mit „Einschätzung:“.
+
+`branchen` (Tab „Entdecken“): 3–6 Branchen außerhalb der Bestände mit frischem (≤ 14 Tage), belegtem, positivem Auslöser:
+`{"name","datum","ausloeser","was","warum","risiko","staerke":"hoch|mittel|niedrig","beispiele":[{"tk","name"}],"quellen":[{"t","u"}]}`, dazu `branchenStand` (ein Satz). Leer = Hinweis „heute keine“.
 
 `chart` ist optional. Der erste Eintrag in `aktien` mit `chart` erscheint groß auf der Startseite.
 

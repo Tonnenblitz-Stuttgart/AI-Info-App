@@ -12,7 +12,7 @@ main{max-width:760px;margin:0 auto;outline:none}
 .bar .title{flex:1;font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;font-size:22px;padding-left:8px}
 .bar button{font:600 16px "Instrument Sans",sans-serif;background:none;border:0;color:var(--ac);min-height:44px;min-width:44px;padding:0 8px;cursor:pointer}
 .bar .reload{font-size:22px;color:var(--mut)}
-.tabs{position:fixed;bottom:0;left:0;right:0;z-index:10;background:var(--bg);border-top:1px solid var(--ln);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:var(--sb)}
+.tabs{position:fixed;bottom:0;left:0;right:0;z-index:10;background:var(--bg);border-top:1px solid var(--ln);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:var(--sb)}
 .tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;font-size:12px;font-weight:600;color:var(--mut);min-height:56px}
 .tabs a .ic{font-size:19px;line-height:1}
 .tabs a[aria-current=page]{color:var(--ac)}
@@ -59,3 +59,6 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(-
 svg text{font:12px "Instrument Sans",sans-serif}
 @media(min-width:700px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{border-right:1px solid var(--ln)}}
 .lage{padding:12px 0;border-top:1px solid var(--ln)}.lage:first-of-type{border-top:3px solid var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{display:inline-flex;align-items:center;gap:6px;background:var(--card);padding:6px 10px;border-radius:2px;font-size:14px}
+.plus{font:600 13px "Instrument Sans",sans-serif;border:1px solid var(--ac);color:var(--ac);background:none;border-radius:2px;min-height:32px;padding:0 8px;cursor:pointer}
+.sig.hoch{color:var(--up)}.sig.niedrig{color:var(--mut)}

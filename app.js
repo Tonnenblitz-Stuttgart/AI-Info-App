@@ -64,6 +64,7 @@ function vHeute(data = D, archiv = false) {
   ${lage(data)}
   <div class="tiles">${data.aktien.map(tile).join('')}</div>
   ${archiv ? '' : watchKurz()}
+  ${!archiv && (data.branchen || []).length ? `<section><h2>Branchen entdecken</h2>${data.branchen.map(b => `<a class="row" style="padding-left:0;padding-right:0" href="#/entdecken"><div><div class="tk" style="font-size:22px">${esc(b.name)}</div><div class="mut" style="font-size:14px">${esc(b.ausloeser)}</div></div><span class="mut">›</span></a>`).join('')}</section>` : ''}
   <section><h2>Was sich geändert hat</h2><ul class="l">${li(data.changes)}</ul></section>
   <section><h2>Worauf es jetzt ankommt</h2><ul class="l">${li(data.watch)}</ul></section>
   <section><h2>Markt und Umfeld</h2><ul class="l">${li(data.markt)}</ul></section>
@@ -153,12 +154,36 @@ async function vArchiv(tag) {
   charts = [];
   if (!ARCH) { try { ARCH = (await getJSON('data/archiv/index.json')).archiv || []; } catch (e) { ARCH = []; } }
   if (tag) {
-    try { const d = await getJSON(`data/archiv/${tag}.json`); return `<p class="pad mut" style="margin:0;padding-bottom:0">Archiv-Ausgabe vom ${esc(tag.split('-').reverse().join('.'))}</p>` + vHeute(d, true); }
+    try { const d = await getJSON(`data/archiv/${tag}.json`); return `<p class="pad mut" style="margin:0;padding-bottom:0">Archiv-Ausgabe vom ${esc(tag.split('-').reverse().join('.'))}</p>` + vHeute(d, true) + ((d.branchen || []).length ? vBranchen(d) : ''); }
     catch (e) { return `<p class="pad">Diese Ausgabe ist nicht verfügbar.</p>`; }
   }
   const list = [...ARCH].sort().reverse();
   return `<section style="border:0"><h2>Frühere Briefings</h2><p class="why">Jede Morgenausgabe wird hier aufbewahrt.</p></section>` +
     (list.map(t => `<a class="row" href="#/archiv/${esc(t)}"><div class="tk" style="font-size:22px">${esc(new Date(t + 'T12:00:00').toLocaleDateString('de-DE', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'}))}</div><span class="mut">›</span></a>`).join('') || '<p class="pad mut">Noch keine Ausgaben.</p>');
+}
+
+function vBranchen(data = D) {
+  charts = [];
+  const br = data.branchen || [];
+  const lab = {hoch: 'Signal stark', mittel: 'Signal mittel', niedrig: 'Signal schwach'};
+  const have = new Set((WL.aktien || []).map(a => String(a.tk).toUpperCase()).concat(FEST));
+  return `<section style="border:0"><h2>Branchen entdecken</h2><p class="why" style="margin:0">${esc(data.branchenStand || 'Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser. Keine Kaufempfehlung.')}</p></section>` +
+    (br.length ? br.map(b => `<section class="br"><div class="mut" style="font-size:13px;font-weight:600">${esc(b.datum)} · <span class="sig ${esc(b.staerke)}">${esc(lab[b.staerke] || '')}</span></div>
+     <h3 style="margin:4px 0 2px">${esc(b.name)}</h3><p style="font-weight:600;margin:4px 0 10px">${esc(b.ausloeser)}</p>
+     <p style="margin:0 0 8px">${esc(b.was)}</p>
+     <p style="margin:0 0 8px"><b>Warum positiv:</b> ${esc(b.warum)}</p>
+     <p class="why" style="margin:0 0 10px"><b>Risiko:</b> ${esc(b.risiko)}</p>
+     <div class="chips">${(b.beispiele || []).map(e => `<span class="chip"><b>${esc(e.tk)}</b> ${esc(e.name)}${have.has(String(e.tk).toUpperCase()) ? '' : ` <button class="plus" data-add="${esc(e.tk)}" data-nm="${esc(e.name)}" aria-label="${esc(e.tk)} zur Watchlist">+ Watchlist</button>`}</span>`).join('')}</div>
+     <p class="mut" style="font-size:13px;margin:10px 0 0">${(b.quellen || []).map(q => `<a href="${esc(q.u)}" target="_blank" rel="noopener">${esc(q.t)}</a>`).join(' · ')}</p></section>`).join('')
+     : '<p class="pad mut">Heute keine Branche mit frischem, klar positivem Auslöser.</p>');
+}
+function bindBranchen() {
+  document.querySelectorAll('[data-add]').forEach(b => b.addEventListener('click', () => {
+    const tk = b.dataset.add.toUpperCase(), nm = b.dataset.nm;
+    const p = pending().filter(x => x.tk !== tk); p.push({sign: '+', tk, nm}); setPending(p);
+    window.open(issueUrl('+', tk, nm), '_blank', 'noopener');
+    b.replaceWith(Object.assign(document.createElement('span'), {className: 'pill', textContent: 'vorgemerkt'}));
+  }));
 }
 
 /* ---------- Router ---------- */
@@ -168,16 +193,18 @@ async function render() {
   const tab = r === 'aktie' ? 'aktien' : (r || 'heute');
   document.querySelectorAll('.tabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   $('back').hidden = !(r === 'aktie' || (r === 'archiv' && arg));
-  $('title').textContent = {heute: 'KI-Info', aktien: 'Aktien', watchlist: 'Watchlist', archiv: 'Archiv'}[tab] || 'KI-Info';
+  $('title').textContent = {heute: 'KI-Info', aktien: 'Aktien', entdecken: 'Entdecken', watchlist: 'Watchlist', archiv: 'Archiv'}[tab] || 'KI-Info';
   let html;
   if (!D) html = `<p class="pad">Briefing konnte nicht geladen werden. Prüfe die Internetverbindung und tippe oben auf ↻.</p>`;
   else if (r === 'aktie') html = vAktie(decodeURIComponent(arg || '').toUpperCase());
   else if (r === 'aktien') html = vAktien();
   else if (r === 'watchlist') html = vWatchlist();
+  else if (r === 'entdecken') html = vBranchen();
   else if (r === 'archiv') html = await vArchiv(arg);
   else html = vHeute();
   $('view').innerHTML = html;
   if (r === 'watchlist') bindWatchlist();
+  if (r === 'entdecken') bindBranchen();
   requestAnimationFrame(drawCharts);
 }
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
