@@ -61,6 +61,7 @@ function vHeute(data = D, archiv = false) {
   const lead = data.aktien.find(a => a.chart) || {};
   charts = lead.chart ? [['hc', lead.chart.punkte, Object.assign({}, HERO, {ref: lead.chart.ref, refLabel: lead.chart.refLabel})]] : [];
   return `<div class="hero"><div class="stand">${esc(data.datumText || '')} · ${esc(data.stand)}</div><h1>${esc(data.headline)}</h1><p>${esc(data.lead)}</p>${lead.chart ? `<div class="lab">${esc(lead.name)}: ${esc(lead.chart.titel)}</div><svg id="hc" aria-label="Kursverlauf ${esc(lead.name)}"></svg>` : ''}</div>
+  ${lage(data)}
   <div class="tiles">${data.aktien.map(tile).join('')}</div>
   ${archiv ? '' : watchKurz()}
   <section><h2>Was sich geändert hat</h2><ul class="l">${li(data.changes)}</ul></section>
@@ -68,6 +69,11 @@ function vHeute(data = D, archiv = false) {
   <section><h2>Markt und Umfeld</h2><ul class="l">${li(data.markt)}</ul></section>
   <section><h2>Abstand zum Hoch</h2><p class="why">Wie weit jede Aktie unter ihrem 52-Wochen- bzw. Allzeithoch notiert.</p>${bars(data.aktien.concat(data.extra || []).map(e => Object.assign({k: e.tk, name: e.tk}, e)))}</section>
   ${archiv ? '' : quellen()}`;
+}
+function lage(data) {
+  const l = data.lage || [];
+  if (!l.length) return '';
+  return `<section style="border:0"><h2>Was gerade passiert</h2>${l.map(e => `<div class="lage"><div class="mut" style="font-size:13px;font-weight:600">${esc(e.datum)}</div><h3 style="font-size:21px;margin:2px 0 4px">${esc(e.titel)}</h3><p style="margin:0">${esc(e.text)}</p></div>`).join('')}</section>`;
 }
 function watchKurz() {
   const ex = D.extra || [];

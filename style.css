@@ -58,3 +58,4 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(-
 .pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border:1px solid var(--ln);border-radius:20px;color:var(--mut)}
 svg text{font:12px "Instrument Sans",sans-serif}
 @media(min-width:700px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{border-right:1px solid var(--ln)}}
+.lage{padding:12px 0;border-top:1px solid var(--ln)}.lage:first-of-type{border-top:3px solid var(--ink)}

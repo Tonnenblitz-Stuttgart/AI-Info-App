@@ -1,9 +1,9 @@
 {
  "datum": "2026-12-15",
  "datumText": "Dienstag, 15. Dezember 2026",
- "stand": "Stand: 15.12.2026, 10:45 Uhr · Schlusskurse vom 14.12.",
- "headline": "Chip-Ausverkauf trifft Nvidia am härtesten, Anthropic hält sich",
- "lead": "Nvidia schloss auf einem neuen Jahrestief und hat seit Anfang Oktober fast die Hälfte seines Werts verloren. AMD und TSMC werden mitgerissen, obwohl ihre Zahlen stark sind. Anthropic notiert gut 45 % über dem Ausgabepreis, heute endet aber die erste große Haltefrist für Altaktionäre.",
+ "stand": "Stand: 15.12.2026, 12:45 Uhr · Schlusskurse vom 14.12.",
+ "headline": "KI-Ausbau stockt an der Finanzierung, Nvidia unter Ermittlungsdruck",
+ "lead": "Die Nachfrage nach KI-Chips ist da, das Geld für neue Rechenzentren wird knapper und teurer. Nscale stoppt den Bau eines großen Anthropic-Rechenzentrums, die Fed hat die Zinsen erneut erhöht, und Nvidia steckt mitten in Ermittlungen. Das drückt alle Chipwerte, Anthropic hält sich bisher.",
  "aktien": [
   {
    "k": "ANT",
@@ -14,14 +14,14 @@
    "hoch": 126.0,
    "kursZahl": 123,
    "t": "neu",
-   "tl": "Kurzfristig seitwärts bis leicht schwächer, mittelfristig positiv",
+   "tl": "Lage: stabil, Angebotsdruck durch Lockups",
    "pkt": [
-    "Heute (15.12.) dürfen Altaktionäre bis zu 303 Mio. Aktien verkaufen, rund 36 Mrd. $. Weitere Tranchen folgen am 5. und 19. Januar.",
-    "Am Montag trotzdem ein Rekord im Handelsverlauf (fast 129 $) und Schluss ≈ +1 %, also deutlich stärker als der Chipsektor.",
-    "Dario Amodei ist TIMEs Person des Jahres 2026; OpenAI hat am 11.12. mit GPT-6.3 Astra ein neues Modell nachgelegt.",
-    "BMO sieht das Kursziel bei 150 $ (Outperform)."
+    "Schluss ≈ 123 $ (≈ +1 %), +48 % über dem IPO-Preis von 83 $; Rekord im Handel ≈ 129 $.",
+    "Heute dürfen Altaktionäre bis zu 303 Mio. Aktien (≈ 36 Mrd. $) verkaufen, weitere Tranchen am 5. und 19. Januar.",
+    "Nscale stoppt den Bau eines Rechenzentrums, in dem Anthropic bis zu 45 Mrd. $ für Rechenleistung ausgeben wollte.",
+    "OpenAI hat am 11.12. das Modell GPT-6.3 Astra vorgestellt."
    ],
-   "why": "Meine Einschätzung: Die Lockup-Termine bringen bis Ende Januar viel zusätzliches Angebot, das typischerweise drückt. Das Momentum seit dem IPO und die relative Stärke gegenüber Nvidia sprechen aber für Käufer, die Rücksetzer nutzen. Bei einer Bewertung um 1,7 Billionen $ und hohen Rechenkosten ist die Fallhöhe allerdings groß.",
+   "why": "Einschätzung: Die Aktie ist der stärkste der vier Werte und hält sich gegen den Sektor. Gegen sie sprechen konkret das zusätzliche Angebot aus den drei Lockup-Terminen bis 19. Januar und der Baustopp bei Nscale, der Rechenkapazität verzögert. Bis Ende Januar rechne ich eher mit Seitwärtsbewegung als mit neuen Hochs.",
    "chart": {
     "titel": "Seit dem Börsengang, tägliche Schlusskurse",
     "punkte": [
@@ -107,14 +107,14 @@
    "hoch": 243.37,
    "kursZahl": 123.62,
    "t": "neg",
-   "tl": "Kurzfristig eher abwärts, bis die Ermittlungen klarer sind",
+   "tl": "Lage: unter Druck, Ermittlungen offen",
    "pkt": [
-    "Schluss 123,62 $ (−3,1 %), neues Jahrestief, −49 % vom Rekord bei 243,37 $ (6.10.).",
-    "Der verspätet eingereichte Quartalsbericht (10-Q) nennt Ermittlungen von SEC, Justizministerium und Handelsministerium, mögliche hohe Strafen und Schwächen in der Finanzkontrolle.",
-    "Kongress-Anhörungen zu Jensen Huang wegen mutmaßlich nach China umgeleiteter KI-Chips über die Firma Megaspeed.",
-    "Analysten senken Ziele: Citi 190 $, UBS 170 $, Baird 154 $; HSBC stuft auf Halten ab."
+    "Schluss 123,62 $ (−3,1 %), Jahrestief, −49 % vom Rekord 243,37 $ (6.10.).",
+    "Laufende Ermittlungen von SEC, Justiz- und Handelsministerium; Finanzkontrollen laut eigenem Bericht nicht verlässlich.",
+    "Kongress prüft Chip-Lieferungen über Megaspeed nach China; Lutnick-Anhörung am 17.12.",
+    "Kursziele gesenkt: Citi 190 $, UBS 170 $, Baird 154 $; HSBC auf Halten."
    ],
-   "why": "Meine Einschätzung: Das Geschäft selbst wächst weiter stark, der Kursverfall ist ein Governance- und Rechtsrisiko. Charttechnisch ist die Aktie stark überverkauft, eine Gegenbewegung ist jederzeit möglich. Solange aber Strafen, Huangs Zukunft und die Bilanzkontrollen offen sind, ist jede Erholung fragil. Ich sehe die Tendenz für die nächsten Wochen eher abwärts oder seitwärts auf tiefem Niveau.",
+   "why": "Einschätzung: Das Problem ist nicht die Nachfrage, sondern Recht und Bilanzkontrolle. Solange Strafhöhe und Huangs Rolle offen sind, fehlt der Grund für eine nachhaltige Erholung. Abwärtstrend intakt.",
    "chart": {
     "titel": "Monatsschluss 2026",
     "punkte": [
@@ -182,14 +182,14 @@
    "hoch": 658.52,
    "kursZahl": 408.5,
    "t": "neu",
-   "tl": "Seitwärts mit hohen Schwankungen, fundamental gut aufgestellt",
+   "tl": "Lage: mitgerissen, Zahlen stark",
    "pkt": [
-    "Schluss 408,50 $ (−2,8 %), diese Woche −15 %, rund −38 % vom Rekord bei 658,52 $.",
-    "Belastet von Nvidias Turbulenzen, Sorgen um die Finanzierung von KI-Rechenzentren und erwarteten Zinserhöhungen.",
-    "Der US-Handelsbeauftragte nannte vergleichbare AMD-Chips als Kandidaten für schärfere Exportkontrollen.",
-    "Positiv: Q4-Prognose ≈ 17 Mrd. $ Umsatz, Lisa Su erwartet für 2027 über 80 % Wachstum; Analysten fast durchweg auf Kaufen."
+    "Schluss 408,50 $ (−2,8 %), Woche −15 %, −38 % vom Rekord 658,52 $; seit Jahresbeginn ≈ +87 %.",
+    "Q4-Prognose ≈ 17 Mrd. $ Umsatz, für 2027 über 80 % Wachstum angekündigt.",
+    "Greer nennt vergleichbare AMD-Chips als Teil der „Kronjuwelen“, die Exportkontrollen bleiben.",
+    "Schwach: freier Cashflow Q3 nur 554 Mio. $, Lager auf 11,5 Mrd. $ gestiegen."
    ],
-   "why": "Meine Einschätzung: AMD profitiert mittelfristig davon, wenn Kunden wegen Nvidias Problemen breiter einkaufen. Kurzfristig hängt die Aktie aber am Sektor-Sentiment und an der Exportpolitik. Schwacher freier Cashflow und steigende Lagerbestände sind ein Warnsignal. Ich erwarte eine Seitwärtsphase mit großen Ausschlägen.",
+   "why": "Einschätzung: Fällt mit dem Sektor, nicht wegen eigener Probleme. Belastend sind konkret die Zinserhöhungen und die Finanzierungsprobleme bei Rechenzentren. Seitwärts mit großen Ausschlägen.",
    "chart": null
   },
   {
@@ -201,40 +201,63 @@
    "hoch": 487.47,
    "kursZahl": 323.2,
    "t": "pos",
-   "tl": "Mittelfristig aufwärts, kurzfristig im Sog des Sektors",
+   "tl": "Lage: operativ am stärksten",
    "pkt": [
-    "ADR-Schluss 323,20 $ (−2,3 %), rund −34 % vom Hoch bei 487,47 $.",
-    "November-Umsatz 561,9 Mrd. NT$ (≈ 17 Mrd. $): +63,5 % ggü. Vorjahr, −4,3 % ggü. Oktober.",
-    "Q4-Prognose 52,3 bis 54,3 Mrd. $; für 2026 rund +44 % Umsatzwachstum.",
-    "Q4-Zahlen kommen Mitte Januar."
+    "ADR-Schluss 323,20 $ (−2,3 %), −34 % vom Hoch 487,47 $.",
+    "November-Umsatz +63,5 % ggü. Vorjahr, Rekord für einen November.",
+    "Q4-Prognose 52,3–54,3 Mrd. $; Q4-Zahlen Mitte Januar.",
+    "Fertigt für Nvidia, AMD und die KI-Labore, damit weniger abhängig von einem Kunden."
    ],
-   "why": "Meine Einschätzung: TSMC fertigt für alle (Nvidia, AMD, Apple, die KI-Labore) und ist deshalb weniger von einem einzelnen Kunden abhängig. Die Zahlen zeigen, dass die KI-Nachfrage real ist. Der Kursrückgang kommt vor allem aus der Stimmung rund um Nvidia. Von den vier Werten halte ich TSMC aktuell für den robustesten.",
+   "why": "Einschätzung: Die Zahlen zeigen, dass die Chip-Nachfrage real ist. Der Kursrückgang kommt aus der Stimmung im Sektor, nicht aus dem Geschäft. Von den vier Werten am solidesten.",
    "chart": null
   }
  ],
  "changes": [
-  "Nvidia fällt am Montag um 3,1 % auf ein neues Jahrestief; seit Oktober sind rund 2,8 Billionen $ Börsenwert weg.",
-  "Chipwerte breit schwach: Intel, Qualcomm und Texas Instruments je etwa −5 %, der Halbleiter-ETF SOXX über −3 %.",
-  "Anthropic erreicht im Handel ein Rekordhoch nahe 129 $ und schließt leicht im Plus, gegen den Sektor.",
-  "TSMC meldet Rekord-Novemberumsatz (+63,5 %), die Aktie fällt trotzdem mit dem Sektor.",
-  "TIME kürt Dario Amodei (Anthropic) am 10.12. zur Person des Jahres."
+  "Nscale stoppt den Bau des Monarch-Rechenzentrums (u. a. für Anthropic) wegen fehlender Finanzierung.",
+  "Fed erhöht auf 4,00–4,25 % und signalisiert weitere Erhöhungen 2027.",
+  "Nvidia fällt auf ein Jahrestief; seit Oktober rund 2,8 Billionen $ Börsenwert weg.",
+  "Oracle: Auftragsbestand sinkt auf 638 Mrd. $, freier Cashflow −24,4 Mrd. $.",
+  "USA halten an Chip-Exportkontrollen gegen China fest."
  ],
  "watch": [
-  "Heute: Ende der ersten Anthropic-Haltefrist (303 Mio. Aktien). Erste Reaktion im US-Handel ab 15:30 Uhr.",
-  "Nvidia: neue Details zu Ermittlungen, möglichen Strafen oder Huangs Rolle.",
-  "Zinsen: Der Markt rechnet mit weiteren Zinserhöhungen der Fed; das belastet hoch bewertete Wachstumswerte.",
-  "Exportkontrollen: mögliche Verschärfungen für KI-Chips nach China (betrifft Nvidia und AMD).",
-  "Oracle-Zahlen von Montagabend: Hinweise auf die KI-Investitionen großer Rechenzentrumskunden."
+  "Heute: Ende der ersten Anthropic-Haltefrist; Trump-Xi-Treffen in Miami am Abend.",
+  "17.12.: Handelsminister Lutnick sagt zu Nvidia und Megaspeed aus.",
+  "5. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
+  "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: nächste Fed-Sitzung.",
+  "Weitere Baustopps oder Finanzierungsprobleme bei Rechenzentren."
  ],
  "markt": [
-  "S&P 500 ≈ 6.988 Punkte (−1,2 %), Nasdaq ≈ 23.309 (−1,2 %), Dow ≈ −1 %. Vergangene Woche verloren Dow und S&P je über 3 %.",
-  "Rendite 10-jähriger US-Anleihen 4,86 %, leicht unter Freitag (4,90 %).",
-  "Hauptthemen: Zweifel am KI-Handel und an der Finanzierung der Rechenzentren, Zinssorgen und die Nvidia-Ermittlungen.",
-  "Oracle stieg nach Vorlage seiner Zahlen nachbörslich."
+  "S&P 500 ≈ 6.988 (−1,2 %), Nasdaq ≈ 23.309 (−1,2 %). Vergangene Woche S&P −3 %, Nasdaq −2,5 %.",
+  "Leitzins 4,00–4,25 %, Rendite 10-jähriger US-Anleihen 4,86 %.",
+  "Grundlage des Markts: Die KI-Nachfrage ist hoch (TSMC, Oracle-Cloud), aber der Ausbau wird teurer und schwerer zu finanzieren. Genau das preist der Markt gerade ein."
  ],
  "extra": [],
- "disc": "Hinweis: Dies ist keine Anlageberatung und keine Handlungsempfehlung. Die Tendenzen sind meine Einschätzung auf Basis öffentlicher Nachrichten und historischer Kurse; Märkte können jederzeit anders laufen. Einzelne Zahlen stammen aus Nachrichtenseiten und können leicht von offiziellen Schlusskursen abweichen.",
+ "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
+  {
+   "t": "TechCrunch: Nscale-Rechenzentrum für Anthropic gestoppt",
+   "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  },
+  {
+   "t": "InvestmentNews: Fed erhöht im Dezember",
+   "u": "https://www.investmentnews.com/equities/fed-delivers-rate-hike-as-advisors-face-prospect-of-another-in-2027/269398"
+  },
+  {
+   "t": "The Next Web: Huang vor dem Kongress",
+   "u": "https://thenextweb.com/news/huang-house-intelligence-briefing-nvidia-board-subpoenas"
+  },
+  {
+   "t": "Crypto Briefing: Greer zu Exportkontrollen",
+   "u": "https://cryptobriefing.com/greer-chip-controls-china-ai-talks-stall/"
+  },
+  {
+   "t": "investingLive: Oracle-Zahlen",
+   "u": "https://investinglive.com/stocks/oracle-s-ai-cloud-tops-10-billion-a-quarter-but-its-backlog-slips-to-638-billion/"
+  },
+  {
+   "t": "Yahoo Finance: Oracle, Investitionen und Cashflow",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-14-215750560.html"
+  },
   {
    "t": "Yahoo Finance: Nvidia auf Jahrestief",
    "u": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html"
@@ -266,30 +289,48 @@
   {
    "t": "Dealroom: Anthropic-IPO und TIME",
    "u": "https://dealroom.co/news/180851-anthropic-s-record-81-3b-ipo-lands-ceo-amodei-time-s-top-honour/"
+  }
+ ],
+ "lage": [
+  {
+   "datum": "9.–10.12.",
+   "titel": "Baustopp: Nscale-Rechenzentrum für Anthropic",
+   "text": "Nscale fährt die Arbeiten am Monarch-Campus in West Virginia (geplant 8 GW, erste Stufe 1,38 GW, rund ein Drittel davon für Anthropic) herunter, weil die Finanzierung fehlt. Neue Mittel erhofft sich Nscale erst im 1. Quartal 2027, der eigene Börsengang ist auf 2027 verschoben."
   },
   {
-   "t": "Piq Markets: Anthropic vor Lockup-Ende",
-   "u": "https://piqmarkets.com/story/anthropic-falls-3-2-in-overnight-trading-before-december-15-lockup-expiry"
+   "datum": "9.12.",
+   "titel": "Fed erhöht auf 4,00–4,25 %",
+   "text": "Zweite Zinserhöhung 2026, einstimmig. Laut Projektionen erwarten 9 von 18 Notenbankern zwei weitere Erhöhungen 2027, 8 sogar drei. Teureres Geld trifft vor allem kreditfinanzierte Rechenzentren. Nächste Sitzung: 26.–27. Januar."
   },
   {
-   "t": "Atlas: Anthropic Kurshistorie",
-   "u": "https://www.atlasbig.com/companies/anthropic/stock-price"
+   "datum": "9.12.",
+   "titel": "Nvidia: verspäteter Quartalsbericht",
+   "text": "Nvidia meldet Ermittlungen von SEC, Justiz- und Handelsministerium, mögliche hohe Strafen und dass die internen Finanzkontrollen „nicht mehr verlässlich“ sind. Außerdem warnt Nvidia, dass Neocloud-Partner Probleme bei Kapital, Grundstücken und Strom bekommen können."
   },
   {
-   "t": "Bay Area Brief: Chip-Ausverkauf in fünf Zahlen",
-   "u": "https://thebayareabrief.com/articles/stock-market-dec-14-2026-sp-500-nasdaq-fall-nvidia-intel-chip-selloff-bitcoin-10-year-yield-explained"
+   "datum": "3.–11.12.",
+   "titel": "Jensen Huang vor dem Kongress",
+   "text": "Drei Auftritte in rund einer Woche, zuletzt eine geheime Anhörung im Geheimdienstausschuss des Repräsentantenhauses. Thema: mutmaßlich über die Firma Megaspeed nach China umgeleitete KI-Chips. Senatoren erwägen, Nvidias Aufsichtsrat vorzuladen. Handelsminister Lutnick sagt am 17.12. aus."
   },
   {
-   "t": "StatMuse: Nvidia Monatskurse 2026",
-   "u": "https://www.statmuse.com/money/ask/nvidia-monthly-closing-price-2026"
+   "datum": "13.12.",
+   "titel": "Exportkontrollen bleiben",
+   "text": "Der US-Handelsbeauftragte Greer sagt, die Chip-Exportkontrollen gegen China bleiben und könnten verschärft werden. China droht mit Gegenmaßnahmen, etwa bei Seltenen Erden. Heute Abend (15.12.) treffen sich Trump und Xi in Miami, KI-Chips sollen dort kein Hauptthema sein."
   },
   {
-   "t": "StatMuse: AMD Kurs",
-   "u": "https://www.statmuse.com/money/ask/amd-stock-price-2026"
+   "datum": "14.12.",
+   "titel": "Oracle: viel Wachstum, schrumpfender Auftragsbestand",
+   "text": "Cloud-Infrastruktur +146 % auf 10 Mrd. $, neue Verträge mit Alphabet und Meta über 42 Mrd. $. Der Auftragsbestand sank aber von 664 auf 638 Mrd. $, der freie Cashflow war mit −24,4 Mrd. $ negativ. Oracle hält an 90–95 Mrd. $ Investitionen im Geschäftsjahr fest."
   },
   {
-   "t": "StatMuse: TSM Kurs",
-   "u": "https://www.statmuse.com/money/ask/tsm-stock-price-2026"
+   "datum": "10.12.",
+   "titel": "TSMC: Rekord-November",
+   "text": "Umsatz 561,9 Mrd. NT$ (≈ 17 Mrd. $), +63,5 % ggü. Vorjahr, −4,3 % ggü. Oktober. Die Auslieferungen von KI-Chips laufen also weiter auf Hochtouren."
+  },
+  {
+   "datum": "14.12.",
+   "titel": "Börse: Chipwerte erneut schwach",
+   "text": "S&P 500 und Nasdaq je −1,2 %, Halbleiter-ETF SOXX über −3 %. Nvidia schließt auf Jahrestief, Anthropic erreicht im Handel ein Rekordhoch (≈ 129 $) und schließt ≈ +1 %. Heute endet die erste Anthropic-Haltefrist (303 Mio. Aktien)."
   }
  ]
 }

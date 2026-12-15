@@ -24,6 +24,7 @@ Keine Anlageberatung.
 {
  "datum": "2026-12-15", "datumText": "Dienstag, 15. Dezember 2026",
  "stand": "Stand: … · Schlusskurse vom …", "headline": "…", "lead": "…",
+ "lage": [{"datum": "9.–10.12.", "titel": "…", "text": "belegter Fakt …"}],
  "aktien": [{
    "k": "NVDA", "name": "Nvidia", "kurs": "123,62 $", "kursZahl": 123.62, "ch": -3.1,
    "s": "Kurzinfo", "hoch": 243.37,
@@ -35,6 +36,8 @@ Keine Anlageberatung.
  "quellen": [{"t": "Titel", "u": "https://…"}]
 }
 ```
+
+`lage`: 6–8 belegte Fakten der letzten Tage, neueste zuerst; erscheint als „Was gerade passiert“ oben im Tab Heute (leer = ausgeblendet). `tl` beginnt mit „Lage:“, `why` mit „Einschätzung:“.
 
 `chart` ist optional. Der erste Eintrag in `aktien` mit `chart` erscheint groß auf der Startseite.
 
