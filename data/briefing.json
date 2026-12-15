@@ -1,0 +1,295 @@
+{
+ "datum": "2026-12-15",
+ "datumText": "Dienstag, 15. Dezember 2026",
+ "stand": "Stand: 15.12.2026, 10:45 Uhr · Schlusskurse vom 14.12.",
+ "headline": "Chip-Ausverkauf trifft Nvidia am härtesten, Anthropic hält sich",
+ "lead": "Nvidia schloss auf einem neuen Jahrestief und hat seit Anfang Oktober fast die Hälfte seines Werts verloren. AMD und TSMC werden mitgerissen, obwohl ihre Zahlen stark sind. Anthropic notiert gut 45 % über dem Ausgabepreis, heute endet aber die erste große Haltefrist für Altaktionäre.",
+ "aktien": [
+  {
+   "k": "ANT",
+   "name": "Anthropic",
+   "kurs": "≈ 123 $",
+   "ch": 1.0,
+   "s": "+48 % seit IPO (83 $)",
+   "hoch": 126.0,
+   "kursZahl": 123,
+   "t": "neu",
+   "tl": "Kurzfristig seitwärts bis leicht schwächer, mittelfristig positiv",
+   "pkt": [
+    "Heute (15.12.) dürfen Altaktionäre bis zu 303 Mio. Aktien verkaufen, rund 36 Mrd. $. Weitere Tranchen folgen am 5. und 19. Januar.",
+    "Am Montag trotzdem ein Rekord im Handelsverlauf (fast 129 $) und Schluss ≈ +1 %, also deutlich stärker als der Chipsektor.",
+    "Dario Amodei ist TIMEs Person des Jahres 2026; OpenAI hat am 11.12. mit GPT-6.3 Astra ein neues Modell nachgelegt.",
+    "BMO sieht das Kursziel bei 150 $ (Outperform)."
+   ],
+   "why": "Meine Einschätzung: Die Lockup-Termine bringen bis Ende Januar viel zusätzliches Angebot, das typischerweise drückt. Das Momentum seit dem IPO und die relative Stärke gegenüber Nvidia sprechen aber für Käufer, die Rücksetzer nutzen. Bei einer Bewertung um 1,7 Billionen $ und hohen Rechenkosten ist die Fallhöhe allerdings groß.",
+   "chart": {
+    "titel": "Seit dem Börsengang, tägliche Schlusskurse",
+    "punkte": [
+     [
+      "19.11.",
+      97.17
+     ],
+     [
+      "20.11.",
+      88.91
+     ],
+     [
+      "23.11.",
+      87.64
+     ],
+     [
+      "24.11.",
+      81.91
+     ],
+     [
+      "25.11.",
+      82.79
+     ],
+     [
+      "27.11.",
+      91.88
+     ],
+     [
+      "30.11.",
+      106.45
+     ],
+     [
+      "1.12.",
+      110.76
+     ],
+     [
+      "2.12.",
+      111.78
+     ],
+     [
+      "3.12.",
+      121.04
+     ],
+     [
+      "4.12.",
+      126.0
+     ],
+     [
+      "7.12.",
+      115.68
+     ],
+     [
+      "8.12.",
+      116.8
+     ],
+     [
+      "9.12.",
+      118.47
+     ],
+     [
+      "10.12.",
+      116.2
+     ],
+     [
+      "11.12.",
+      121.64
+     ],
+     [
+      "14.12.",
+      123
+     ]
+    ],
+    "ref": 83,
+    "refLabel": "IPO 83 $"
+   }
+  },
+  {
+   "k": "NVDA",
+   "name": "Nvidia",
+   "kurs": "123,62 $",
+   "ch": -3.1,
+   "s": "Jahrestief, −34 % seit Jahresbeginn",
+   "hoch": 243.37,
+   "kursZahl": 123.62,
+   "t": "neg",
+   "tl": "Kurzfristig eher abwärts, bis die Ermittlungen klarer sind",
+   "pkt": [
+    "Schluss 123,62 $ (−3,1 %), neues Jahrestief, −49 % vom Rekord bei 243,37 $ (6.10.).",
+    "Der verspätet eingereichte Quartalsbericht (10-Q) nennt Ermittlungen von SEC, Justizministerium und Handelsministerium, mögliche hohe Strafen und Schwächen in der Finanzkontrolle.",
+    "Kongress-Anhörungen zu Jensen Huang wegen mutmaßlich nach China umgeleiteter KI-Chips über die Firma Megaspeed.",
+    "Analysten senken Ziele: Citi 190 $, UBS 170 $, Baird 154 $; HSBC stuft auf Halten ab."
+   ],
+   "why": "Meine Einschätzung: Das Geschäft selbst wächst weiter stark, der Kursverfall ist ein Governance- und Rechtsrisiko. Charttechnisch ist die Aktie stark überverkauft, eine Gegenbewegung ist jederzeit möglich. Solange aber Strafen, Huangs Zukunft und die Bilanzkontrollen offen sind, ist jede Erholung fragil. Ich sehe die Tendenz für die nächsten Wochen eher abwärts oder seitwärts auf tiefem Niveau.",
+   "chart": {
+    "titel": "Monatsschluss 2026",
+    "punkte": [
+     [
+      "Dez 25",
+      186.5
+     ],
+     [
+      "Jan",
+      190.38
+     ],
+     [
+      "Feb",
+      176.49
+     ],
+     [
+      "Mär",
+      173.72
+     ],
+     [
+      "Apr",
+      198.8
+     ],
+     [
+      "Mai",
+      210.32
+     ],
+     [
+      "Jun",
+      199.55
+     ],
+     [
+      "Jul",
+      200.21
+     ],
+     [
+      "Aug",
+      220.18
+     ],
+     [
+      "Sep",
+      228.02
+     ],
+     [
+      "Okt",
+      204.31
+     ],
+     [
+      "Nov",
+      152.31
+     ],
+     [
+      "14.12.",
+      123.62
+     ]
+    ]
+   }
+  },
+  {
+   "k": "AMD",
+   "name": "AMD",
+   "kurs": "408,50 $",
+   "ch": -2.8,
+   "s": "Woche −15 %, Jahr ≈ +87 %",
+   "hoch": 658.52,
+   "kursZahl": 408.5,
+   "t": "neu",
+   "tl": "Seitwärts mit hohen Schwankungen, fundamental gut aufgestellt",
+   "pkt": [
+    "Schluss 408,50 $ (−2,8 %), diese Woche −15 %, rund −38 % vom Rekord bei 658,52 $.",
+    "Belastet von Nvidias Turbulenzen, Sorgen um die Finanzierung von KI-Rechenzentren und erwarteten Zinserhöhungen.",
+    "Der US-Handelsbeauftragte nannte vergleichbare AMD-Chips als Kandidaten für schärfere Exportkontrollen.",
+    "Positiv: Q4-Prognose ≈ 17 Mrd. $ Umsatz, Lisa Su erwartet für 2027 über 80 % Wachstum; Analysten fast durchweg auf Kaufen."
+   ],
+   "why": "Meine Einschätzung: AMD profitiert mittelfristig davon, wenn Kunden wegen Nvidias Problemen breiter einkaufen. Kurzfristig hängt die Aktie aber am Sektor-Sentiment und an der Exportpolitik. Schwacher freier Cashflow und steigende Lagerbestände sind ein Warnsignal. Ich erwarte eine Seitwärtsphase mit großen Ausschlägen.",
+   "chart": null
+  },
+  {
+   "k": "TSM",
+   "name": "TSMC (ADR)",
+   "kurs": "323,20 $",
+   "ch": -2.3,
+   "s": "Nov.-Umsatz +63,5 % ggü. Vorjahr",
+   "hoch": 487.47,
+   "kursZahl": 323.2,
+   "t": "pos",
+   "tl": "Mittelfristig aufwärts, kurzfristig im Sog des Sektors",
+   "pkt": [
+    "ADR-Schluss 323,20 $ (−2,3 %), rund −34 % vom Hoch bei 487,47 $.",
+    "November-Umsatz 561,9 Mrd. NT$ (≈ 17 Mrd. $): +63,5 % ggü. Vorjahr, −4,3 % ggü. Oktober.",
+    "Q4-Prognose 52,3 bis 54,3 Mrd. $; für 2026 rund +44 % Umsatzwachstum.",
+    "Q4-Zahlen kommen Mitte Januar."
+   ],
+   "why": "Meine Einschätzung: TSMC fertigt für alle (Nvidia, AMD, Apple, die KI-Labore) und ist deshalb weniger von einem einzelnen Kunden abhängig. Die Zahlen zeigen, dass die KI-Nachfrage real ist. Der Kursrückgang kommt vor allem aus der Stimmung rund um Nvidia. Von den vier Werten halte ich TSMC aktuell für den robustesten.",
+   "chart": null
+  }
+ ],
+ "changes": [
+  "Nvidia fällt am Montag um 3,1 % auf ein neues Jahrestief; seit Oktober sind rund 2,8 Billionen $ Börsenwert weg.",
+  "Chipwerte breit schwach: Intel, Qualcomm und Texas Instruments je etwa −5 %, der Halbleiter-ETF SOXX über −3 %.",
+  "Anthropic erreicht im Handel ein Rekordhoch nahe 129 $ und schließt leicht im Plus, gegen den Sektor.",
+  "TSMC meldet Rekord-Novemberumsatz (+63,5 %), die Aktie fällt trotzdem mit dem Sektor.",
+  "TIME kürt Dario Amodei (Anthropic) am 10.12. zur Person des Jahres."
+ ],
+ "watch": [
+  "Heute: Ende der ersten Anthropic-Haltefrist (303 Mio. Aktien). Erste Reaktion im US-Handel ab 15:30 Uhr.",
+  "Nvidia: neue Details zu Ermittlungen, möglichen Strafen oder Huangs Rolle.",
+  "Zinsen: Der Markt rechnet mit weiteren Zinserhöhungen der Fed; das belastet hoch bewertete Wachstumswerte.",
+  "Exportkontrollen: mögliche Verschärfungen für KI-Chips nach China (betrifft Nvidia und AMD).",
+  "Oracle-Zahlen von Montagabend: Hinweise auf die KI-Investitionen großer Rechenzentrumskunden."
+ ],
+ "markt": [
+  "S&P 500 ≈ 6.988 Punkte (−1,2 %), Nasdaq ≈ 23.309 (−1,2 %), Dow ≈ −1 %. Vergangene Woche verloren Dow und S&P je über 3 %.",
+  "Rendite 10-jähriger US-Anleihen 4,86 %, leicht unter Freitag (4,90 %).",
+  "Hauptthemen: Zweifel am KI-Handel und an der Finanzierung der Rechenzentren, Zinssorgen und die Nvidia-Ermittlungen.",
+  "Oracle stieg nach Vorlage seiner Zahlen nachbörslich."
+ ],
+ "extra": [],
+ "disc": "Hinweis: Dies ist keine Anlageberatung und keine Handlungsempfehlung. Die Tendenzen sind meine Einschätzung auf Basis öffentlicher Nachrichten und historischer Kurse; Märkte können jederzeit anders laufen. Einzelne Zahlen stammen aus Nachrichtenseiten und können leicht von offiziellen Schlusskursen abweichen.",
+ "quellen": [
+  {
+   "t": "Yahoo Finance: Nvidia auf Jahrestief",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html"
+  },
+  {
+   "t": "Yahoo Finance: Marktbericht 14.12.",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html"
+  },
+  {
+   "t": "Investing.com: Nvidia 52-Wochen-Tief",
+   "u": "https://www.investing.com/news/company-news/nvidia-stock-hits-52week-low-at-12446-usd-93CH-5082266"
+  },
+  {
+   "t": "24/7 Wall St.: AMD −16 % in einer Woche",
+   "u": "https://247wallst.com/investing/2026/12/14/amd-is-down-16-this-week-but-still-up-nearly-88-this-year-is-the-pullback-a-buying-opportunity/"
+  },
+  {
+   "t": "BigGo Finance: TSMC November-Umsatz",
+   "u": "https://finance.biggo.com/news/09dcf93c-f6c5-4e12-ab91-e43048cd0515"
+  },
+  {
+   "t": "TSMC: November 2026 Revenue Report",
+   "u": "https://pr.tsmc.com/english/news/3361"
+  },
+  {
+   "t": "Stockanalysis: TSM Kursdaten",
+   "u": "https://stockanalysis.com/stocks/tsm/"
+  },
+  {
+   "t": "Dealroom: Anthropic-IPO und TIME",
+   "u": "https://dealroom.co/news/180851-anthropic-s-record-81-3b-ipo-lands-ceo-amodei-time-s-top-honour/"
+  },
+  {
+   "t": "Piq Markets: Anthropic vor Lockup-Ende",
+   "u": "https://piqmarkets.com/story/anthropic-falls-3-2-in-overnight-trading-before-december-15-lockup-expiry"
+  },
+  {
+   "t": "Atlas: Anthropic Kurshistorie",
+   "u": "https://www.atlasbig.com/companies/anthropic/stock-price"
+  },
+  {
+   "t": "Bay Area Brief: Chip-Ausverkauf in fünf Zahlen",
+   "u": "https://thebayareabrief.com/articles/stock-market-dec-14-2026-sp-500-nasdaq-fall-nvidia-intel-chip-selloff-bitcoin-10-year-yield-explained"
+  },
+  {
+   "t": "StatMuse: Nvidia Monatskurse 2026",
+   "u": "https://www.statmuse.com/money/ask/nvidia-monthly-closing-price-2026"
+  },
+  {
+   "t": "StatMuse: AMD Kurs",
+   "u": "https://www.statmuse.com/money/ask/amd-stock-price-2026"
+  },
+  {
+   "t": "StatMuse: TSM Kurs",
+   "u": "https://www.statmuse.com/money/ask/tsm-stock-price-2026"
+  }
+ ]
+}
