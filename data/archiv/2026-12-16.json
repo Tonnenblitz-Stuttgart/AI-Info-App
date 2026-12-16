@@ -1,0 +1,509 @@
+{
+ "datum": "2026-12-16",
+ "datumText": "Mittwoch, 16. Dezember 2026",
+ "stand": "Stand: 16.12.2026, 8:05 Uhr · Schlusskurse vom 15.12.",
+ "headline": "Nvidia stoppt China-Lieferungen, Anthropic auf Rekord",
+ "lead": "Nvidia hat laut Reuters Lieferungen von KI-Chips nach China ausgesetzt und fällt auf den tiefsten Stand seit Mai 2025. Anthropic hat die erste Haltefrist ohne Ausverkauf überstanden und schließt auf Rekordhoch. Höhere Erzeugerpreise und Zinssorgen drücken den Gesamtmarkt, der Dow liegt für 2026 jetzt im Minus.",
+ "aktien": [
+  {
+   "k": "ANT",
+   "name": "Anthropic",
+   "kurs": "129,22 $",
+   "ch": 4.9,
+   "s": "Rekordhoch, +56 % seit IPO (83 $)",
+   "hoch": 129.22,
+   "kursZahl": 129.22,
+   "t": "pos",
+   "tl": "Lage: Rekordhoch, erste Haltefrist ohne Ausverkauf",
+   "pkt": [
+    "Schluss 129,22 $ (+4,9 %), Rekord; im Handel 131,84 $.",
+    "Lockup-Tag ohne Verkaufsdruck: Volumen 169 Mio. Aktien, unter dem Schnitt von 234 Mio.",
+    "Aufnahme in den Nasdaq-100 am 21.12.; JPMorgan schätzt ≈ 12,7 Mrd. $ Indexkäufe.",
+    "37 von 41 Analysten auf Kaufen, mittleres Kursziel ≈ 147 $. Nächste Lockups: 5.1. (303 Mio.), 19.1. (353 Mio.)."
+   ],
+   "why": "Einschätzung: Die größte Sorge, ein Ausverkauf zum Lockup-Ende, ist nicht eingetreten, und die Nasdaq-100-Aufnahme am 21.12. bringt feste Nachfrage. Bis dahin spricht mehr für weiter steigende Kurse; das nächste Risiko ist die Tranche am 5. Januar.",
+   "chart": {
+    "titel": "Seit dem Börsengang, tägliche Schlusskurse",
+    "punkte": [
+     [
+      "19.11.",
+      97.17
+     ],
+     [
+      "20.11.",
+      88.91
+     ],
+     [
+      "23.11.",
+      87.64
+     ],
+     [
+      "24.11.",
+      81.91
+     ],
+     [
+      "25.11.",
+      82.79
+     ],
+     [
+      "27.11.",
+      91.88
+     ],
+     [
+      "30.11.",
+      106.45
+     ],
+     [
+      "1.12.",
+      110.76
+     ],
+     [
+      "2.12.",
+      111.78
+     ],
+     [
+      "3.12.",
+      121.04
+     ],
+     [
+      "4.12.",
+      126.0
+     ],
+     [
+      "7.12.",
+      115.68
+     ],
+     [
+      "8.12.",
+      116.8
+     ],
+     [
+      "9.12.",
+      118.47
+     ],
+     [
+      "10.12.",
+      116.2
+     ],
+     [
+      "11.12.",
+      121.64
+     ],
+     [
+      "14.12.",
+      123
+     ],
+     [
+      "15.12.",
+      129.22
+     ]
+    ],
+    "ref": 83,
+    "refLabel": "IPO 83 $"
+   }
+  },
+  {
+   "k": "NVDA",
+   "name": "Nvidia",
+   "kurs": "119,18 $",
+   "ch": -3.6,
+   "s": "Tiefster Stand seit Mai 2025",
+   "hoch": 243.37,
+   "kursZahl": 119.18,
+   "t": "neg",
+   "tl": "Lage: neues Tief, China-Lieferstopp",
+   "pkt": [
+    "Schluss 119,18 $ (−3,6 %), −51 % vom Rekord 243,37 $ (6.10.).",
+    "Laut Reuters Lieferstopp mehrerer KI-Chips nach China, auch regelkonformer Modelle.",
+    "Ermittlungen von SEC, Justiz- und Handelsministerium laufen; Finanzkontrollen laut eigenem Bericht nicht verlässlich.",
+    "17.12.: Handelsminister Lutnick sagt im Kongress zu Megaspeed aus."
+   ],
+   "why": "Einschätzung: Der China-Lieferstopp kostet Umsatz, und die rechtlichen Fragen sind weiter offen. Trumps Aussage zu „mehr Chips“ ist ohne Details noch keine Entlastung. Abwärtstrend intakt.",
+   "chart": {
+    "titel": "Monatsschluss 2026",
+    "punkte": [
+     [
+      "Dez 25",
+      186.5
+     ],
+     [
+      "Jan",
+      190.38
+     ],
+     [
+      "Feb",
+      176.49
+     ],
+     [
+      "Mär",
+      173.72
+     ],
+     [
+      "Apr",
+      198.8
+     ],
+     [
+      "Mai",
+      210.32
+     ],
+     [
+      "Jun",
+      199.55
+     ],
+     [
+      "Jul",
+      200.21
+     ],
+     [
+      "Aug",
+      220.18
+     ],
+     [
+      "Sep",
+      228.02
+     ],
+     [
+      "Okt",
+      204.31
+     ],
+     [
+      "Nov",
+      152.31
+     ],
+     [
+      "15.12.",
+      119.18
+     ]
+    ]
+   }
+  },
+  {
+   "k": "AMD",
+   "name": "AMD",
+   "kurs": "415,79 $",
+   "ch": 1.8,
+   "s": "Gegen den Sektor im Plus",
+   "hoch": 658.52,
+   "kursZahl": 415.79,
+   "t": "neu",
+   "tl": "Lage: stabilisiert sich, gegen Nvidia im Plus",
+   "pkt": [
+    "Schluss 415,79 $ (+1,8 %), während Nvidia 3,6 % verlor; −37 % vom Rekord 658,52 $.",
+    "Q4-Prognose ≈ 17 Mrd. $ Umsatz, für 2027 über 80 % Wachstum angekündigt.",
+    "Profitiert, wenn Kunden wegen Nvidias Problemen breiter einkaufen.",
+    "Schwach: freier Cashflow Q3 nur 554 Mio. $, Lager 11,5 Mrd. $."
+   ],
+   "why": "Einschätzung: AMD löst sich erstmals von Nvidia nach unten ab, das ist ein gutes Zeichen. Gegen einen klaren Anstieg sprechen die Zinserhöhungen und die Finanzierungsprobleme bei Rechenzentren. Seitwärts mit leichtem Aufwärtsdruck.",
+   "chart": null
+  },
+  {
+   "k": "TSM",
+   "name": "TSMC (ADR)",
+   "kurs": "≈ 318 $",
+   "ch": -1.7,
+   "s": "Taiwan-Börse −926 Punkte",
+   "hoch": 487.47,
+   "kursZahl": 318.0,
+   "t": "pos",
+   "tl": "Lage: operativ stark, Kurs folgt Nvidia",
+   "pkt": [
+    "ADR ≈ 318 $ (≈ −1,7 %), −35 % vom Hoch 487,47 $; in Taiwan schloss TSMC bei NT$ 2.000.",
+    "Belastet vom Nvidia-Lieferstopp nach China, TSMC fertigt Nvidias Chips.",
+    "Marktanteil Auftragsfertigung laut TrendForce im 3. Quartal 74 % (vorher 72,5 %).",
+    "November-Umsatz +63,5 % ggü. Vorjahr; Q4-Zahlen Mitte Januar."
+   ],
+   "why": "Einschätzung: Das Geschäft wächst stark und der Marktanteil steigt; der Kurs fällt nur mit der Stimmung um Nvidia. Von den vier Werten fundamental am solidesten, kurzfristig aber an Nvidia gekoppelt.",
+   "chart": null
+  }
+ ],
+ "changes": [
+  "Nvidia setzt laut Reuters Chip-Lieferungen nach China aus und fällt auf 119 $.",
+  "Anthropic übersteht die erste Haltefrist und schließt auf Rekord (129,22 $).",
+  "Trump sagt Xi laut chinesischem Protokoll „mehr Chips“ zu, ohne Details.",
+  "Erzeugerpreise höher als erhofft, Dow verliert sein Jahresplus.",
+  "Cloudflare meldet 8,6-Mrd.-$-Vertrag mit einem US-KI-Labor."
+ ],
+ "watch": [
+  "17.12.: Handelsminister Lutnick sagt zu Nvidia und Megaspeed aus.",
+  "21.12.: Anthropic wird in den Nasdaq-100 aufgenommen.",
+  "5.1. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
+  "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: nächste Fed-Sitzung.",
+  "US-Bestätigung oder Details zu Trumps Chip-Aussage gegenüber Xi."
+ ],
+ "markt": [
+  "S&P 500 ≈ 6.894 (−1,3 %), Nasdaq ≈ 23.106 (−0,9 %), Dow 47.714 (−1,6 %, damit 2026 im Minus).",
+  "Leitzins 4,00–4,25 %, Rendite 10-jähriger US-Anleihen 4,86 %; Kern-Erzeugerpreise +4,9 % ggü. Vorjahr.",
+  "Goldman Sachs: Rezessionswahrscheinlichkeit 20 %. BofA-Umfrage: 56 % der Fondsmanager erwarten, dass ein großer KI-Investor binnen sechs Monaten seine Ausgaben kürzt.",
+  "Grundlage: Die KI-Nachfrage ist belegt hoch (TSMC, Oracle, Cloudflare), Finanzierung und Zinsen sind der Engpass."
+ ],
+ "extra": [],
+ "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
+ "quellen": [
+  {
+   "t": "Motley Fool: Marktbericht 15.12., Nvidia, AMD",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
+  },
+  {
+   "t": "Chip Dispatch: Nvidia und China-Lieferstopp",
+   "u": "https://chipdispatch.com/articles/nvidia-slides-3-59-to-119-18-as-china-export-fears-deepen"
+  },
+  {
+   "t": "Chip Dispatch: Trump zu Xi über Chips",
+   "u": "https://chipdispatch.com/articles/trump-tells-xi-us-open-to-exporting-more-chips-to-china"
+  },
+  {
+   "t": "BigGo Finance: Anthropic-Lockup ohne Ausverkauf",
+   "u": "https://finance.biggo.com/news/5f7b89dd-9f78-48bb-bfbb-4216daa7e9ca"
+  },
+  {
+   "t": "News Beep: Dow, Inflation, Anthropic",
+   "u": "https://www.newsbeep.com/848809/"
+  },
+  {
+   "t": "GuruFocus: TSMC und Taiwan-Börse",
+   "u": "https://www.gurufocus.com/news/9257564/tsmc-stocks-fall-121-as-nvidia-china-shipment-report-hits-taiwan-chip-shares"
+  },
+  {
+   "t": "MarketBeat: TSM −1,7 %",
+   "u": "https://www.marketbeat.com/instant-alerts/price-taiwan-semiconductor-manufacturing-nyse-tsm-stock-falls-17-whats-next-2026-12-15/"
+  },
+  {
+   "t": "The Next Web: Cloudflare-Vertrag",
+   "u": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+  },
+  {
+   "t": "investingLive: Oracle-Zahlen",
+   "u": "https://investinglive.com/stocks/oracle-s-ai-cloud-tops-10-billion-a-quarter-but-its-backlog-slips-to-638-billion/"
+  },
+  {
+   "t": "TechCrunch: Nscale-Baustopp",
+   "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  },
+  {
+   "t": "InvestmentNews: Fed-Erhöhung",
+   "u": "https://www.investmentnews.com/equities/fed-delivers-rate-hike-as-advisors-face-prospect-of-another-in-2027/269398"
+  }
+ ],
+ "lage": [
+  {
+   "datum": "15.12.",
+   "titel": "Nvidia stoppt Lieferungen nach China",
+   "text": "Laut Reuters hat Nvidia die Auslieferung mehrerer KI-Chips an chinesische Kunden ausgesetzt, auch von Modellen, die die US-Exportregeln erfüllen. Hintergrund sind die Ermittlungen zu über Megaspeed umgeleiteten Chips und Forderungen im Kongress nach schärferen Kontrollen. Nvidia schloss bei 119,18 $ (−3,6 %), dem tiefsten Stand seit Mai 2025."
+  },
+  {
+   "datum": "15.12.",
+   "titel": "Trump und Xi: „mehr Chips“ für China",
+   "text": "Beim Abendessen in Miami sagte Trump laut chinesischem Protokoll (Xinhua, 16.12.), die USA seien bereit, mehr Chips nach China zu exportieren; beide Seiten vereinbarten Zusammenarbeit im Chipsektor. Konkrete Chips, Lizenzen oder Regeln nennt das Protokoll nicht, eine US-Bestätigung fehlt bisher."
+  },
+  {
+   "datum": "15.12.",
+   "titel": "Anthropic: Haltefrist ohne Ausverkauf",
+   "text": "Am Tag, an dem bis zu 303 Mio. Aktien frei wurden, stieg Anthropic um 4,9 % auf das Rekordhoch von 129,22 $ (im Handel 131,84 $). Das Volumen lag mit 169 Mio. Aktien unter dem Schnitt. Am 21.12. kommt die Aktie in den Nasdaq-100; JPMorgan schätzt rund 12,7 Mrd. $ Käufe von Indexfonds."
+  },
+  {
+   "datum": "15.12.",
+   "titel": "Inflation bleibt hoch, Dow verliert Jahresplus",
+   "text": "Die Erzeugerpreise ohne Energie und Nahrung stiegen im November um 0,4 % zum Vormonat und 4,9 % zum Vorjahr. Der Dow fiel um 1,6 % auf 47.714 Punkte und liegt damit für 2026 im Minus; S&P 500 −1,3 %, Nasdaq −0,9 %. Goldman Sachs hebt die Rezessionswahrscheinlichkeit für die USA auf 20 %."
+  },
+  {
+   "datum": "14.12.",
+   "titel": "Cloudflare: 8,6-Mrd.-Vertrag mit KI-Labor",
+   "text": "Cloudflare liefert sieben Jahre lang CPU-Rechenleistung für KI-Agenten an ein nicht genanntes US-KI-Labor (7,9 Mrd. $ plus über 750 Mio. $ Cloud-Dienste). Die nötigen 2,3 Mrd. $ Investitionen zahlt Cloudflare aus eigener Kasse, ohne neue Schulden."
+  },
+  {
+   "datum": "14.–15.12.",
+   "titel": "Oracle: Zahlen über Erwartung, Aktie ≈ +10 %",
+   "text": "Cloud-Infrastruktur +146 % auf 10 Mrd. $, neue Verträge mit Alphabet und Meta über 42 Mrd. $. Gleichzeitig sank der Auftragsbestand von 664 auf 638 Mrd. $ und der freie Cashflow lag bei −24,4 Mrd. $. Die Aktie stieg am 15.12. um rund 10 %."
+  },
+  {
+   "datum": "9.–10.12.",
+   "titel": "Baustopp: Nscale-Rechenzentrum für Anthropic",
+   "text": "Nscale fährt die Arbeiten am Monarch-Campus in West Virginia (geplant 8 GW, erste Stufe 1,38 GW, rund ein Drittel für Anthropic) mangels Finanzierung herunter. Neue Mittel erst im 1. Quartal 2027, der eigene Börsengang ist auf 2027 verschoben."
+  },
+  {
+   "datum": "9.12.",
+   "titel": "Fed erhöht auf 4,00–4,25 %",
+   "text": "Zweite Zinserhöhung 2026, einstimmig. 9 von 18 Notenbankern erwarten zwei weitere Erhöhungen 2027, 8 sogar drei. Teureres Geld trifft kreditfinanzierte Rechenzentren direkt. Nächste Sitzung: 26.–27. Januar."
+  }
+ ],
+ "branchenStand": "Stand 16.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchen": [
+  {
+   "name": "Cybersicherheit",
+   "datum": "11.12.",
+   "ausloeser": "Trump unterzeichnet Sicherheits-Memorandum NSPM-19 gegen KI-gestützte Cyberangriffe",
+   "was": "Bundesbehörden müssen ihre ans Internet angebundenen Systeme erfassen, Risiken bewerten, veraltete Technik ersetzen und KI zur Abwehr einsetzen. Betreiber kritischer Infrastruktur sollen Ersatzpläne für alte IT- und Steuerungstechnik oder Zero-Trust-Architektur erstellen.",
+   "warum": "Das ist ein staatlicher Auftrag zum Aufrüsten, nicht nur eine Absichtserklärung. Am selben Tag meldete Accenture, dass nur 10 % der großen Firmen ihre KI-Werkzeuge ausreichend absichern. Gen Digital stieg am 14.12. nachbörslich um 4,4 %, Palo Alto und Fortinet leicht.",
+   "risiko": "Im Memorandum stehen keine festen Budgets. Viele Cyberwerte sind hoch bewertet und hängen am allgemeinen Tech-Sentiment.",
+   "staerke": "hoch",
+   "beispiele": [
+    {
+     "tk": "CRWD",
+     "name": "CrowdStrike"
+    },
+    {
+     "tk": "PANW",
+     "name": "Palo Alto Networks"
+    },
+    {
+     "tk": "FTNT",
+     "name": "Fortinet"
+    },
+    {
+     "tk": "ZS",
+     "name": "Zscaler"
+    },
+    {
+     "tk": "GEN",
+     "name": "Gen Digital"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Cybersecurity Dive: Trump-Memorandum",
+     "u": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
+    },
+    {
+     "t": "Federal News Network",
+     "u": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
+    }
+   ]
+  },
+  {
+   "name": "Airlines und Reisen",
+   "datum": "11.12.",
+   "ausloeser": "Ölpreis fällt auf den tiefsten Stand seit August, Hoffnung auf Ende der Iran-Kämpfe",
+   "was": "WTI fiel an einem Tag um rund 6 % auf ≈ 77 $ je Barrel; Anfang November lag er noch über 100 $. Das US-Repräsentantenhaus stimmte dafür, die Kämpfe gegen Iran ohne Zustimmung des Kongresses zu beenden, und in Israel wurde der Premierminister abgesetzt.",
+   "warum": "Kerosin ist für Airlines einer der größten Kostenblöcke. Sinkt der Ölpreis dauerhaft, steigen die Margen direkt. United schloss +11 %, Delta und Southwest je ≈ +7 bis 8 %, Kreuzfahrtwerte ≈ +3 %.",
+   "risiko": "Hängt stark an der Geopolitik. Flammt der Konflikt wieder auf, dreht der Effekt schnell. Ölwerte fielen im Gegenzug deutlich.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "UAL",
+     "name": "United Airlines"
+    },
+    {
+     "tk": "DAL",
+     "name": "Delta"
+    },
+    {
+     "tk": "LUV",
+     "name": "Southwest"
+    },
+    {
+     "tk": "LHA",
+     "name": "Lufthansa (Xetra)"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Yahoo Finance: Marktbericht 11.12.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
+    }
+   ]
+  },
+  {
+   "name": "Strom- und Notstromtechnik für Rechenzentren",
+   "datum": "14.12.",
+   "ausloeser": "Generac: Auftragsbestand im Rechenzentrums-Geschäft fast verdreifacht",
+   "was": "Generac meldet ≈ 4,5 Mrd. $ Auftragsbestand für Rechenzentren und hat einen Liefervertrag mit Amazon (AWS) über bis zu 8 Mrd. $ (seit September, erste ≈ 2,4 Mrd. $ in 2027/28). Die Aktie stieg am 14.12. nachbörslich ≈ 4 %. Diskutiert werden zudem Abgaben für US-Konzerne, die Rechenzentren im Ausland bauen.",
+   "warum": "Egal welcher Chiphersteller gewinnt: Jedes neue Rechenzentrum braucht Stromversorgung, Notstrom und Kühlung. Diese Zulieferer profitieren breiter als einzelne Chipwerte.",
+   "risiko": "Gegenbeispiel diese Woche: Nscale stoppt den Bau eines Rechenzentrums wegen fehlender Finanzierung. Stockt der Ausbau, trifft es auch diese Zulieferer. Quelle zu den Zahlen vom 14.12. ist ein ungeprüfter Finanzdienst.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "GNRC",
+     "name": "Generac"
+    },
+    {
+     "tk": "VRT",
+     "name": "Vertiv"
+    },
+    {
+     "tk": "ETN",
+     "name": "Eaton"
+    },
+    {
+     "tk": "ENR",
+     "name": "Siemens Energy (Xetra)"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "DCD: Generac-Amazon-Vertrag",
+     "u": "https://datacenterdynamics.com/en/news/generac-signs-8bn-back-up-generator-deal-with-amazon"
+    },
+    {
+     "t": "Finexus: Generac 14.12.",
+     "u": "https://api.finexus.net/api/news/earnings/138135/html"
+    }
+   ]
+  },
+  {
+   "name": "Biotech",
+   "datum": "17. und 27.12.",
+   "ausloeser": "Branchen-ETF XBI +13 % in zwei Wochen, wichtige FDA-Entscheidungen stehen an",
+   "was": "Der Biotech-ETF XBI stieg vom 17.11. bis 2.12. von 145,29 $ auf 164,29 $ (+13,1 %, seit Jahresbeginn +34,7 %). Am 17.12. entscheidet die FDA über Corcepts Mittel Relacorilant (Cushing-Syndrom), am 27.12. über Praxis' Relutrigine (Epilepsie). Diese Woche läuft der große Hämatologie-Kongress ASH.",
+   "warum": "Biotech läuft weitgehend unabhängig vom KI-Handel. Zulassungen können einzelne Werte stark bewegen, und große Pharmakonzerne kaufen gern zu.",
+   "risiko": "FDA-Entscheidungen sind Ja-oder-Nein-Ereignisse mit großen Kurssprüngen in beide Richtungen. Steigende Zinsen belasten forschungsintensive Firmen ohne Gewinn.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "XBI",
+     "name": "SPDR S&P Biotech ETF"
+    },
+    {
+     "tk": "CORT",
+     "name": "Corcept"
+    },
+    {
+     "tk": "PRAX",
+     "name": "Praxis Precision"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "FinScans: Biotech-ETF +13 %",
+     "u": "https://finscans.com/news/2026/12/03/biotech-etf-rallies-13-as-december-medical-meetings-and-fda"
+    }
+   ]
+  },
+  {
+   "name": "Rüstung (Europa)",
+   "datum": "9. bis 11.12.",
+   "ausloeser": "Aufrüstung geht von Budgets zu unterschriebenen Verträgen über",
+   "was": "Großbritannien vergibt einen 10-Jahres-Wartungsvertrag für den Eurofighter Typhoon über 3,85 Mrd. £ an BAE Systems (11.12.). Österreich beschließt längeren Wehrdienst ab 2027 und erhöht den Verteidigungsetat 2027 um 8,1 %. Saab erhält einen US-Auftrag bis 291,7 Mio. $.",
+   "warum": "Konkrete Langfristverträge machen Umsätze über Jahre planbar. Europäische Rüstungsaktien sind seit dem Herbst schwächer, das senkt den Einstiegspreis.",
+   "risiko": "Eine Waffenruhe oder Friedensgespräche können die Branche kurzfristig drücken. Bloomberg schreibt am 10.12., der Rally fehle ein neuer Impuls.",
+   "staerke": "niedrig",
+   "beispiele": [
+    {
+     "tk": "RHM",
+     "name": "Rheinmetall (Xetra)"
+    },
+    {
+     "tk": "BA.",
+     "name": "BAE Systems (London)"
+    },
+    {
+     "tk": "SAAB-B",
+     "name": "Saab (Stockholm)"
+    },
+    {
+     "tk": "HAG",
+     "name": "Hensoldt (Xetra)"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Newzino: Verteidigung 7.–13.12.",
+     "u": "https://newzino.com/story/what-changed-in-world-defence-this-week-7-december-13-december-2026-c42dd7"
+    },
+    {
+     "t": "Bloomberg: Europas Rüstungswerte",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-10/europe-s-faltering-defense-stocks-rally-needs-a-new-year-spark"
+    }
+   ]
+  }
+ ]
+}
