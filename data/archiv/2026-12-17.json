@@ -1,0 +1,546 @@
+{
+ "datum": "2026-12-17",
+ "datumText": "Donnerstag, 17. Dezember 2026",
+ "stand": "Stand: 17.12.2026, 8:05 Uhr · Schlusskurse vom 16.12.",
+ "headline": "Chipwerte erholen sich auf China-Hoffnung, Anthropic mit drittem Rekord",
+ "lead": "Nach Chinas Darstellung des Trump-Xi-Treffens, die USA wollten mehr Chips exportieren, stiegen AMD um 9,3 %, TSMC um rund 5 % und Nvidia um 3,4 %; eine US-Bestätigung fehlt. Laut Financial Times verhandeln Nvidia und Anthropic über einen kreditfinanzierten Chipkauf von rund 17 Mrd. $. Finanzierung, Zinsen und die Nvidia-Ermittlungen bleiben die belegten Bremsen.",
+ "aktien": [
+  {
+   "k": "ANT",
+   "name": "Anthropic",
+   "kurs": "131,40 $",
+   "ch": 1.7,
+   "s": "Rekordhoch, +58 % seit IPO (83 $)",
+   "hoch": 131.4,
+   "kursZahl": 131.4,
+   "t": "pos",
+   "tl": "Lage: Rekordserie, Nasdaq-100 am 21.12.",
+   "pkt": [
+    "Schluss 131,40 $ (+1,7 %), dritter Rekordschluss in Folge.",
+    "Laut FT Gespräche mit Nvidia über einen Chipkauf von ≈ 17 Mrd. $, kreditfinanziert.",
+    "Aufnahme in den Nasdaq-100 am 21.12.; JPMorgan schätzt ≈ 12,7 Mrd. $ Indexkäufe.",
+    "Nächste Lockups: 5.1. (303 Mio. Aktien) und 19.1. (353 Mio.)."
+   ],
+   "why": "Einschätzung: Lockup-Ende ohne Ausverkauf, drei Rekorde in Folge und feste Indexnachfrage am 21.12. sprechen für weiter steigende Kurse bis dahin. Das nächste konkrete Risiko ist die Tranche am 5. Januar.",
+   "chart": {
+    "titel": "Seit dem Börsengang, tägliche Schlusskurse",
+    "punkte": [
+     [
+      "19.11.",
+      97.17
+     ],
+     [
+      "20.11.",
+      88.91
+     ],
+     [
+      "23.11.",
+      87.64
+     ],
+     [
+      "24.11.",
+      81.91
+     ],
+     [
+      "25.11.",
+      82.79
+     ],
+     [
+      "27.11.",
+      91.88
+     ],
+     [
+      "30.11.",
+      106.45
+     ],
+     [
+      "1.12.",
+      110.76
+     ],
+     [
+      "2.12.",
+      111.78
+     ],
+     [
+      "3.12.",
+      121.04
+     ],
+     [
+      "4.12.",
+      126.0
+     ],
+     [
+      "7.12.",
+      115.68
+     ],
+     [
+      "8.12.",
+      116.8
+     ],
+     [
+      "9.12.",
+      118.47
+     ],
+     [
+      "10.12.",
+      116.2
+     ],
+     [
+      "11.12.",
+      121.64
+     ],
+     [
+      "14.12.",
+      123
+     ],
+     [
+      "15.12.",
+      129.22
+     ],
+     [
+      "16.12.",
+      131.4
+     ]
+    ],
+    "ref": 83,
+    "refLabel": "IPO 83 $"
+   }
+  },
+  {
+   "k": "NVDA",
+   "name": "Nvidia",
+   "kurs": "123,28 $",
+   "ch": 3.4,
+   "s": "Erholung vom Tief (119,18 $)",
+   "hoch": 243.37,
+   "kursZahl": 123.28,
+   "t": "neg",
+   "tl": "Lage: Erholung vom Tief, Kernprobleme offen",
+   "pkt": [
+    "Schluss 123,28 $ (+3,4 %) nach dem Tief von 119,18 $; −49 % vom Rekord 243,37 $.",
+    "Auslöser: Chinas Darstellung, Trump wolle mehr Chips exportieren; unbestätigt.",
+    "Laut FT Gespräche über ≈ 17 Mrd. $ Chipverkauf an Anthropic mit Restwertgarantie bis 25 %.",
+    "Heute (17.12.) sagt Handelsminister Lutnick zu Megaspeed aus."
+   ],
+   "why": "Einschätzung: Die Erholung beruht auf einer unbestätigten Aussage aus Peking, die Ermittlungen und der China-Lieferstopp bestehen weiter. Solange das so bleibt, ist der Abwärtstrend nicht gebrochen.",
+   "chart": {
+    "titel": "Monatsschluss 2026",
+    "punkte": [
+     [
+      "Dez 25",
+      186.5
+     ],
+     [
+      "Jan",
+      190.38
+     ],
+     [
+      "Feb",
+      176.49
+     ],
+     [
+      "Mär",
+      173.72
+     ],
+     [
+      "Apr",
+      198.8
+     ],
+     [
+      "Mai",
+      210.32
+     ],
+     [
+      "Jun",
+      199.55
+     ],
+     [
+      "Jul",
+      200.21
+     ],
+     [
+      "Aug",
+      220.18
+     ],
+     [
+      "Sep",
+      228.02
+     ],
+     [
+      "Okt",
+      204.31
+     ],
+     [
+      "Nov",
+      152.31
+     ],
+     [
+      "16.12.",
+      123.28
+     ]
+    ]
+   }
+  },
+  {
+   "k": "AMD",
+   "name": "AMD",
+   "kurs": "454,45 $",
+   "ch": 9.3,
+   "s": "Stärkster Tag seit Wochen",
+   "hoch": 658.52,
+   "kursZahl": 454.45,
+   "t": "pos",
+   "tl": "Lage: kräftige Erholung, China-Hoffnung",
+   "pkt": [
+    "Schluss 454,45 $ (+9,3 %); −31 % vom Rekord 658,52 $.",
+    "China ist einer der größten Märkte von AMD; Chinas Darstellung des Trump-Xi-Treffens trieb die Aktie.",
+    "Schon am 15.12. im Plus, als Nvidia fiel (+1,8 %).",
+    "Q4-Prognose ≈ 17 Mrd. $ Umsatz, 2027 über 80 % Wachstum angekündigt."
+   ],
+   "why": "Einschätzung: AMD hat sich in zwei Tagen klar von Nvidia abgesetzt und profitiert von deren Problemen. Die China-Hoffnung ist unbestätigt, das eigene Wachstum aber belegt. Richtung aufwärts, mit Rückschlagrisiko, falls Washington widerspricht.",
+   "chart": null
+  },
+  {
+   "k": "TSM",
+   "name": "TSMC (ADR)",
+   "kurs": "≈ 333 $",
+   "ch": 5.0,
+   "s": "Texas-Campus, Goldman-Ziel 700 $",
+   "hoch": 487.47,
+   "kursZahl": 333.0,
+   "t": "pos",
+   "tl": "Lage: operativ stark, neuer US-Standort",
+   "pkt": [
+    "ADR ≈ 333 $ (≈ +5 %) nach 317,41 $; −32 % vom Hoch 487,47 $.",
+    "Neuer Chip-Campus in Texas über 22,6 Mrd. $ (2 nm), Steuerabkommen noch offen.",
+    "Goldman Sachs: Kursziel 700 $ (vorher 660 $), Kaufen.",
+    "Marktanteil Auftragsfertigung im 3. Quartal 74 %; Q4-Zahlen Mitte Januar."
+   ],
+   "why": "Einschätzung: Wachstum, steigender Marktanteil und der US-Ausbau sind belegt, der Kursrückstand kommt aus der Nvidia-Stimmung. Von den vier Werten fundamental am solidesten, Richtung aufwärts.",
+   "chart": null
+  }
+ ],
+ "changes": [
+  "Chipwerte erholen sich: AMD +9,3 %, Nvidia +3,4 %, TSMC ≈ +5 %.",
+  "FT: Nvidia und Anthropic verhandeln über ≈ 17 Mrd. $ Chipkauf.",
+  "TSMC wählt Texas für 22,6-Mrd.-$-Campus; Goldman-Ziel 700 $.",
+  "Apple und Micron: 8,5 Mrd. $ für Speicherchips aus den USA.",
+  "Anthropic schließt erneut auf Rekord (131,40 $)."
+ ],
+ "watch": [
+  "Heute (17.12.): Lutnick sagt zu Nvidia und Megaspeed aus; Micron-Zahlen nach Börsenschluss.",
+  "21.12.: Anthropic wird in den Nasdaq-100 aufgenommen.",
+  "5.1. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
+  "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: nächste Fed-Sitzung.",
+  "US-Bestätigung oder Dementi zu Trumps Chip-Aussage gegenüber Xi."
+ ],
+ "markt": [
+  "S&P 500 6.974 (+1,2 %), Nasdaq 23.449 (+1,5 %), Dow 47.916 (+0,4 %). VIX 23,8.",
+  "Leitzins 4,00–4,25 %, Rendite 10-jähriger US-Anleihen 4,90 %; Öl (Brent) 86,18 $ (+3,6 %).",
+  "Einzelhandel November flach, Hausbauer-Stimmung auf 15-Jahres-Tief, Kern-Erzeugerpreise +4,9 %.",
+  "Grundlage: KI-Nachfrage belegt hoch (TSMC, Micron, Oracle), Finanzierung und Zinsen bleiben der Engpass; die Erholung vom 16.12. stützt sich auf eine unbestätigte China-Aussage."
+ ],
+ "extra": [],
+ "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
+ "quellen": [
+  {
+   "t": "Motley Fool: Marktbericht 16.12.",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+  },
+  {
+   "t": "Crypto Briefing: AMD +9,3 %",
+   "u": "https://cryptobriefing.com/amd-jumps-chipmakers-rally-us-china-trade/"
+  },
+  {
+   "t": "FX Leaders: Nvidia-Anthropic-Deal (laut FT)",
+   "u": "https://www.fxleaders.com/news/2026/12/16/nvidia-eyes-17-billion-anthropic-deal-as-buyers-defend-critical-nvda-support/"
+  },
+  {
+   "t": "FinanceFeeds: TSMC Texas und Goldman-Ziel",
+   "u": "https://financefeeds.com/tsmc-stock-gains-3-65-as-texas-campus-and-goldman-target-draw-attention/"
+  },
+  {
+   "t": "MarketBeat: TSM +5 %",
+   "u": "https://www.marketbeat.com/instant-alerts/price-taiwan-semiconductor-manufacturing-nyse-tsm-shares-up-51-still-a-buy-2026-12-16/"
+  },
+  {
+   "t": "Eurasia Business News: Börsenschluss 16.12.",
+   "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+  },
+  {
+   "t": "Yahoo Finance: Micron, Apple, Einzelhandel",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+  },
+  {
+   "t": "BigGo Finance: Anthropic und Model 7",
+   "u": "https://finance.biggo.com/news/065f8be6-9bc3-41ff-83ab-72db49d426f8"
+  },
+  {
+   "t": "Chip Dispatch: Nvidia und China-Lieferstopp",
+   "u": "https://chipdispatch.com/articles/nvidia-slides-3-59-to-119-18-as-china-export-fears-deepen"
+  },
+  {
+   "t": "Dealroom: Nvidia vermietet Server, Neocloud-Finanzierung",
+   "u": "https://dealroom.co/news/info-1uftl1m-nvidia-shift-to-renting-out-chips-could-ease-neoclouds-credit-crisis/"
+  },
+  {
+   "t": "TechCrunch: Nscale-Baustopp",
+   "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  }
+ ],
+ "lage": [
+  {
+   "datum": "16.12.",
+   "titel": "Chipwerte erholen sich nach Trump-Xi-Treffen",
+   "text": "Nachdem China verbreitet hatte, Trump sei bereit, „mehr Chips“ zu exportieren, stiegen die Chipwerte deutlich: AMD +9,3 % auf 454,45 $, Micron +7,9 %, Nvidia +3,4 % auf 123,28 $. Eine Bestätigung des Weißen Hauses oder konkrete Details gibt es weiterhin nicht."
+  },
+  {
+   "datum": "16.12.",
+   "titel": "Nvidia und Anthropic verhandeln über 17 Mrd. $",
+   "text": "Laut Financial Times sprechen Nvidia und Anthropic über einen Chipkauf von rund 17 Mrd. $. Finanzieren sollen ihn vor allem Kreditgeber wie Apollo, Blackstone und Goldman Sachs, Nvidia würde bis zu 25 % des Restwerts der Chips garantieren. Der Deal ist nicht abgeschlossen."
+  },
+  {
+   "datum": "15.–16.12.",
+   "titel": "TSMC: 22,6-Mrd.-$-Campus in Texas",
+   "text": "Texas meldet, dass TSMC einen Standort in Brazos County für einen Chip-Campus über 22,6 Mrd. $ (2 nm und kleiner, ≈ 2.100 Jobs) gewählt hat; Steuerabkommen stehen noch aus. Goldman Sachs hebt das Kursziel für die ADR auf 700 $. Die Aktie stieg im Handel um rund 5 %."
+  },
+  {
+   "datum": "16.12.",
+   "titel": "Apple und Micron: 8,5 Mrd. $ für US-Speicherchips",
+   "text": "Apple und Micron erweitern ihre Partnerschaft, unter anderem mit 8,5 Mrd. $ für neue Speicherchip-Fertigung in den USA (Werk in Virginia). Micron legt heute nach Börsenschluss Quartalszahlen vor."
+  },
+  {
+   "datum": "16.12.",
+   "titel": "Anthropic: neues Rekordhoch",
+   "text": "Die Aktie schloss bei 131,40 $ (+1,7 %), dem dritten Rekord in Folge. Reuters berichtet von einem internen Modell („Model 7“), das deutlich besser abschneidet als im August getestete Modelle; veröffentlicht ist es nicht. Am 21.12. folgt die Aufnahme in den Nasdaq-100."
+  },
+  {
+   "datum": "15.12.",
+   "titel": "Nvidia stoppt Lieferungen nach China",
+   "text": "Laut Reuters setzte Nvidia die Auslieferung mehrerer KI-Chips an chinesische Kunden aus, auch regelkonformer Modelle. Hintergrund sind die Megaspeed-Ermittlungen. Nvidia fiel an dem Tag auf 119,18 $, den tiefsten Stand seit Mai 2025."
+  },
+  {
+   "datum": "15.–16.12.",
+   "titel": "Konjunktur: Inflation hoch, Konsum flach",
+   "text": "Kern-Erzeugerpreise +4,9 % zum Vorjahr; Einzelhandelsumsätze im November unverändert bei 748,7 Mrd. $ (ohne Autos und Benzin +0,7 %). Rendite 10-jähriger US-Anleihen steigt auf 4,90 %, Stimmung der Hausbauer auf 15-Jahres-Tief."
+  },
+  {
+   "datum": "9.–10.12.",
+   "titel": "Finanzierung bleibt der Engpass",
+   "text": "Nscale hat den Bau des Monarch-Rechenzentrums für Anthropic mangels Geld gestoppt; Blackstone und Coatue haben laut The Information eine Finanzierung für Lambda abgelehnt. Nvidia will KI-Server an regionale Cloud-Anbieter künftig vermieten statt verkaufen."
+  }
+ ],
+ "branchenStand": "Stand 17.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchen": [
+  {
+   "name": "Cybersicherheit",
+   "datum": "11.12.",
+   "ausloeser": "Trump unterzeichnet Sicherheits-Memorandum NSPM-19 gegen KI-gestützte Cyberangriffe",
+   "was": "Bundesbehörden müssen ihre ans Internet angebundenen Systeme erfassen, Risiken bewerten, veraltete Technik ersetzen und KI zur Abwehr einsetzen. Betreiber kritischer Infrastruktur sollen Ersatzpläne für alte IT- und Steuerungstechnik oder Zero-Trust-Architektur erstellen.",
+   "warum": "Das ist ein staatlicher Auftrag zum Aufrüsten, nicht nur eine Absichtserklärung. Am selben Tag meldete Accenture, dass nur 10 % der großen Firmen ihre KI-Werkzeuge ausreichend absichern. Gen Digital stieg am 14.12. nachbörslich um 4,4 %, Palo Alto und Fortinet leicht.",
+   "risiko": "Im Memorandum stehen keine festen Budgets. Viele Cyberwerte sind hoch bewertet und hängen am allgemeinen Tech-Sentiment.",
+   "staerke": "hoch",
+   "beispiele": [
+    {
+     "tk": "CRWD",
+     "name": "CrowdStrike"
+    },
+    {
+     "tk": "PANW",
+     "name": "Palo Alto Networks"
+    },
+    {
+     "tk": "FTNT",
+     "name": "Fortinet"
+    },
+    {
+     "tk": "ZS",
+     "name": "Zscaler"
+    },
+    {
+     "tk": "GEN",
+     "name": "Gen Digital"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Cybersecurity Dive: Trump-Memorandum",
+     "u": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
+    },
+    {
+     "t": "Federal News Network",
+     "u": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
+    }
+   ]
+  },
+  {
+   "name": "Airlines und Reisen",
+   "datum": "11.12.",
+   "ausloeser": "Ölpreis fällt auf den tiefsten Stand seit August, Hoffnung auf Ende der Iran-Kämpfe",
+   "was": "WTI fiel an einem Tag um rund 6 % auf ≈ 77 $ je Barrel; Anfang November lag er noch über 100 $. Das US-Repräsentantenhaus stimmte dafür, die Kämpfe gegen Iran ohne Zustimmung des Kongresses zu beenden, und in Israel wurde der Premierminister abgesetzt.",
+   "warum": "Kerosin ist für Airlines einer der größten Kostenblöcke. Sinkt der Ölpreis dauerhaft, steigen die Margen direkt. United schloss +11 %, Delta und Southwest je ≈ +7 bis 8 %, Kreuzfahrtwerte ≈ +3 %.",
+   "risiko": "Hängt stark an der Geopolitik. Flammt der Konflikt wieder auf, dreht der Effekt schnell. Ölwerte fielen im Gegenzug deutlich.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "UAL",
+     "name": "United Airlines"
+    },
+    {
+     "tk": "DAL",
+     "name": "Delta"
+    },
+    {
+     "tk": "LUV",
+     "name": "Southwest"
+    },
+    {
+     "tk": "LHA",
+     "name": "Lufthansa (Xetra)"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Yahoo Finance: Marktbericht 11.12.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
+    }
+   ]
+  },
+  {
+   "name": "Strom- und Notstromtechnik für Rechenzentren",
+   "datum": "14.12.",
+   "ausloeser": "Generac: Auftragsbestand im Rechenzentrums-Geschäft fast verdreifacht",
+   "was": "Generac meldet ≈ 4,5 Mrd. $ Auftragsbestand für Rechenzentren und hat einen Liefervertrag mit Amazon (AWS) über bis zu 8 Mrd. $ (seit September, erste ≈ 2,4 Mrd. $ in 2027/28). Die Aktie stieg am 14.12. nachbörslich ≈ 4 %. Diskutiert werden zudem Abgaben für US-Konzerne, die Rechenzentren im Ausland bauen.",
+   "warum": "Egal welcher Chiphersteller gewinnt: Jedes neue Rechenzentrum braucht Stromversorgung, Notstrom und Kühlung. Diese Zulieferer profitieren breiter als einzelne Chipwerte.",
+   "risiko": "Gegenbeispiel diese Woche: Nscale stoppt den Bau eines Rechenzentrums wegen fehlender Finanzierung. Stockt der Ausbau, trifft es auch diese Zulieferer. Quelle zu den Zahlen vom 14.12. ist ein ungeprüfter Finanzdienst.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "GNRC",
+     "name": "Generac"
+    },
+    {
+     "tk": "VRT",
+     "name": "Vertiv"
+    },
+    {
+     "tk": "ETN",
+     "name": "Eaton"
+    },
+    {
+     "tk": "ENR",
+     "name": "Siemens Energy (Xetra)"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "DCD: Generac-Amazon-Vertrag",
+     "u": "https://datacenterdynamics.com/en/news/generac-signs-8bn-back-up-generator-deal-with-amazon"
+    },
+    {
+     "t": "Finexus: Generac 14.12.",
+     "u": "https://api.finexus.net/api/news/earnings/138135/html"
+    }
+   ]
+  },
+  {
+   "name": "Biotech",
+   "datum": "17. und 27.12.",
+   "ausloeser": "Branchen-ETF XBI +13 % in zwei Wochen, wichtige FDA-Entscheidungen stehen an",
+   "was": "Der Biotech-ETF XBI stieg vom 17.11. bis 2.12. von 145,29 $ auf 164,29 $ (+13,1 %, seit Jahresbeginn +34,7 %). Am 17.12. entscheidet die FDA über Corcepts Mittel Relacorilant (Cushing-Syndrom), am 27.12. über Praxis' Relutrigine (Epilepsie). Diese Woche läuft der große Hämatologie-Kongress ASH.",
+   "warum": "Biotech läuft weitgehend unabhängig vom KI-Handel. Zulassungen können einzelne Werte stark bewegen, und große Pharmakonzerne kaufen gern zu.",
+   "risiko": "FDA-Entscheidungen sind Ja-oder-Nein-Ereignisse mit großen Kurssprüngen in beide Richtungen. Steigende Zinsen belasten forschungsintensive Firmen ohne Gewinn.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "XBI",
+     "name": "SPDR S&P Biotech ETF"
+    },
+    {
+     "tk": "CORT",
+     "name": "Corcept"
+    },
+    {
+     "tk": "PRAX",
+     "name": "Praxis Precision"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "FinScans: Biotech-ETF +13 %",
+     "u": "https://finscans.com/news/2026/12/03/biotech-etf-rallies-13-as-december-medical-meetings-and-fda"
+    }
+   ]
+  },
+  {
+   "name": "Rüstung (Europa)",
+   "datum": "9. bis 11.12.",
+   "ausloeser": "Aufrüstung geht von Budgets zu unterschriebenen Verträgen über",
+   "was": "Großbritannien vergibt einen 10-Jahres-Wartungsvertrag für den Eurofighter Typhoon über 3,85 Mrd. £ an BAE Systems (11.12.). Österreich beschließt längeren Wehrdienst ab 2027 und erhöht den Verteidigungsetat 2027 um 8,1 %. Saab erhält einen US-Auftrag bis 291,7 Mio. $.",
+   "warum": "Konkrete Langfristverträge machen Umsätze über Jahre planbar. Europäische Rüstungsaktien sind seit dem Herbst schwächer, das senkt den Einstiegspreis.",
+   "risiko": "Eine Waffenruhe oder Friedensgespräche können die Branche kurzfristig drücken. Bloomberg schreibt am 10.12., der Rally fehle ein neuer Impuls.",
+   "staerke": "niedrig",
+   "beispiele": [
+    {
+     "tk": "RHM",
+     "name": "Rheinmetall (Xetra)"
+    },
+    {
+     "tk": "BA.",
+     "name": "BAE Systems (London)"
+    },
+    {
+     "tk": "SAAB-B",
+     "name": "Saab (Stockholm)"
+    },
+    {
+     "tk": "HAG",
+     "name": "Hensoldt (Xetra)"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Newzino: Verteidigung 7.–13.12.",
+     "u": "https://newzino.com/story/what-changed-in-world-defence-this-week-7-december-13-december-2026-c42dd7"
+    },
+    {
+     "t": "Bloomberg: Europas Rüstungswerte",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-10/europe-s-faltering-defense-stocks-rally-needs-a-new-year-spark"
+    }
+   ]
+  },
+  {
+   "name": "Speicherchips (Memory)",
+   "datum": "16.12.",
+   "ausloeser": "Apple und Micron: 8,5 Mrd. $ für Speicherchip-Fertigung in den USA",
+   "was": "Apple und Micron erweitern ihre Partnerschaft, unter anderem mit 8,5 Mrd. $ für neue Speicherchips aus Microns Werk in Virginia. Micron stieg am 16.12. um 7,9 % auf 801,79 $, Sandisk und Intel zogen mit.",
+   "warum": "Ein fester Großabnehmer sichert Auslastung für neue US-Kapazität. Speicher ist durch den KI-Ausbau knapp: Laut Omdia haben sich Speicherpreise seit Anfang 2025 etwa verfünffacht.",
+   "risiko": "Micron legt am 17.12. Zahlen vor; die Optionen preisen ≈ 8 % Bewegung in beide Richtungen ein. Speicher ist stark zyklisch, die Aktie ist schon weit gelaufen.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "MU",
+     "name": "Micron"
+    },
+    {
+     "tk": "SNDK",
+     "name": "Sandisk"
+    },
+    {
+     "tk": "WDC",
+     "name": "Western Digital"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Yahoo Finance: Micron und Apple",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+    },
+    {
+     "t": "Eurasia Business News: Börsenschluss 16.12.",
+     "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    }
+   ]
+  }
+ ]
+}
