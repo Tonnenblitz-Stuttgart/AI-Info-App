@@ -1,9 +1,9 @@
 {
- "datum": "2026-12-19",
- "datumText": "Samstag, 19. Dezember 2026",
- "stand": "Stand: 19.12.2026, 8:05 Uhr · Schlusskurse vom 18.12.",
- "headline": "Anthropic erstmals über 2 Billionen $, Börsen mit drittem Gewinntag",
- "lead": "Anthropic stieg vor der Nasdaq-100-Aufnahme am Montag um 12,8 % auf 155,07 $, getrieben von den Indexkäufen in der Schlussauktion. Der S&P 500 schloss die stärkste Drei-Tage-Rally seit April 2025 ab, Nvidia legte 2,5 % zu, TSMC gab leicht nach. Washington kündigt eine Standortpflicht für KI-Chips an, die Rendite 10-jähriger Anleihen liegt bei ≈ 4,99 %.",
+ "datum": "2026-12-20",
+ "datumText": "Sonntag, 20. Dezember 2026",
+ "stand": "Stand: 20.12.2026, 8:05 Uhr · Schlusskurse vom 18.12. (Wochenende)",
+ "headline": "Anthropic vor dem Nasdaq-100-Start, USA verschärfen Kontrolle von Chip-Lieferketten",
+ "lead": "Am Montag wird Anthropic nach dem Rekordschluss von 155,07 $ und einem Börsenwert von ≈ 2,07 Bio. $ in den Nasdaq-100 aufgenommen. Die USA haben 47 Firmen wegen der Umleitung von KI-Chips nach China auf die Sperrliste gesetzt, darunter 10 aus Taiwan; große Serverbauer sind nicht betroffen. Die Kurse stehen auf dem Freitagsschluss, die 10-jährige Rendite bei ≈ 4,99 %.",
  "aktien": [
   {
    "k": "ANT",
@@ -229,15 +229,13 @@
   }
  ],
  "changes": [
-  "Anthropic +12,8 % auf 155,07 $, Börsenwert über 2 Bio. $.",
-  "Dritter Gewinntag: S&P 500 +1,5 %, Nasdaq +1,9 %.",
-  "Nvidia +2,5 % auf 141,22 $, AMD +1,1 %, TSMC −0,6 %.",
-  "USA planen Standortpflicht für KI-Chips, Regel in den nächsten Wochen.",
-  "Micron −6,2 % trotz Rekordquartal.",
-  "Bank of Japan erhöht auf 1,5 %; Brent 90 $."
+  "USA: 47 Firmen wegen Umleitung von KI-Chips auf der Sperrliste, darunter 10 aus Taiwan.",
+  "Anthropic nach Börsenwert jetzt siebtgrößtes börsennotiertes Unternehmen (≈ 2,07 Bio. $), vor Meta, Broadcom und TSMC.",
+  "Wochenende: keine neuen Kurse, Stand sind die Schlusskurse vom Freitag."
  ],
  "watch": [
   "21.12. (Montag): Anthropic startet im Nasdaq-100.",
+  "22.12.: Veröffentlichung der neuen Sperrliste im Federal Register.",
   "Nächste Wochen: Regel zur Standortprüfung von KI-Chips (laut Lutnick).",
   "5.1. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
   "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: nächste Fed-Sitzung."
@@ -251,6 +249,14 @@
  "extra": [],
  "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
+  {
+   "t": "VLSI: 47 neue Einträge auf der Entity List",
+   "u": "https://www.vlsi.kr/en/us-47-entities-chip-diversion-taiwan-servers-en/"
+  },
+  {
+   "t": "Business Today: Anthropic siebtgrößtes Unternehmen",
+   "u": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19"
+  },
   {
    "t": "Closing Look: Börsenschluss 18.12.",
    "u": "https://closinglook.substack.com/p/friday-december-18-2026"
@@ -290,13 +296,14 @@
   {
    "t": "Parameter: Anthropic 17-Mrd.-$-Kredit",
    "u": "https://parameter.io/anthropic-ant-stock-rises-after-report-of-17b-debt-raise-to-buy-nvidia-chips/"
-  },
-  {
-   "t": "Bloomberg: Nscale-Baustopp",
-   "u": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
   }
  ],
  "lage": [
+  {
+   "datum": "18.–19.12.",
+   "titel": "USA setzen 47 Firmen wegen Chip-Umleitung auf die Sperrliste",
+   "text": "Seit 18.12. stehen 47 Firmen aus 12 Ländern neu auf der US-Entity-List, 43 davon im Bereich KI-Rechenleistung, darunter 10 Firmen aus Taiwan (meist Logistik und Handel), 13 Einträge aus Singapur und Megaspeed-Ableger. Grund ist die Umleitung von KI-Chips und Servern nach China. Große Serverbauer wie Foxconn, Quanta und Wistron stehen nicht darauf; Taiwan kündigte am 19.12. eigene Prüfungen an."
+  },
   {
    "datum": "18.12.",
    "titel": "Anthropic über 2 Billionen $ Börsenwert",
@@ -331,14 +338,9 @@
    "datum": "16.–17.12.",
    "titel": "Anthropic: 17-Mrd.-$-Chipkredit in Verhandlung",
    "text": "Laut Bloomberg verhandelt Anthropic mit Apollo, Blackstone und Goldman Sachs über ≈ 17 Mrd. $ Kredit für Nvidia-Chips, als ersten Deal in Nvidias 500-Mrd.-$-Rechenzentrumsprogramm. Ein Abschluss ist noch nicht gemeldet."
-  },
-  {
-   "datum": "9.–10.12.",
-   "titel": "Finanzierung bleibt der Engpass",
-   "text": "Nscale hat den Bau eines Rechenzentrums für Anthropic in West Virginia (≈ 10 Mrd. $, 1 Mrd. $ bereits verbaut) mangels Geld gestoppt, Neustart frühestens im 1. Quartal 2027. Blackstone und Coatue lehnten laut The Information eine Lambda-Finanzierung ab."
   }
  ],
- "branchenStand": "Stand 19.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchenStand": "Stand 20.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
  "branchen": [
   {
    "name": "Cybersicherheit",
