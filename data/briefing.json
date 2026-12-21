@@ -1,9 +1,9 @@
 {
- "datum": "2026-12-20",
- "datumText": "Sonntag, 20. Dezember 2026",
- "stand": "Stand: 20.12.2026, 8:05 Uhr · Schlusskurse vom 18.12. (Wochenende)",
- "headline": "Anthropic vor dem Nasdaq-100-Start, USA verschärfen Kontrolle von Chip-Lieferketten",
- "lead": "Am Montag wird Anthropic nach dem Rekordschluss von 155,07 $ und einem Börsenwert von ≈ 2,07 Bio. $ in den Nasdaq-100 aufgenommen. Die USA haben 47 Firmen wegen der Umleitung von KI-Chips nach China auf die Sperrliste gesetzt, darunter 10 aus Taiwan; große Serverbauer sind nicht betroffen. Die Kurse stehen auf dem Freitagsschluss, die 10-jährige Rendite bei ≈ 4,99 %.",
+ "datum": "2026-12-21",
+ "datumText": "Montag, 21. Dezember 2026",
+ "stand": "Stand: 21.12.2026, 8:05 Uhr · Schlusskurse vom 18.12. (US-Handel beginnt 15:30 Uhr)",
+ "headline": "Anthropic heute im Nasdaq-100, Senat verschärft Chip-Exportregeln",
+ "lead": "Anthropic wird heute vor Handelsbeginn in den Nasdaq-100 aufgenommen, nach dem Rekordschluss von 155,07 $ am Freitag. Der Senat hat einstimmig ein Paket mit Standortpflicht und strengeren China-Regeln für KI-Chips beschlossen, das Repräsentantenhaus kann ab heute abstimmen. In dieser verkürzten Handelswoche folgen am 23.12. die PCE-Inflationsdaten.",
  "aktien": [
   {
    "k": "ANT",
@@ -123,14 +123,14 @@
    "hoch": 243.37,
    "kursZahl": 141.22,
    "t": "pos",
-   "tl": "Lage: Erholung hält, neue Exportregel angekündigt",
+   "tl": "Lage: Erholung, aber Exportgesetz auf dem Weg",
    "pkt": [
     "Schluss 141,22 $ (+2,5 %); ≈ +19 % vom Tief 118,25 $ (16.12. im Handel), −42 % vom Rekord 243,37 $.",
     "Trump befürwortet China-Verkäufe weniger leistungsfähiger Chips; H200 ist laut Bessent die Obergrenze.",
     "Lutnick: Regel zur Standortprüfung von KI-Chips kommt in den nächsten Wochen.",
-    "≈ 17 Mrd. $ Chipgeschäft mit Anthropic in Verhandlung."
+    "Senat beschließt Paket mit Standortpflicht und strengeren China-Regeln (S.6088); Abstimmung im Repräsentantenhaus steht aus."
    ],
-   "why": "Einschätzung: Die Erholung stützt sich auf Trumps China-Aussage und den bevorstehenden Anthropic-Auftrag. Die angekündigte Standortpflicht ist für Nvidia handhabbar, weil das Unternehmen solche Software bereits entwickelt. Richtung aufwärts, das Muster tieferer Hochs ist aber erst über ≈ 150 $ gebrochen.",
+   "why": "Einschätzung: Die Erholung stützt sich auf Trumps China-Aussage und den bevorstehenden Anthropic-Auftrag. Gegen Nvidia arbeitet das vom Senat beschlossene Exportpaket, das dem Kongress Mitsprache bei China-Verkäufen gibt. Richtung seitwärts, bis das Repräsentantenhaus abgestimmt hat.",
    "chart": {
     "titel": "Monatsschluss 2026",
     "punkte": [
@@ -229,14 +229,16 @@
   }
  ],
  "changes": [
-  "USA: 47 Firmen wegen Umleitung von KI-Chips auf der Sperrliste, darunter 10 aus Taiwan.",
-  "Anthropic nach Börsenwert jetzt siebtgrößtes börsennotiertes Unternehmen (≈ 2,07 Bio. $), vor Meta, Broadcom und TSMC.",
-  "Wochenende: keine neuen Kurse, Stand sind die Schlusskurse vom Freitag."
+  "Senat beschließt einstimmig schärfere Chip-Exportregeln (S.6088); das Repräsentantenhaus kann ab heute abstimmen.",
+  "Banken zögern bei einer größeren Kreditlinie für OpenAI.",
+  "Anthropic wird heute vor Handelsbeginn in den Nasdaq-100 aufgenommen.",
+  "Weiterhin keine neuen Kurse: Stand sind die Schlusskurse vom Freitag."
  ],
  "watch": [
-  "21.12. (Montag): Anthropic startet im Nasdaq-100.",
+  "Heute (21.12.): Anthropic startet im Nasdaq-100; mögliche Abstimmung des Repräsentantenhauses über S.6088.",
   "22.12.: Veröffentlichung der neuen Sperrliste im Federal Register.",
-  "Nächste Wochen: Regel zur Standortprüfung von KI-Chips (laut Lutnick).",
+  "23.12.: PCE-Inflation November und finales BIP Q3.",
+  "24.12.: Börse schließt um 13 Uhr (New York); 25.12. geschlossen.",
   "5.1. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
   "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: nächste Fed-Sitzung."
  ],
@@ -249,6 +251,18 @@
  "extra": [],
  "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
+  {
+   "t": "The Next Web: Senat beschließt Chip-Exportpaket",
+   "u": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+  },
+  {
+   "t": "CoinCentral: Termine der Woche",
+   "u": "https://coincentral.com/the-week-ahead-us-inflation-anthropics-nasdaq-100-debut-and-santa-claus-rally-in-focus/"
+  },
+  {
+   "t": "Crypto Briefing: Banken zögern bei OpenAI-Kredit",
+   "u": "https://cryptobriefing.com/openai-banks-resist-expanded-credit-line/"
+  },
   {
    "t": "VLSI: 47 neue Einträge auf der Entity List",
    "u": "https://www.vlsi.kr/en/us-47-entities-chip-diversion-taiwan-servers-en/"
@@ -300,6 +314,16 @@
  ],
  "lage": [
   {
+   "datum": "20.12.",
+   "titel": "Senat beschließt Paket für schärfere Chip-Exportregeln",
+   "text": "Der Senat hat in der Nacht zum 20.12. einstimmig das Paket S.6088 verabschiedet. Es bündelt den AI Overwatch Act (Mitsprache des Kongresses bei China-Exporten, Verbot der stärksten KI-Chips für China, Iran und andere), den Chip Security Act (Standortprüfung für KI-Chips im Ausland) und den MATCH Act (Verbot von Chip-Fertigungsmaschinen für Firmen aus Gegnerstaaten). Das Repräsentantenhaus kann ab Montag im Eilverfahren abstimmen, das eine Zweidrittelmehrheit braucht."
+  },
+  {
+   "datum": "19.–20.12.",
+   "titel": "Kreditgeber werden bei KI-Firmen vorsichtiger",
+   "text": "Laut Reuters stoßen OpenAIs Pläne für eine größere Kreditlinie (≈ 5,2 Mrd. $) bei mehreren Banken auf Widerstand; laut The Decoder verlangen Kreditgeber kürzere Laufzeiten (drei statt fünf Jahre). Zuletzt hatte Nscale den Bau eines Anthropic-Rechenzentrums mangels Finanzierung gestoppt."
+  },
+  {
    "datum": "18.–19.12.",
    "titel": "USA setzen 47 Firmen wegen Chip-Umleitung auf die Sperrliste",
    "text": "Seit 18.12. stehen 47 Firmen aus 12 Ländern neu auf der US-Entity-List, 43 davon im Bereich KI-Rechenleistung, darunter 10 Firmen aus Taiwan (meist Logistik und Handel), 13 Einträge aus Singapur und Megaspeed-Ableger. Grund ist die Umleitung von KI-Chips und Servern nach China. Große Serverbauer wie Foxconn, Quanta und Wistron stehen nicht darauf; Taiwan kündigte am 19.12. eigene Prüfungen an."
@@ -328,19 +352,9 @@
    "datum": "18.12.",
    "titel": "Zinsen hoch, Öl steigt, Japan erhöht",
    "text": "Rendite 10-jähriger US-Anleihen ≈ 4,99 %, Brent 90,02 $ mit dem größten Wochenplus seit zwei Monaten nach Angriffen auf Tanker. Die Bank of Japan hob den Leitzins auf 1,5 %. Der VIX fiel auf ≈ 18."
-  },
-  {
-   "datum": "16.–17.12.",
-   "titel": "Trump: „Non-Elite“-Chips nach China erwünscht",
-   "text": "Trump sagte nach dem Treffen mit Xi, Verkäufe weniger leistungsfähiger KI-Chips nach China seien erwünscht. Finanzminister Bessent nannte den H200 die aktuelle Obergrenze. Lutnick brachte in der Senatsanhörung am 17.12. keine neuen Maßnahmen gegen Nvidia."
-  },
-  {
-   "datum": "16.–17.12.",
-   "titel": "Anthropic: 17-Mrd.-$-Chipkredit in Verhandlung",
-   "text": "Laut Bloomberg verhandelt Anthropic mit Apollo, Blackstone und Goldman Sachs über ≈ 17 Mrd. $ Kredit für Nvidia-Chips, als ersten Deal in Nvidias 500-Mrd.-$-Rechenzentrumsprogramm. Ein Abschluss ist noch nicht gemeldet."
   }
  ],
- "branchenStand": "Stand 20.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchenStand": "Stand 21.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
  "branchen": [
   {
    "name": "Cybersicherheit",
