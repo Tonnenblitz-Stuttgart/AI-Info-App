@@ -1,27 +1,27 @@
 {
- "datum": "2026-12-21",
- "datumText": "Montag, 21. Dezember 2026",
- "stand": "Stand: 21.12.2026, 8:05 Uhr · Schlusskurse vom 18.12. (US-Handel beginnt 15:30 Uhr)",
- "headline": "Anthropic heute im Nasdaq-100, Senat verschärft Chip-Exportregeln",
- "lead": "Anthropic wird heute vor Handelsbeginn in den Nasdaq-100 aufgenommen, nach dem Rekordschluss von 155,07 $ am Freitag. Der Senat hat einstimmig ein Paket mit Standortpflicht und strengeren China-Regeln für KI-Chips beschlossen, das Repräsentantenhaus kann ab heute abstimmen. In dieser verkürzten Handelswoche folgen am 23.12. die PCE-Inflationsdaten.",
+ "datum": "2026-12-22",
+ "datumText": "Dienstag, 22. Dezember 2026",
+ "stand": "Stand: 22.12.2026, 8:05 Uhr · Schlusskurse vom 21.12.",
+ "headline": "Kongress beschließt Chip-Exportgesetz, Anthropic gibt am ersten Indextag nach",
+ "lead": "Das Repräsentantenhaus hat das Chip-Exportpaket S.6088 mit 331:0 verabschiedet; es begrenzt China-Lieferungen starker KI-Chips und liegt nun bei Trump. Anthropic fiel am ersten Tag im Nasdaq-100 um 4,2 % auf 148,50 $, Nvidia blieb mit +0,2 % stabil, AMD gab 1,5 % nach. Die breiten Indizes stiegen den vierten Tag in Folge, die 10-jährige Rendite liegt wieder über 5 %.",
  "aktien": [
   {
    "k": "ANT",
    "name": "Anthropic",
-   "kurs": "155,07 $",
-   "ch": 12.8,
-   "s": "Rekord, Börsenwert ≈ 2,07 Bio. $",
+   "kurs": "148,50 $",
+   "ch": -4.2,
+   "s": "Erster Tag im Nasdaq-100, +79 % seit IPO",
    "hoch": 155.07,
-   "kursZahl": 155.07,
-   "t": "pos",
-   "tl": "Lage: Rekordsprung vor der Indexaufnahme",
+   "kursZahl": 148.5,
+   "t": "neg",
+   "tl": "Lage: Rücksetzer nach Indexaufnahme",
    "pkt": [
-    "Schluss 155,07 $ (+12,8 %), fünfter Rekord in Folge, +87 % seit IPO.",
-    "Börsenwert erstmals über 2 Bio. $ (≈ 2,07 Bio. $).",
-    "Treiber: Indexkäufe in der Schlussauktion vor dem Nasdaq-100-Start am 21.12.",
-    "Kursziele: Piper Sandler 170 $, Wells Fargo 150 $ (bereits überschritten). Lockups 5.1. (303 Mio.) und 19.1. (353 Mio.)."
+    "Schluss 148,50 $ (−4,2 %), Ende einer Serie von sechs Gewinntagen; Rekord 155,07 $ (18.12.).",
+    "Indexkäufe sind abgeschlossen, Anthropic ist seit 21.12. im Nasdaq-100.",
+    "Nächstes Opus-Modell blockiert Hilfe bei KI-Vortrainings-Forschung; nächster Trainingslauf ≥ 6 Wochen später.",
+    "Nächste Lockups: 5.1. (303 Mio. Aktien) und 19.1. (353 Mio.)."
    ],
-   "why": "Einschätzung: Der Sprung vom Freitag beruht auf den Pflichtkäufen der Indexfonds, die mit der Aufnahme am Montag abgeschlossen sind. Ohne diesen Käufer und mit der Lockup-Tranche am 5. Januar ist nach +87 % seit IPO eine Gegenbewegung wahrscheinlicher als ein weiterer Anstieg in gleichem Tempo. Richtung kurzfristig seitwärts bis abwärts.",
+   "why": "Einschätzung: Mit dem Ende der Indexkäufe fehlt der stärkste Käufer der letzten Wochen, und am 5. Januar werden weitere 303 Mio. Aktien handelbar. Richtung abwärts bis seitwärts bis nach der Lockup-Tranche.",
    "chart": {
     "titel": "Seit dem Börsengang, tägliche Schlusskurse",
     "punkte": [
@@ -108,6 +108,10 @@
      [
       "18.12.",
       155.07
+     ],
+     [
+      "21.12.",
+      148.5
      ]
     ],
     "ref": 83,
@@ -117,20 +121,20 @@
   {
    "k": "NVDA",
    "name": "Nvidia",
-   "kurs": "141,22 $",
-   "ch": 2.5,
-   "s": "Höchster Schluss seit 3.12.",
+   "kurs": "≈ 141,45 $",
+   "ch": 0.2,
+   "s": "Kaum verändert nach Gesetzesbeschluss",
    "hoch": 243.37,
-   "kursZahl": 141.22,
-   "t": "pos",
-   "tl": "Lage: Erholung, aber Exportgesetz auf dem Weg",
+   "kursZahl": 141.45,
+   "t": "neg",
+   "tl": "Lage: Exportgesetz beschlossen, Kurs hält sich",
    "pkt": [
-    "Schluss 141,22 $ (+2,5 %); ≈ +19 % vom Tief 118,25 $ (16.12. im Handel), −42 % vom Rekord 243,37 $.",
-    "Trump befürwortet China-Verkäufe weniger leistungsfähiger Chips; H200 ist laut Bessent die Obergrenze.",
-    "Lutnick: Regel zur Standortprüfung von KI-Chips kommt in den nächsten Wochen.",
-    "Senat beschließt Paket mit Standortpflicht und strengeren China-Regeln (S.6088); Abstimmung im Repräsentantenhaus steht aus."
+    "≈ 141,45 $ (+0,2 %); im Handel zeitweise +3,3 %; −42 % vom Rekord 243,37 $.",
+    "Kongress beschließt S.6088 mit 331:0: B200/B300 nach China nur mit Lizenz, China-Mengen max. 50 % der US-Mengen.",
+    "H200-Verkäufe nach China bleiben mit Genehmigung und Vorab-Info an den Kongress möglich.",
+    "≈ 17 Mrd. $ Chipgeschäft mit Anthropic weiter in Verhandlung."
    ],
-   "why": "Einschätzung: Die Erholung stützt sich auf Trumps China-Aussage und den bevorstehenden Anthropic-Auftrag. Gegen Nvidia arbeitet das vom Senat beschlossene Exportpaket, das dem Kongress Mitsprache bei China-Verkäufen gibt. Richtung seitwärts, bis das Repräsentantenhaus abgestimmt hat.",
+   "why": "Einschätzung: Das Gesetz schreibt die Grenzen für Nvidias China-Geschäft fest und gibt dem Kongress ein Vetorecht per Vorab-Info; Trumps Unterschrift steht aus. Der Kurs hat den Beschluss gehalten, aber neue Treiber fehlen. Richtung seitwärts.",
    "chart": {
     "titel": "Monatsschluss 2026",
     "punkte": [
@@ -183,8 +187,8 @@
       152.31
      ],
      [
-      "18.12.",
-      141.22
+      "21.12.",
+      141.45
      ]
     ]
    }
@@ -192,169 +196,151 @@
   {
    "k": "AMD",
    "name": "AMD",
-   "kurs": "≈ 512,84 $",
-   "ch": 1.1,
-   "s": "+22 % in fünf Tagen",
+   "kurs": "≈ 505 $",
+   "ch": -1.5,
+   "s": "Leichte Abgabe, Exportgesetz trifft auch AMD",
    "hoch": 658.52,
-   "kursZahl": 512.84,
-   "t": "pos",
-   "tl": "Lage: Rally setzt sich ruhiger fort",
+   "kursZahl": 504.94,
+   "t": "neu",
+   "tl": "Lage: Pause nach der Rally",
    "pkt": [
-    "≈ 512,84 $ (+1,1 %), +22 % in fünf Handelstagen; −22 % vom Rekord 658,52 $.",
-    "Wells Fargo: Kursziel 650 $, Top-Chipwert für 2027.",
-    "Geplanter Aktienverkauf von Chefin Lisa Su gemeldet (Plan nach Regel 10b5-1).",
+    "≈ 505 $ (−1,5 %) nach +22 % in der Vorwoche; −23 % vom Rekord 658,52 $.",
+    "Laut Reuters fallen auch vergleichbare AMD-Chips unter die neuen Exportgrenzen.",
+    "Wells Fargo: Kursziel 650 $, Top-Chipwert 2027.",
     "Q4-Prognose ≈ 17 Mrd. $ Umsatz, 2027 über 80 % Wachstum angekündigt."
    ],
-   "why": "Einschätzung: Nach +22 % in einer Woche hat sich der Anstieg am Freitag deutlich verlangsamt. Wachstumsprognose und neue Kursziele stützen den Kurs. Richtung aufwärts, kurzfristig ist eine Verschnaufpause eingepreist.",
+   "why": "Einschätzung: Das Exportgesetz begrenzt die China-Hoffnung, die die Rally der Vorwoche getragen hat. Das eigene Wachstum ist mit der Q4-Prognose belegt. Richtung seitwärts nach dem starken Anstieg.",
    "chart": null
   },
   {
    "k": "TSM",
    "name": "TSMC (ADR)",
-   "kurs": "≈ 355 $",
-   "ch": -0.6,
-   "s": "Leichte Pause nach +7 %",
+   "kurs": "≈ 358 $",
+   "ch": 0.8,
+   "s": "Fester trotz schwacher Chipwerte",
    "hoch": 487.47,
-   "kursZahl": 355.07,
+   "kursZahl": 358.05,
    "t": "pos",
-   "tl": "Lage: Pause nach starkem Donnerstag",
+   "tl": "Lage: stabil, vom Gesetz kaum betroffen",
    "pkt": [
-    "ADR ≈ 355 $ (−0,6 %) nach +7,1 % am Vortag; −27 % vom Hoch 487,47 $.",
+    "ADR ≈ 358 $ (+0,8 %), während der SOX 0,7 % verlor; −27 % vom Hoch 487,47 $.",
     "November-Umsatz +63,5 % zum Vorjahr; Q4-Prognose 52,3 bis 54,3 Mrd. $.",
     "2-nm-Campus in Texas über 22,6 Mrd. $; Goldman-Kursziel 700 $.",
-    "Micron-Rückgang (−6,2 %) bremste am Freitag die Chipwerte außer Nvidia."
+    "Das Exportgesetz zielt auf Chipkunden und Ausrüster, nicht auf Auftragsfertiger in Taiwan."
    ],
-   "why": "Einschätzung: Der leichte Rückgang folgt dem Vortagessprung und Microns Schwäche, nicht neuen TSMC-Nachrichten. Umsatzwachstum und Prognose sind belegt. Richtung aufwärts bis zu den Q4-Zahlen Mitte Januar.",
+   "why": "Einschätzung: TSMC hielt sich am Gesetzestag besser als der Sektor, Umsatz und Prognose sind belegt. Richtung aufwärts bis zu den Q4-Zahlen Mitte Januar.",
    "chart": null
   }
  ],
  "changes": [
-  "Senat beschließt einstimmig schärfere Chip-Exportregeln (S.6088); das Repräsentantenhaus kann ab heute abstimmen.",
-  "Banken zögern bei einer größeren Kreditlinie für OpenAI.",
-  "Anthropic wird heute vor Handelsbeginn in den Nasdaq-100 aufgenommen.",
-  "Weiterhin keine neuen Kurse: Stand sind die Schlusskurse vom Freitag."
+  "Repräsentantenhaus beschließt Chip-Exportgesetz S.6088 mit 331:0; liegt jetzt bei Trump.",
+  "Anthropic −4,2 % auf 148,50 $ am ersten Tag im Nasdaq-100.",
+  "Anthropic: nächstes Opus-Modell blockiert Hilfe bei KI-Vortrainings-Forschung; Nvidia kritisiert das.",
+  "Chip-Ausrüster −3 bis −4 %, SOX −0,7 %; Indizes trotzdem im Plus.",
+  "10-jährige Rendite wieder über 5 %.",
+  "Neu unter Entdecken: Kernkraft und Mini-Reaktoren."
  ],
  "watch": [
-  "Heute (21.12.): Anthropic startet im Nasdaq-100; mögliche Abstimmung des Repräsentantenhauses über S.6088.",
-  "22.12.: Veröffentlichung der neuen Sperrliste im Federal Register.",
+  "Heute (22.12.): neue Sperrliste im Federal Register; Verbrauchervertrauen.",
   "23.12.: PCE-Inflation November und finales BIP Q3.",
   "24.12.: Börse schließt um 13 Uhr (New York); 25.12. geschlossen.",
+  "Bis 3.1.: Trumps Unterschrift unter S.6088, sonst verfällt das Gesetz mit dem Ende der Legislaturperiode.",
   "5.1. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
   "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: nächste Fed-Sitzung."
  ],
  "markt": [
-  "S&P 500 7.301,33 (+1,5 %), Nasdaq 24.888,18 (+1,9 %), Dow 49.574,63 (+1,2 %). VIX ≈ 18.",
-  "Leitzins 4,00–4,25 %, Rendite 10-jähriger US-Anleihen ≈ 4,99 %; Brent 90,02 $, Gold unter 3.650 $. Bank of Japan: Leitzins 1,5 %.",
-  "Speicherwerte schwach (Micron −6,2 %, Sandisk −4,4 %), Frühindikator der Conference Board −0,5 % im November.",
-  "Grundlage: Drei starke Tage auf Basis von Trumps China-Aussage, folgenloser Lutnick-Anhörung und Indexkäufen bei Anthropic. Gegenwind bleiben Zinsen nahe 5 %, steigender Ölpreis und die Finanzierung von Rechenzentren."
+  "S&P 500 7.349,16 (+0,7 %), Nasdaq 25.017,28 (+0,5 %), Dow 49.799,83 (+0,5 %); vierter Gewinntag in Folge.",
+  "Halbleiterindex SOX 10.125,62 (−0,7 %); Ausrüster KLA, Applied Materials, Lam −3 bis −4 %.",
+  "Leitzins 4,00–4,25 %, Rendite 10-jähriger US-Anleihen ≈ 5,02 %; Brent zuletzt ≈ 90 $.",
+  "Grundlage: Breite Indizes steigen, getragen von Alphabet, Microsoft und Broadcom. Chipwerte bremst das beschlossene Exportgesetz, Zinsen über 5 % bleiben der Gegenwind für kreditfinanzierte Rechenzentren."
  ],
  "extra": [],
  "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
   {
+   "t": "VLSI: S.6088 im Repräsentantenhaus, 7 Fakten",
+   "u": "https://www.vlsi.kr/en/house-chip-export-controls-s6088-passed-7-facts-en/"
+  },
+  {
+   "t": "TechFlow: Börsenschluss 21.12.",
+   "u": "https://www.techflowpost.com/en-US/article/36305/us-stocks-dec-22-four-day-rally-nasdaq-tops-25000-sox-dips-anthropic-falls-4-2"
+  },
+  {
+   "t": "BBN Times: Nasdaq und Anthropic 21.12.",
+   "u": "https://www.bbntimes.com/financial/nasdaq-climbs-0-52-to-25-017-28-as-broadcom-gains-and-anthropic-falls-on-its-nasdaq-100-debut"
+  },
+  {
+   "t": "24/7 Wall St.: Anthropic am ersten Indextag",
+   "u": "https://247wallst.com/investing/2026/12/21/anthropic-slides-7-on-its-first-day-in-the-nasdaq-100-snapping-a-six-day-winning-streak-as-index-driven-support-is-put-to-the-test/"
+  },
+  {
+   "t": "Tech Startups: Anthropic sperrt KI-Forschung",
+   "u": "https://techstartups.com/2026/12/21/anthropic-to-block-claude-from-helping-researchers-build-new-ai-models-sparking-industry-backlash/"
+  },
+  {
+   "t": "Energy Connects (Bloomberg): Amazon und Vistra",
+   "u": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
+  },
+  {
    "t": "The Next Web: Senat beschließt Chip-Exportpaket",
    "u": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-  },
-  {
-   "t": "CoinCentral: Termine der Woche",
-   "u": "https://coincentral.com/the-week-ahead-us-inflation-anthropics-nasdaq-100-debut-and-santa-claus-rally-in-focus/"
-  },
-  {
-   "t": "Crypto Briefing: Banken zögern bei OpenAI-Kredit",
-   "u": "https://cryptobriefing.com/openai-banks-resist-expanded-credit-line/"
   },
   {
    "t": "VLSI: 47 neue Einträge auf der Entity List",
    "u": "https://www.vlsi.kr/en/us-47-entities-chip-diversion-taiwan-servers-en/"
   },
   {
-   "t": "Business Today: Anthropic siebtgrößtes Unternehmen",
-   "u": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19"
-  },
-  {
-   "t": "Closing Look: Börsenschluss 18.12.",
-   "u": "https://closinglook.substack.com/p/friday-december-18-2026"
-  },
-  {
-   "t": "Beinsure: Anthropic 155,07 $, 2 Bio. $",
-   "u": "https://beinsure.com/news/anthropic-stock-jumps-as-market-value-surpasses-2tn/"
-  },
-  {
-   "t": "Motley Fool: Warum Anthropic steigt",
-   "u": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/"
-  },
-  {
-   "t": "TokenPost: Nvidia 141,22 $",
-   "u": "https://www.tokenpost.com/news/investing/78643"
-  },
-  {
-   "t": "Dappgo: AMD 18.12.",
-   "u": "https://news.dappgo.com/us/AMD/"
-  },
-  {
-   "t": "Free Malaysia Today (Reuters): Standortpflicht für Chips",
-   "u": "https://www.freemalaysiatoday.com/category/business/2026/12/18/lutnick-says-chip-tracking-requirement-in-the-works"
-  },
-  {
-   "t": "Eurasia Business News: Renditen, Öl, Micron",
-   "u": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
-  },
-  {
    "t": "StockAnalysis: Micron Q1 2027",
    "u": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
   },
   {
-   "t": "Around Prague: TSMC 17.12.",
-   "u": "https://aroundprague.cz/en/news/us/why-is-tsmc-stock-up-today-shares-jump-6-47-to-354-98-as-chip-stocks-rally-on-u"
-  },
-  {
-   "t": "Parameter: Anthropic 17-Mrd.-$-Kredit",
-   "u": "https://parameter.io/anthropic-ant-stock-rises-after-report-of-17b-debt-raise-to-buy-nvidia-chips/"
+   "t": "Crypto Briefing: Banken zögern bei OpenAI-Kredit",
+   "u": "https://cryptobriefing.com/openai-banks-resist-expanded-credit-line/"
   }
  ],
  "lage": [
   {
-   "datum": "20.12.",
-   "titel": "Senat beschließt Paket für schärfere Chip-Exportregeln",
-   "text": "Der Senat hat in der Nacht zum 20.12. einstimmig das Paket S.6088 verabschiedet. Es bündelt den AI Overwatch Act (Mitsprache des Kongresses bei China-Exporten, Verbot der stärksten KI-Chips für China, Iran und andere), den Chip Security Act (Standortprüfung für KI-Chips im Ausland) und den MATCH Act (Verbot von Chip-Fertigungsmaschinen für Firmen aus Gegnerstaaten). Das Repräsentantenhaus kann ab Montag im Eilverfahren abstimmen, das eine Zweidrittelmehrheit braucht."
+   "datum": "21.12.",
+   "titel": "Kongress beschließt Chip-Exportgesetz mit 331:0",
+   "text": "Das Repräsentantenhaus hat das Exportpaket S.6088 ohne Gegenstimme verabschiedet, es liegt jetzt bei Trump; eine Unterschrift ist noch nicht bestätigt. Kern: Lizenzpflicht für starke KI-Chips in Gegnerstaaten, 15 Tage Vorab-Info an den Kongress, China-Lieferungen höchstens 50 % der US-Mengen, Standortprüfung ohne Abschaltpflicht, Strafen bis 1,2 Mio. $. Laut Reuters fallen B200 und B300 sowie vergleichbare AMD-Chips darunter; H200-Verkäufe bleiben mit Genehmigung möglich."
   },
   {
-   "datum": "19.–20.12.",
-   "titel": "Kreditgeber werden bei KI-Firmen vorsichtiger",
-   "text": "Laut Reuters stoßen OpenAIs Pläne für eine größere Kreditlinie (≈ 5,2 Mrd. $) bei mehreren Banken auf Widerstand; laut The Decoder verlangen Kreditgeber kürzere Laufzeiten (drei statt fünf Jahre). Zuletzt hatte Nscale den Bau eines Anthropic-Rechenzentrums mangels Finanzierung gestoppt."
+   "datum": "21.12.",
+   "titel": "Anthropic fällt am ersten Tag im Nasdaq-100",
+   "text": "Die Aktie schloss bei 148,50 $ (−4,2 %) und beendete eine Serie von sechs Gewinntagen; im Handel lag sie zeitweise rund 8 % im Minus. Die Pflichtkäufe der Indexfonds sind seit Freitag abgeschlossen. Gegenüber dem IPO-Preis von 83 $ steht ein Plus von 79 %."
+  },
+  {
+   "datum": "18.–21.12.",
+   "titel": "Anthropic sperrt KI-Forschung in kommenden Modellen",
+   "text": "Laut Blogbeitrag vom 18.12. blockiert das nächste Claude-Opus-Modell Hilfe bei der Vortrainings-Forschung (Daten, Architekturen, Skalierung); der nächste große Trainingslauf verschiebt sich um mindestens sechs Wochen. Nvidia kommentierte auf X: „Trying to restrict research confuses us“, auch Elon Musk und Hugging Face kritisierten den Schritt."
+  },
+  {
+   "datum": "21.12.",
+   "titel": "Vierter Gewinntag, Chipwerte schwächer",
+   "text": "S&P 500 +0,7 % auf 7.349,16, Nasdaq +0,5 % auf 25.017,28, Dow +0,5 % auf 49.799,83. Der Halbleiterindex SOX fiel 0,7 %, Ausrüster wie KLA, Applied Materials und Lam Research verloren 3 bis 4 %. Nvidia +0,2 %, AMD −1,5 %, TSMC-ADR +0,8 %; die 10-jährige Rendite stieg auf ≈ 5,02 %."
+  },
+  {
+   "datum": "19.–21.12.",
+   "titel": "Amazon plant 12 Mini-Reaktoren bei Vistra",
+   "text": "Laut Bloomberg will Amazon in bis zu 12 kleine Reaktoren (X-Energy Xe-100, zusammen bis 960 MW) am Vistra-Standort Beaver Valley in Pennsylvania investieren und dort zusätzlich 1,8 GW Strom für 20 Jahre kaufen. Vistra stieg am 21.12. um rund 6,5 %."
   },
   {
    "datum": "18.–19.12.",
    "titel": "USA setzen 47 Firmen wegen Chip-Umleitung auf die Sperrliste",
-   "text": "Seit 18.12. stehen 47 Firmen aus 12 Ländern neu auf der US-Entity-List, 43 davon im Bereich KI-Rechenleistung, darunter 10 Firmen aus Taiwan (meist Logistik und Handel), 13 Einträge aus Singapur und Megaspeed-Ableger. Grund ist die Umleitung von KI-Chips und Servern nach China. Große Serverbauer wie Foxconn, Quanta und Wistron stehen nicht darauf; Taiwan kündigte am 19.12. eigene Prüfungen an."
-  },
-  {
-   "datum": "18.12.",
-   "titel": "Anthropic über 2 Billionen $ Börsenwert",
-   "text": "Die Aktie schloss bei 155,07 $ (+12,8 %), fünfter Rekord in Folge und +87 % seit dem IPO zu 83 $. Der Börsenwert liegt bei ≈ 2,07 Bio. $. Treiber waren die Indexkäufe in der Schlussauktion vor der Nasdaq-100-Aufnahme am 21.12.; JPMorgan schätzte sie zuletzt auf über 18 Mrd. $."
-  },
-  {
-   "datum": "18.12.",
-   "titel": "Dritter Gewinntag in Folge",
-   "text": "S&P 500 +1,5 % auf 7.301,33, Nasdaq +1,9 % auf 24.888,18, Dow +1,2 % auf 49.574,63: die stärkste Drei-Tage-Rally seit April 2025. Nvidia +2,5 % auf 141,22 $, AMD +1,1 % auf ≈ 512,84 $, TSMC-ADR −0,6 % auf ≈ 355 $."
-  },
-  {
-   "datum": "17.–18.12.",
-   "titel": "USA planen Standortpflicht für KI-Chips",
-   "text": "Handelsminister Lutnick kündigte eine Regel an, nach der Chiphersteller Software zur Standortprüfung in KI-Chips einbauen müssen; sie soll „in den nächsten Wochen“ kommen. Chips, die in China landen, müssten abgeschaltet werden. Das passende Gesetz (Chip Security Act) hängt im blockierten Verteidigungshaushalt."
+   "text": "Seit 18.12. stehen 47 Firmen aus 12 Ländern neu auf der US-Entity-List, 43 davon im Bereich KI-Rechenleistung, darunter 10 aus Taiwan und Megaspeed-Ableger. Große Serverbauer wie Foxconn, Quanta und Wistron sind nicht betroffen; die Veröffentlichung im Federal Register folgt heute."
   },
   {
    "datum": "18.12.",
    "titel": "Micron fällt trotz Rekordquartal",
-   "text": "Micron verlor 6,2 %, Sandisk 4,4 %. Die Prognose von 68 Mrd. $ Umsatz lag über den Schätzungen, aber unter den von manchen Anlegern erhofften 70 Mrd. $. Der Chef nannte Exportlizenzen und die Finanzierung von Rechenzentren als Dämpfer."
+   "text": "Micron verlor 6,2 % nach einer Prognose von 68 Mrd. $, die unter den erhofften 70 Mrd. $ lag; am 21.12. folgten −0,8 %. Der Chef nannte Exportlizenzen und die Finanzierung von Rechenzentren als Dämpfer."
   },
   {
-   "datum": "18.12.",
-   "titel": "Zinsen hoch, Öl steigt, Japan erhöht",
-   "text": "Rendite 10-jähriger US-Anleihen ≈ 4,99 %, Brent 90,02 $ mit dem größten Wochenplus seit zwei Monaten nach Angriffen auf Tanker. Die Bank of Japan hob den Leitzins auf 1,5 %. Der VIX fiel auf ≈ 18."
+   "datum": "19.–20.12.",
+   "titel": "Kreditgeber werden bei KI-Firmen vorsichtiger",
+   "text": "Laut Reuters stoßen OpenAIs Pläne für eine größere Kreditlinie (≈ 5,2 Mrd. $) bei mehreren Banken auf Widerstand. Zuletzt hatte Nscale den Bau eines Anthropic-Rechenzentrums mangels Finanzierung gestoppt."
   }
  ],
- "branchenStand": "Stand 21.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchenStand": "Stand 22.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
  "branchen": [
   {
    "name": "Cybersicherheit",
@@ -497,43 +483,6 @@
    ]
   },
   {
-   "name": "Rüstung (Europa)",
-   "datum": "9. bis 11.12.",
-   "ausloeser": "Aufrüstung geht von Budgets zu unterschriebenen Verträgen über",
-   "was": "Großbritannien vergibt einen 10-Jahres-Wartungsvertrag für den Eurofighter Typhoon über 3,85 Mrd. £ an BAE Systems (11.12.). Österreich beschließt längeren Wehrdienst ab 2027 und erhöht den Verteidigungsetat 2027 um 8,1 %. Saab erhält einen US-Auftrag bis 291,7 Mio. $.",
-   "warum": "Konkrete Langfristverträge machen Umsätze über Jahre planbar. Europäische Rüstungsaktien sind seit dem Herbst schwächer, das senkt den Einstiegspreis.",
-   "risiko": "Eine Waffenruhe oder Friedensgespräche können die Branche kurzfristig drücken. Bloomberg schreibt am 10.12., der Rally fehle ein neuer Impuls.",
-   "staerke": "niedrig",
-   "beispiele": [
-    {
-     "tk": "RHM",
-     "name": "Rheinmetall (Xetra)"
-    },
-    {
-     "tk": "BA.",
-     "name": "BAE Systems (London)"
-    },
-    {
-     "tk": "SAAB-B",
-     "name": "Saab (Stockholm)"
-    },
-    {
-     "tk": "HAG",
-     "name": "Hensoldt (Xetra)"
-    }
-   ],
-   "quellen": [
-    {
-     "t": "Newzino: Verteidigung 7.–13.12.",
-     "u": "https://newzino.com/story/what-changed-in-world-defence-this-week-7-december-13-december-2026-c42dd7"
-    },
-    {
-     "t": "Bloomberg: Europas Rüstungswerte",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-10/europe-s-faltering-defense-stocks-rally-needs-a-new-year-spark"
-    }
-   ]
-  },
-  {
    "name": "Speicherchips (Memory)",
    "datum": "16. und 17.12.",
    "ausloeser": "Apple-Micron-Deal (8,5 Mrd. $) und Microns Rekordquartal",
@@ -563,6 +512,39 @@
     {
      "t": "Yahoo Finance: Micron und Apple",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+    }
+   ]
+  },
+  {
+   "name": "Kernkraft und Mini-Reaktoren",
+   "datum": "19.–21.12.",
+   "ausloeser": "Amazon will 12 Mini-Reaktoren bei Vistra mitfinanzieren",
+   "was": "Laut Bloomberg (19.12.) plant Amazon Investitionen in bis zu 12 Reaktoren vom Typ X-Energy Xe-100 (zusammen bis 960 MW) am Vistra-Standort Beaver Valley in Pennsylvania, dazu einen 20-Jahres-Stromvertrag über 1,8 GW aus den bestehenden Reaktoren. Vistra stieg am 21.12. um rund 6,5 %.",
+   "warum": "Rechenzentren brauchen dauerhaft verfügbaren Strom; ein Hyperscaler als Abnehmer und Geldgeber macht neue Reaktorprojekte finanzierbar. Am 18.12. genehmigte Texas bereits einen Amazon-Stromvertrag mit Vistras Kraftwerk Comanche Peak.",
+   "risiko": "Beide Firmen haben den Plan nicht bestätigt, ein Bautermin fehlt. Mini-Reaktoren sind kommerziell noch nicht erprobt, Genehmigungen dauern Jahre.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "VST",
+     "name": "Vistra"
+    },
+    {
+     "tk": "CEG",
+     "name": "Constellation Energy"
+    },
+    {
+     "tk": "OKLO",
+     "name": "Oklo"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Energy Connects (Bloomberg): Amazon und Vistra",
+     "u": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
+    },
+    {
+     "t": "ANS: Texas genehmigt Comanche-Peak-Vertrag",
+     "u": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/"
     }
    ]
   }
