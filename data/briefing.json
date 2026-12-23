@@ -256,7 +256,98 @@
   "Leitzins 4,00–4,25 %, Rendite 10-jähriger US-Anleihen ≈ 5,01 %; WTI 84,53 $ (+3,5 %), Gold 3.615 $.",
   "Grundlage: Das Exportgesetz und die Nvidia-Abstufung drücken die Chipwerte, schwaches Verbrauchervertrauen und Zinsen über 5 % die Gesamtstimmung. Entlastung bringt nur ein Verzicht Trumps auf die Unterschrift."
  ],
- "extra": [],
+ "extra": [
+  {
+   "tk": "CRWD",
+   "name": "CrowdStrike",
+   "gruppe": "Cybersecurity",
+   "kurs": "≈ 253,70 $",
+   "kursZahl": 253.66,
+   "ch": -1.0,
+   "hoch": 286.99,
+   "t": "pos",
+   "tl": "Lage: kräftig gestiegen, kurz vor dem Hoch",
+   "pkt": [
+    "≈ 253,70 $ am 22.12. im Handel (−1,0 %); am 18.12. +5,8 % auf 255,14 $.",
+    "52-Wochen-Spanne 85,68 bis 286,99 $, +110 % in einem Jahr.",
+    "Bringt die Falcon-Plattform auf Perplexitys „Computer“ (Mitte Dezember).",
+    "Insider verkauften in 12 Monaten Aktien für 866,8 Mio. $, keine Käufe."
+   ],
+   "why": "Einschätzung: Der Sektor-Rückenwind vom 18.12. (BofA-Studie, Microsofts vorgezogene Verschlüsselungsfrist) ist belegt, die Aktie liegt 12 % unter dem Hoch. Die Bewertung ist mit einem KGV von über 2.000 extrem hoch. Richtung aufwärts, mit großen Ausschlägen."
+  },
+  {
+   "tk": "PANW",
+   "name": "Palo Alto Networks",
+   "gruppe": "Cybersecurity",
+   "kurs": "≈ 492,75 $",
+   "kursZahl": 492.75,
+   "ch": -0.1,
+   "hoch": 503.5,
+   "t": "pos",
+   "tl": "Lage: Rekordjahr, knapp unter dem Allzeithoch",
+   "pkt": [
+    "≈ 492,75 $ am 22.12. im Handel (−0,1 %); Rekordschluss 493,26 $ am 21.12., Allzeithoch 503,50 $ am 18.12.",
+    "+168 % seit Jahresbeginn, bestes Jahr der Firmengeschichte.",
+    "Umsatz im Quartal bis 31.10. +39 % auf 3,44 Mrd. $ (inkl. Zukäufe).",
+    "Wells Fargo hebt Kursziel auf 540 $; offen: Klage wegen Vertriebsangaben (Ende November)."
+   ],
+   "why": "Einschätzung: Wachstum von 39 % und neue Kursziele tragen den Rekordlauf. Offenes Risiko ist die Klage wegen Vertriebsangaben aus dem November. Richtung aufwärts."
+  },
+  {
+   "tk": "FTNT",
+   "name": "Fortinet",
+   "gruppe": "Cybersecurity",
+   "kurs": "≈ 196 $",
+   "kursZahl": 196.03,
+   "ch": 0.5,
+   "hoch": 197.13,
+   "t": "pos",
+   "tl": "Lage: am Rekordhoch",
+   "pkt": [
+    "≈ 196 $ am 22.12. im Handel (+0,5 %); Rekordschluss 195,13 $ am 21.12. (+2,8 %).",
+    "+146 % seit Jahresbeginn; 52-Wochen-Hoch 197,13 $.",
+    "Umsatz im letzten Quartal +20 % auf 2,08 Mrd. $.",
+    "Profitiert von Firewall-Erneuerungen und der Umstellung auf neue Verschlüsselung."
+   ],
+   "why": "Einschätzung: Rekordhoch, belegtes Umsatzwachstum von 20 % und Sektor-Rückenwind. Nach +146 % in diesem Jahr ist viel davon eingepreist. Richtung aufwärts, langsamer als bisher."
+  },
+  {
+   "tk": "ZS",
+   "name": "Zscaler",
+   "gruppe": "Cybersecurity",
+   "kurs": "≈ 292 $",
+   "kursZahl": 291.92,
+   "ch": 9.0,
+   "hoch": 309.58,
+   "t": "pos",
+   "tl": "Lage: Erholung nach Abstufung Anfang Dezember",
+   "pkt": [
+    "291,92 $ am 18.12. (+9,0 %), letzter belegter Schlusskurs.",
+    "52-Wochen-Hoch 309,58 $; −6 % davon entfernt.",
+    "Am 7.12. −7,8 % nach einer Analysten-Abstufung, seitdem wieder erholt.",
+    "Treiber am 18.12.: Rally im ganzen Sektor, keine Firmennachricht."
+   ],
+   "why": "Einschätzung: Die Aktie hat den Rückschlag nach der Abstufung vom 7.12. aufgeholt, getragen vom Sektor, nicht von eigenen Nachrichten. Richtung seitwärts bis aufwärts."
+  },
+  {
+   "tk": "GEN",
+   "name": "Gen Digital",
+   "gruppe": "Cybersecurity",
+   "kurs": "≈ 32 $",
+   "kursZahl": 32.0,
+   "ch": 3.7,
+   "hoch": 33.07,
+   "t": "neu",
+   "tl": "Lage: stabil, Verbrauchergeschäft (Norton, Avast)",
+   "pkt": [
+    "32,00 $ am 18.12. (+3,7 %), letzter belegter Schlusskurs; 52-Wochen-Hoch 33,07 $.",
+    "+20 % seit Jahresbeginn, deutlich weniger als Firmenkunden-Anbieter.",
+    "Quartal bis Oktober: Umsatz +12 % auf 1,37 Mrd. $, Gewinn je Aktie 0,74 $ (erwartet 0,72 $).",
+    "Wells Fargo: Kursziel 30 $ (vorher 28 $), Einstufung neutral, unter dem Kurs."
+   ],
+   "why": "Einschätzung: Solides, aber langsameres Wachstum im Privatkundengeschäft; das neue Kursziel liegt unter dem aktuellen Kurs. Richtung seitwärts."
+  }
+ ],
  "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
   {
@@ -379,7 +470,8 @@
      "t": "Federal News Network",
      "u": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
     }
-   ]
+   ],
+   "gruppe": "Cybersecurity"
   },
   {
    "name": "Airlines und Reisen",

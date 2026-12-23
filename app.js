@@ -9,6 +9,16 @@ const li = a => (a || []).map(x => `<li>${esc(x)}</li>`).join('');
 
 let D = null, WL = {aktien: []}, ARCH = null;
 
+/* ---------- Sektionen ---------- */
+const GRUPPEN = ['KI & Chips', 'Cybersecurity'];
+const gr = e => (e && e.gruppe) || 'KI & Chips';
+function groups(list) {
+  const m = new Map(GRUPPEN.map(g => [g, []]));
+  list.forEach(e => { const g = gr(e); if (!m.has(g)) m.set(g, []); m.get(g).push(e); });
+  return [...m].filter(([, l]) => l.length);
+}
+const wlGruppe = tk => { tk = String(tk).toUpperCase(); const w = (WL.aktien || []).find(a => String(a.tk).toUpperCase() === tk), e = (D && D.extra || []).find(a => String(a.tk).toUpperCase() === tk); return gr(w && w.gruppe ? w : e); };
+
 async function getJSON(path) {
   const r = await fetch(path + '?t=' + Date.now(), {cache: 'no-store'});
   if (!r.ok) throw new Error(path + ' ' + r.status);
@@ -79,15 +89,16 @@ function lage(data) {
 function watchKurz() {
   const ex = D.extra || [];
   if (!ex.length) return '';
-  return `<section><h2>Deine Watchlist</h2>${ex.map(e => rowExtra(e)).join('')}</section>`;
+  return `<section><h2>Deine Watchlist</h2>${groups(ex.map(e => Object.assign({}, e, {gruppe: e.gruppe || wlGruppe(e.tk)}))).map(([g, l]) => `<h3 class="gh">${esc(g)}</h3>${l.map(e => rowExtra(e)).join('')}`).join('')}</section>`;
 }
 const rowExtra = e => `<a class="row" style="padding-left:0;padding-right:0" href="#/aktie/${esc(e.tk)}"><div><div class="tk">${esc(e.tk)}</div><div class="mut" style="font-size:14px">${esc(e.name || '')}</div></div><div class="r"><div class="k">${esc(e.kurs || '–')}</div>${chg(e.ch)}</div>${e.tl ? `<div class="sub">${esc(e.tl)}</div>` : ''}</a>`;
 
 function vAktien() {
   charts = [];
-  const all = D.aktien.map(a => ({k: a.k, name: a.name, kurs: a.kurs, ch: a.ch, tl: a.tl, t: a.t})).concat((D.extra || []).map(e => ({k: e.tk, name: e.name || e.tk, kurs: e.kurs, ch: e.ch, tl: e.tl, t: e.t, extra: 1})));
+  const all = D.aktien.map(a => ({k: a.k, name: a.name, kurs: a.kurs, ch: a.ch, tl: a.tl, t: a.t, gruppe: 'KI & Chips'})).concat((D.extra || []).map(e => ({k: e.tk, name: e.name || e.tk, kurs: e.kurs, ch: e.ch, tl: e.tl, t: e.t, extra: 1, gruppe: e.gruppe || wlGruppe(e.tk)})));
+  const row = a => `<a class="row" href="#/aktie/${esc(a.k)}"><div><div class="tk">${esc(a.name)}</div><div class="mut" style="font-size:14px">${esc(a.k)}${a.extra ? ' · Watchlist' : ' · im Depot'}</div></div><div class="r"><div class="k">${esc(a.kurs || '–')}</div>${chg(a.ch)}</div>${a.tl ? `<div class="sub"><span class="tend ${esc(a.t || 'neu')}" style="margin:2px 0 0;font-size:13px">${esc(a.tl)}</span></div>` : ''}</a>`;
   return `<section style="border:0;padding-bottom:6px"><h2>Alle Aktien</h2><p class="why" style="margin:0">Tippe auf eine Aktie für Chart, News und Tendenz.</p></section>` +
-    all.map(a => `<a class="row" href="#/aktie/${esc(a.k)}"><div><div class="tk">${esc(a.name)}</div><div class="mut" style="font-size:14px">${esc(a.k)}${a.extra ? ' · Watchlist' : ''}</div></div><div class="r"><div class="k">${esc(a.kurs || '–')}</div>${chg(a.ch)}</div>${a.tl ? `<div class="sub"><span class="tend ${esc(a.t || 'neu')}" style="margin:2px 0 0;font-size:13px">${esc(a.tl)}</span></div>` : ''}</a>`).join('');
+    groups(all).map(([g, l]) => `<div class="grp"><h3>${esc(g)}</h3><span class="mut">${l.length} ${l.length === 1 ? 'Wert' : 'Werte'}</span></div>${l.map(row).join('')}`).join('');
 }
 
 function vAktie(k) {
@@ -107,9 +118,9 @@ function vAktie(k) {
 
 function pending() { try { return JSON.parse(localStorage.getItem('wl-pending') || '[]'); } catch (e) { return []; } }
 function setPending(p) { localStorage.setItem('wl-pending', JSON.stringify(p)); }
-function issueUrl(sign, tk, nm) {
+function issueUrl(sign, tk, nm, g) {
   const title = `Watchlist: ${sign}${tk}`;
-  const body = (sign === '+' ? `Bitte ${tk} ins tägliche Briefing aufnehmen.` : `Bitte ${tk} aus der Watchlist entfernen.`) + (nm ? `\n\nNotiz: ${nm}` : '') + `\n\n(Wird beim nächsten Morgen-Briefing automatisch übernommen und geschlossen.)`;
+  const body = (sign === '+' ? `Bitte ${tk} ins tägliche Briefing aufnehmen.` : `Bitte ${tk} aus der Watchlist entfernen.`) + (nm ? `\n\nNotiz: ${nm}` : '') + (sign === '+' && g ? `\nGruppe: ${g}` : '') + `\n\n(Wird beim nächsten Morgen-Briefing automatisch übernommen und geschlossen.)`;
   return `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 }
 function vWatchlist() {
@@ -118,18 +129,20 @@ function vWatchlist() {
   let pend = pending().filter(p => p.sign === '+' ? !have.has(p.tk) : have.has(p.tk));
   setPending(pend);
   const ex = new Map((D.extra || []).map(e => [String(e.tk).toUpperCase(), e]));
-  const items = (WL.aktien || []).map(a => {
+  const fest = D.aktien.map(a => ({gruppe: 'KI & Chips', html: `<a class="row" style="padding-left:0;padding-right:0" href="#/aktie/${esc(a.k)}"><div><div class="tk">${esc(a.k)}</div><div class="mut" style="font-size:14px">${esc(a.name)} · ${esc(a.kurs || '')} ${chg(a.ch)}</div></div><span class="pill">fest</span></a>`}));
+  const rows = (WL.aktien || []).map(a => {
     const e = ex.get(String(a.tk).toUpperCase());
     const rm = pend.some(p => p.sign === '-' && p.tk === a.tk);
-    return `<div class="row" style="padding-left:0;padding-right:0"><a href="#/aktie/${esc(a.tk)}" style="text-decoration:none"><div class="tk">${esc(a.tk)}</div><div class="mut" style="font-size:14px">${esc(a.name || '')}${e ? ` · ${esc(e.kurs || '')} ` : ''}${e ? chg(e.ch) : ''}</div></a>${rm ? '<span class="pill">wird entfernt</span>' : `<button class="btn q" data-rm="${esc(a.tk)}">Entfernen</button>`}${e && e.tl ? `<div class="sub">${esc(e.tl)}</div>` : (!e ? '<div class="sub">Kommt im nächsten Briefing.</div>' : '')}</div>`;
-  }).join('');
-  const pendAdd = pend.filter(p => p.sign === '+').map(p => `<div class="row" style="padding-left:0;padding-right:0"><div><div class="tk">${esc(p.tk)}</div><div class="mut" style="font-size:14px">${esc(p.nm || '')}</div></div><span class="pill">wartet</span><div class="sub">Wird beim nächsten Morgen-Briefing aufgenommen, sobald das GitHub-Issue abgeschickt ist.</div></div>`).join('');
+    return {gruppe: a.gruppe || (e && e.gruppe), html: `<div class="row" style="padding-left:0;padding-right:0"><a href="#/aktie/${esc(a.tk)}" style="text-decoration:none"><div class="tk">${esc(a.tk)}</div><div class="mut" style="font-size:14px">${esc(a.name || '')}${e ? ` · ${esc(e.kurs || '')} ` : ''}${e ? chg(e.ch) : ''}</div></a>${rm ? '<span class="pill">wird entfernt</span>' : `<button class="btn q" data-rm="${esc(a.tk)}">Entfernen</button>`}${e && e.tl ? `<div class="sub">${esc(e.tl)}</div>` : (!e ? '<div class="sub">Kommt im nächsten Briefing.</div>' : '')}</div>`};
+  });
+  const pendAdd = pend.filter(p => p.sign === '+').map(p => ({gruppe: p.g, html: `<div class="row" style="padding-left:0;padding-right:0"><div><div class="tk">${esc(p.tk)}</div><div class="mut" style="font-size:14px">${esc(p.nm || '')}</div></div><span class="pill">wartet</span><div class="sub">Wird beim nächsten Morgen-Briefing aufgenommen, sobald das GitHub-Issue abgeschickt ist.</div></div>`}));
+  const opts = [...new Set(GRUPPEN.concat((WL.aktien || []).map(a => a.gruppe).filter(Boolean)))];
   return `<section style="border:0"><h2>Meine Watchlist</h2>
-   <p class="why">Fest im Briefing: Anthropic, Nvidia, AMD und TSMC. Hier kannst du weitere Aktien dazunehmen. Sie bekommen ab dem nächsten Morgen Kurs, News und Tendenz.</p>
-   <form class="add" id="add" autocomplete="off"><input id="tk" placeholder="Ticker, z. B. ASML" aria-label="Ticker" maxlength="12" required autocapitalize="characters"><input id="nm" placeholder="Name oder Notiz (optional)" aria-label="Name oder Notiz" maxlength="80"><button class="btn" type="submit">Hinzufügen</button></form>
+   <p class="why">Fest im Briefing: Anthropic, Nvidia, AMD und TSMC. Hier kannst du weitere Aktien dazunehmen und einer Sektion zuordnen. Sie bekommen ab dem nächsten Morgen Kurs, News und Tendenz.</p>
+   <form class="add" id="add" autocomplete="off"><input id="tk" placeholder="Ticker, z. B. ASML" aria-label="Ticker" maxlength="12" required autocapitalize="characters"><input id="nm" placeholder="Name oder Notiz (optional)" aria-label="Name oder Notiz" maxlength="80"><select id="gr" aria-label="Sektion">${opts.map(g => `<option>${esc(g)}</option>`).join('')}</select><button class="btn" type="submit">Hinzufügen</button></form>
    <p class="note">So funktioniert's: „Hinzufügen“ öffnet GitHub mit einer fertigen Nachricht. Dort nur noch auf <b>Create</b> tippen. Das Morgen-Briefing liest sie, nimmt die Aktie auf und schließt die Nachricht. Alternativ kannst du Claude im Projekt einfach schreiben: „Nimm ASML in die Watchlist.“</p>
    <p id="wlmsg" class="mut" aria-live="polite"></p>
-   ${pendAdd}${items || (pendAdd ? '' : '<p class="mut">Noch leer.</p>')}</section>`;
+   ${groups(fest.concat(pendAdd, rows)).map(([g, l]) => `<h3 class="gh">${esc(g)}</h3>${l.map(x => x.html).join('')}`).join('')}</section>`;
 }
 function bindWatchlist() {
   const f = $('add'); if (!f) return;
@@ -139,8 +152,9 @@ function bindWatchlist() {
     if (!tk) return;
     if (FEST.includes(tk)) { $('wlmsg').textContent = tk + ' ist schon fest im Briefing.'; return; }
     if ((WL.aktien || []).some(a => String(a.tk).toUpperCase() === tk)) { $('wlmsg').textContent = tk + ' ist schon auf der Watchlist.'; return; }
-    const p = pending().filter(x => x.tk !== tk); p.push({sign: '+', tk, nm}); setPending(p);
-    window.open(issueUrl('+', tk, nm), '_blank', 'noopener');
+    const g = $('gr').value;
+    const p = pending().filter(x => x.tk !== tk); p.push({sign: '+', tk, nm, g}); setPending(p);
+    window.open(issueUrl('+', tk, nm, g), '_blank', 'noopener');
     render();
   });
   document.querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => {
@@ -173,15 +187,15 @@ function vBranchen(data = D) {
      <p style="margin:0 0 8px">${esc(b.was)}</p>
      <p style="margin:0 0 8px"><b>Warum positiv:</b> ${esc(b.warum)}</p>
      <p class="why" style="margin:0 0 10px"><b>Risiko:</b> ${esc(b.risiko)}</p>
-     <div class="chips">${(b.beispiele || []).map(e => `<span class="chip"><b>${esc(e.tk)}</b> ${esc(e.name)}${have.has(String(e.tk).toUpperCase()) ? '' : ` <button class="plus" data-add="${esc(e.tk)}" data-nm="${esc(e.name)}" aria-label="${esc(e.tk)} zur Watchlist">+ Watchlist</button>`}</span>`).join('')}</div>
+     <div class="chips">${(b.beispiele || []).map(e => `<span class="chip"><b>${esc(e.tk)}</b> ${esc(e.name)}${have.has(String(e.tk).toUpperCase()) ? '' : ` <button class="plus" data-add="${esc(e.tk)}" data-nm="${esc(e.name)}" data-gr="${esc(b.gruppe || b.name)}" aria-label="${esc(e.tk)} zur Watchlist">+ Watchlist</button>`}</span>`).join('')}</div>
      <p class="mut" style="font-size:13px;margin:10px 0 0">${(b.quellen || []).map(q => `<a href="${esc(q.u)}" target="_blank" rel="noopener">${esc(q.t)}</a>`).join(' · ')}</p></section>`).join('')
      : '<p class="pad mut">Heute keine Branche mit frischem, klar positivem Auslöser.</p>');
 }
 function bindBranchen() {
   document.querySelectorAll('[data-add]').forEach(b => b.addEventListener('click', () => {
-    const tk = b.dataset.add.toUpperCase(), nm = b.dataset.nm;
-    const p = pending().filter(x => x.tk !== tk); p.push({sign: '+', tk, nm}); setPending(p);
-    window.open(issueUrl('+', tk, nm), '_blank', 'noopener');
+    const tk = b.dataset.add.toUpperCase(), nm = b.dataset.nm, g = b.dataset.gr;
+    const p = pending().filter(x => x.tk !== tk); p.push({sign: '+', tk, nm, g}); setPending(p);
+    window.open(issueUrl('+', tk, nm, g), '_blank', 'noopener');
     b.replaceWith(Object.assign(document.createElement('span'), {className: 'pill', textContent: 'vorgemerkt'}));
   }));
 }

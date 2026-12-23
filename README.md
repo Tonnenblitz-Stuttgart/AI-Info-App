@@ -17,7 +17,7 @@ Keine Anlageberatung.
 | `data/briefing.json` | aktuelle Ausgabe |
 | `data/archiv/JJJJ-MM-TT.json` | Kopie jeder Ausgabe |
 | `data/archiv/index.json` | `{"archiv": ["2026-12-15", …]}` |
-| `watchlist.json` | `{"aktien": [{"tk":"ASML","name":"…","added":"2026-12-16"}]}` |
+| `watchlist.json` | `{"aktien": [{"tk":"ASML","name":"…","gruppe":"KI & Chips","added":"2026-12-16"}]}` |
 
 ### Schema `briefing.json`
 
@@ -32,7 +32,7 @@ Keine Anlageberatung.
    "t": "neg|neu|pos", "tl": "Tendenz in einem Satz", "pkt": ["News …"], "why": "Begründung …",
    "chart": {"titel": "…", "punkte": [["Jan", 190.4], …], "ref": 83, "refLabel": "IPO 83 $"}
  }],
- "extra": [ /* Watchlist-Werte, gleiche Felder, aber "tk" statt "k" */ ],
+ "extra": [ /* Watchlist-Werte, gleiche Felder, aber "tk" statt "k", dazu "gruppe" (Sektion, z. B. "KI & Chips" oder "Cybersecurity") */ ],
  "changes": ["…"], "watch": ["…"], "markt": ["…"], "disc": "…",
  "quellen": [{"t": "Titel", "u": "https://…"}]
 }
@@ -48,3 +48,7 @@ Keine Anlageberatung.
 ### Watchlist-Issues
 
 Offene Issues mit Titel `Watchlist: +TICKER` → Ticker in `watchlist.json` aufnehmen; `Watchlist: -TICKER` → entfernen. Danach Issue mit kurzem Kommentar schließen. Nur Issues des Repo-Besitzers berücksichtigen.
+
+## Sektionen
+
+Jede Watchlist-Aktie hat ein Feld `gruppe`. Ohne Angabe gilt `KI & Chips`. Die App zeigt Aktien, Watchlist und die Kurzliste auf „Heute“ nach Sektionen getrennt; die festen Werte stehen immer unter `KI & Chips`. Issues können eine Zeile `Gruppe: …` im Text haben, die das Briefing übernimmt. Branchen können `gruppe` tragen, das beim „+ Watchlist“-Knopf übernommen wird.

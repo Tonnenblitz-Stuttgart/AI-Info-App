@@ -1,4 +1,35 @@
 {
- "hinweis": "Wird vom täglichen Briefing gepflegt. Feste Werte: ANT, NVDA, AMD, TSM.",
- "aktien": []
+ "hinweis": "Wird vom täglichen Briefing gepflegt. Feste Werte: ANT, NVDA, AMD, TSM. \"gruppe\" bestimmt die Sektion (Standard: KI & Chips).",
+ "aktien": [
+  {
+   "tk": "CRWD",
+   "name": "CrowdStrike",
+   "gruppe": "Cybersecurity",
+   "added": "2026-12-23"
+  },
+  {
+   "tk": "PANW",
+   "name": "Palo Alto Networks",
+   "gruppe": "Cybersecurity",
+   "added": "2026-12-23"
+  },
+  {
+   "tk": "FTNT",
+   "name": "Fortinet",
+   "gruppe": "Cybersecurity",
+   "added": "2026-12-23"
+  },
+  {
+   "tk": "ZS",
+   "name": "Zscaler",
+   "gruppe": "Cybersecurity",
+   "added": "2026-12-23"
+  },
+  {
+   "tk": "GEN",
+   "name": "Gen Digital",
+   "gruppe": "Cybersecurity",
+   "added": "2026-12-23"
+  }
+ ]
 }

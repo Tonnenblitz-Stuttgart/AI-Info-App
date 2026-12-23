@@ -62,3 +62,6 @@ svg text{font:12px "Instrument Sans",sans-serif}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chip{display:inline-flex;align-items:center;gap:6px;background:var(--card);padding:6px 10px;border-radius:2px;font-size:14px}
 .plus{font:600 13px "Instrument Sans",sans-serif;border:1px solid var(--ac);color:var(--ac);background:none;border-radius:2px;min-height:32px;padding:0 8px;cursor:pointer}
 .sig.hoch{color:var(--up)}.sig.niedrig{color:var(--mut)}
+.gh{font:700 13px "Instrument Sans",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:22px 0 2px}
+.grp{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:22px 20px 8px;border-top:3px solid var(--ink)}.grp h3{font-size:26px}
+select{font:16px "Instrument Sans",sans-serif;padding:10px 12px;min-height:44px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:2px;width:100%}
