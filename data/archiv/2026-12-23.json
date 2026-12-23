@@ -1,0 +1,550 @@
+{
+ "datum": "2026-12-23",
+ "datumText": "Mittwoch, 23. Dezember 2026",
+ "stand": "Stand: 23.12.2026, 8:05 Uhr · Schlusskurse vom 22.12.",
+ "headline": "Chipwerte fallen nach Exportgesetz, Trump lässt Unterschrift offen",
+ "lead": "Nach dem Kongressbeschluss zum Chip-Exportgesetz fiel der Halbleiterindex um 4,6 %, Nvidia verlor 4,6 %, AMD 5,8 % und TSMC 3,1 %. S&P senkte zusätzlich Nvidias Kreditrating auf AA−, Trump sagte zur Unterschrift nur „We'll see“. Anthropic fiel um 7,2 % auf 137,85 $, das Verbrauchervertrauen sank so stark wie seit April 2020 nicht mehr.",
+ "aktien": [
+  {
+   "k": "ANT",
+   "name": "Anthropic",
+   "kurs": "137,85 $",
+   "ch": -7.2,
+   "s": "−11 % vom Rekord, +66 % seit IPO",
+   "hoch": 155.07,
+   "kursZahl": 137.85,
+   "t": "neg",
+   "tl": "Lage: zweiter Verlusttag nach Indexaufnahme",
+   "pkt": [
+    "Schluss 137,85 $ (−7,2 %); Rekord 155,07 $ am 18.12.",
+    "Claude Opus 5.6 und Sonnet 5.6 seit 21.12. verfügbar, ohne Kursschub.",
+    "Chip-Ausverkauf nach dem Exportgesetz belastet KI-Werte insgesamt.",
+    "Lockup-Tranchen: 5.1. (303 Mio. Aktien) und 19.1. (353 Mio.)."
+   ],
+   "why": "Einschätzung: Nach dem Ende der Indexkäufe fällt die Aktie den zweiten Tag deutlich, und am 5. Januar werden 303 Mio. weitere Aktien handelbar. Richtung abwärts bis nach der Lockup-Tranche.",
+   "chart": {
+    "titel": "Seit dem Börsengang, tägliche Schlusskurse",
+    "punkte": [
+     [
+      "19.11.",
+      97.17
+     ],
+     [
+      "20.11.",
+      88.91
+     ],
+     [
+      "23.11.",
+      87.64
+     ],
+     [
+      "24.11.",
+      81.91
+     ],
+     [
+      "25.11.",
+      82.79
+     ],
+     [
+      "27.11.",
+      91.88
+     ],
+     [
+      "30.11.",
+      106.45
+     ],
+     [
+      "1.12.",
+      110.76
+     ],
+     [
+      "2.12.",
+      111.78
+     ],
+     [
+      "3.12.",
+      121.04
+     ],
+     [
+      "4.12.",
+      126.0
+     ],
+     [
+      "7.12.",
+      115.68
+     ],
+     [
+      "8.12.",
+      116.8
+     ],
+     [
+      "9.12.",
+      118.47
+     ],
+     [
+      "10.12.",
+      116.2
+     ],
+     [
+      "11.12.",
+      121.64
+     ],
+     [
+      "14.12.",
+      123
+     ],
+     [
+      "15.12.",
+      129.22
+     ],
+     [
+      "16.12.",
+      131.4
+     ],
+     [
+      "17.12.",
+      137.5
+     ],
+     [
+      "18.12.",
+      155.07
+     ],
+     [
+      "21.12.",
+      148.5
+     ],
+     [
+      "22.12.",
+      137.85
+     ]
+    ],
+    "ref": 83,
+    "refLabel": "IPO 83 $"
+   }
+  },
+  {
+   "k": "NVDA",
+   "name": "Nvidia",
+   "kurs": "134,91 $",
+   "ch": -4.6,
+   "s": "Rating-Abstufung, Exportgesetz",
+   "hoch": 243.37,
+   "kursZahl": 134.91,
+   "t": "neg",
+   "tl": "Lage: Doppelschlag aus Gesetz und Rating",
+   "pkt": [
+    "Schluss 134,91 $ (−4,6 %); −45 % vom Rekord 243,37 $.",
+    "S&P senkt Kreditrating von AA auf AA−, Ausblick negativ (Exportverstöße, Aufsicht).",
+    "Exportgesetz würde Blackwell beschränken und den H200 erfassen; Trump lässt Unterschrift offen.",
+    "Frist: Ohne Inkrafttreten bis 3.1. verfällt das Gesetz."
+   ],
+   "why": "Einschätzung: Gesetz und Rating-Abstufung treffen Nvidia direkt; der einzige konkrete Gegenpol ist Trumps Zögern beim Unterschreiben. Richtung abwärts, bis die Entscheidung über das Gesetz gefallen ist.",
+   "chart": {
+    "titel": "Monatsschluss 2026",
+    "punkte": [
+     [
+      "Dez 25",
+      186.5
+     ],
+     [
+      "Jan",
+      190.38
+     ],
+     [
+      "Feb",
+      176.49
+     ],
+     [
+      "Mär",
+      173.72
+     ],
+     [
+      "Apr",
+      198.8
+     ],
+     [
+      "Mai",
+      210.32
+     ],
+     [
+      "Jun",
+      199.55
+     ],
+     [
+      "Jul",
+      200.21
+     ],
+     [
+      "Aug",
+      220.18
+     ],
+     [
+      "Sep",
+      228.02
+     ],
+     [
+      "Okt",
+      204.31
+     ],
+     [
+      "Nov",
+      152.31
+     ],
+     [
+      "22.12.",
+      134.91
+     ]
+    ]
+   }
+  },
+  {
+   "k": "AMD",
+   "name": "AMD",
+   "kurs": "475,64 $",
+   "ch": -5.8,
+   "s": "Stärkster Rückgang der vier",
+   "hoch": 658.52,
+   "kursZahl": 475.64,
+   "t": "neg",
+   "tl": "Lage: China-Hoffnung durch Gesetz gedämpft",
+   "pkt": [
+    "Schluss 475,64 $ (−5,8 %); −28 % vom Rekord 658,52 $.",
+    "Laut Reuters fallen vergleichbare AMD-Chips unter die neuen Exportgrenzen.",
+    "Damit ist ein Teil der Rally vom 16./17.12. (+22 %) wieder abgegeben.",
+    "Q4-Prognose ≈ 17 Mrd. $ Umsatz; Wells-Fargo-Ziel 650 $."
+   ],
+   "why": "Einschätzung: Die Rally der Vorwoche beruhte auf der China-Öffnung, die das Gesetz jetzt begrenzt. Das Kerngeschäft wächst belegt, aber kurzfristig fehlt der Treiber. Richtung abwärts bis seitwärts.",
+   "chart": null
+  },
+  {
+   "k": "TSM",
+   "name": "TSMC (ADR)",
+   "kurs": "≈ 347 $",
+   "ch": -3.1,
+   "s": "Mit dem Sektor gefallen",
+   "hoch": 487.47,
+   "kursZahl": 347.09,
+   "t": "neu",
+   "tl": "Lage: Sektorschwäche, eigene Zahlen stark",
+   "pkt": [
+    "ADR ≈ 347 $ (−3,1 %); −29 % vom Hoch 487,47 $.",
+    "In Taipeh −2,3 % auf 2.145 NT$; China macht ≈ 9 % des Umsatzes aus.",
+    "November-Umsatz +63,5 % zum Vorjahr; Q4-Prognose 52,3 bis 54,3 Mrd. $.",
+    "2-nm-Campus in Texas über 22,6 Mrd. $; Goldman-Kursziel 700 $."
+   ],
+   "why": "Einschätzung: TSMC fiel weniger als Nvidia und AMD, weil das Gesetz auf Chipverkäufe nach China zielt und China nur ≈ 9 % des Umsatzes ausmacht. Richtung seitwärts bis zu den Q4-Zahlen Mitte Januar.",
+   "chart": null
+  }
+ ],
+ "changes": [
+  "Chip-Ausverkauf: SOX −4,6 %, Nvidia −4,6 %, AMD −5,8 %, TSMC −3,1 %.",
+  "Trump lässt offen, ob er das Exportgesetz unterschreibt („We'll see“).",
+  "S&P stuft Nvidias Kreditrating auf AA− ab, Ausblick negativ.",
+  "Anthropic −7,2 % auf 137,85 $; Opus 5.6 und Sonnet 5.6 erschienen.",
+  "Verbrauchervertrauen fällt auf 92,2, stärkster Rückgang seit April 2020."
+ ],
+ "watch": [
+  "Heute (23.12.): PCE-Inflation November und finales BIP Q3 (14:30 Uhr).",
+  "24.12.: Börse schließt um 19 Uhr deutscher Zeit; 25.12. geschlossen.",
+  "Bis 3.1.: Trumps Entscheidung über S.6088, sonst verfällt das Gesetz.",
+  "5.1. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
+  "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: nächste Fed-Sitzung."
+ ],
+ "markt": [
+  "S&P 500 7.318,07 (−0,4 %), Nasdaq 24.745,98 (−1,1 %), Dow 49.781,23 (−0,0 %).",
+  "Halbleiterindex SOX −4,6 %; Kospi −2,2 %, TSMC Taipeh −2,3 %.",
+  "Leitzins 4,00–4,25 %, Rendite 10-jähriger US-Anleihen ≈ 5,01 %; WTI 84,53 $ (+3,5 %), Gold 3.615 $.",
+  "Grundlage: Das Exportgesetz und die Nvidia-Abstufung drücken die Chipwerte, schwaches Verbrauchervertrauen und Zinsen über 5 % die Gesamtstimmung. Entlastung bringt nur ein Verzicht Trumps auf die Unterschrift."
+ ],
+ "extra": [],
+ "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
+ "quellen": [
+  {
+   "t": "Vistap Global: Marktbericht 22.12.",
+   "u": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/"
+  },
+  {
+   "t": "Motley Fool: Anthropic 22.12.",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+  },
+  {
+   "t": "JKN: SOX −4,57 %, TSMC-ADR −3,06 %",
+   "u": "https://news.jkn.co.kr/editions/english/post/1188293"
+  },
+  {
+   "t": "24/7 Wall St.: TSMC, SK Hynix, Samsung",
+   "u": "https://247wallst.com/investing/2026/12/22/sk-hynix-samsung-and-tsmc-stocks-slide-as-congress-sends-trump-the-china-chip-bill/"
+  },
+  {
+   "t": "ABC News: Trump zur Unterschrift",
+   "u": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+  },
+  {
+   "t": "Reuters via Investing.com: S&P stuft Nvidia ab",
+   "u": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+  },
+  {
+   "t": "VLSI: S.6088 im Repräsentantenhaus",
+   "u": "https://www.vlsi.kr/en/house-chip-export-controls-s6088-passed-7-facts-en/"
+  },
+  {
+   "t": "Tech Startups: Anthropic sperrt KI-Forschung",
+   "u": "https://techstartups.com/2026/12/21/anthropic-to-block-claude-from-helping-researchers-build-new-ai-models-sparking-industry-backlash/"
+  },
+  {
+   "t": "Energy Connects (Bloomberg): Amazon und Vistra",
+   "u": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
+  }
+ ],
+ "lage": [
+  {
+   "datum": "22.12.",
+   "titel": "Chipwerte brechen nach Exportgesetz ein",
+   "text": "Der Halbleiterindex SOX fiel um 4,6 %: Nvidia −4,6 % auf 134,91 $, AMD −5,8 % auf 475,64 $, TSMC-ADR −3,1 % auf ≈ 347 $, Ausrüster wie KLA, Lam und Applied Materials −5,6 bis −5,9 %. In Asien verloren TSMC (Taipeh) 2,3 %, SK Hynix 5,2 % und Samsung 3,6 %. Auslöser ist das vom Kongress beschlossene Exportgesetz S.6088."
+  },
+  {
+   "datum": "22.12.",
+   "titel": "Trump lässt Unterschrift offen",
+   "text": "Auf die Frage, ob er das Gesetz unterschreibt, sagte Trump: „We'll see, I'm looking at it now.“ Dem Wall Street Journal sagte er, das Gesetz drücke die Kurse der Chipfirmen, das sei „nicht gut für uns, weil wir Chips herstellen“. Das Gesetz würde Nvidias Blackwell-Chips beschränken und auch den H200 erfassen; es verfällt, wenn es bis zum 3.1. nicht in Kraft ist."
+  },
+  {
+   "datum": "22.12.",
+   "titel": "S&P senkt Nvidias Kreditrating",
+   "text": "S&P Global Ratings stufte Nvidia um eine Stufe von AA auf AA− ab, Ausblick negativ. Begründung: mögliche Verstöße gegen Exportregeln, laufende Ermittlungen und Mängel bei der Aufsicht über die Unternehmensführung."
+  },
+  {
+   "datum": "22.12.",
+   "titel": "Anthropic −7,2 %, neue Modelle ohne Kursschub",
+   "text": "Die Aktie schloss bei 137,85 $ (−7,2 %), zweiter Verlusttag seit der Nasdaq-100-Aufnahme und −11 % vom Rekord 155,07 $. Am 21.12. kamen Claude Opus 5.6 und Sonnet 5.6 heraus. Die nächste Lockup-Tranche (303 Mio. Aktien) folgt am 5.1."
+  },
+  {
+   "datum": "22.12.",
+   "titel": "Verbrauchervertrauen bricht ein, Öl steigt",
+   "text": "Der Conference-Board-Index fiel im Dezember auf 92,2 von 102,4 (erwartet ≈ 103), der stärkste Rückgang seit April 2020. US-Öl (WTI) stieg um 3,5 % auf 84,53 $, die 10-jährige Rendite liegt bei ≈ 5,01 %. S&P 500 −0,4 %, Nasdaq −1,1 %, damit endete eine Serie von vier Gewinntagen."
+  },
+  {
+   "datum": "21.12.",
+   "titel": "Kongress beschließt Chip-Exportgesetz mit 331:0",
+   "text": "Kern von S.6088: Lizenzpflicht für starke KI-Chips in Gegnerstaaten, 15 Tage Vorab-Info an den Kongress, China-Lieferungen höchstens 50 % der US-Mengen, Standortprüfung ohne Abschaltpflicht, Strafen bis 1,2 Mio. $. H200-Verkäufe bleiben mit Genehmigung möglich."
+  },
+  {
+   "datum": "18.–21.12.",
+   "titel": "Anthropic sperrt KI-Forschung in kommenden Modellen",
+   "text": "Laut Blogbeitrag vom 18.12. blockiert das nächste Claude-Opus-Modell Hilfe bei der Vortrainings-Forschung; der nächste große Trainingslauf verschiebt sich um mindestens sechs Wochen. Nvidia kommentierte auf X: „Trying to restrict research confuses us.“"
+  },
+  {
+   "datum": "19.–21.12.",
+   "titel": "Amazon plant 12 Mini-Reaktoren bei Vistra",
+   "text": "Laut Bloomberg will Amazon in bis zu 12 kleine Reaktoren (zusammen bis 960 MW) am Vistra-Standort Beaver Valley investieren und 1,8 GW Strom für 20 Jahre kaufen. Strom bleibt der Engpass für neue Rechenzentren."
+  }
+ ],
+ "branchenStand": "Stand 23.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchen": [
+  {
+   "name": "Cybersicherheit",
+   "datum": "11.12.",
+   "ausloeser": "Trump unterzeichnet Sicherheits-Memorandum NSPM-19 gegen KI-gestützte Cyberangriffe",
+   "was": "Bundesbehörden müssen ihre ans Internet angebundenen Systeme erfassen, Risiken bewerten, veraltete Technik ersetzen und KI zur Abwehr einsetzen. Betreiber kritischer Infrastruktur sollen Ersatzpläne für alte IT- und Steuerungstechnik oder Zero-Trust-Architektur erstellen.",
+   "warum": "Das ist ein staatlicher Auftrag zum Aufrüsten, nicht nur eine Absichtserklärung. Am selben Tag meldete Accenture, dass nur 10 % der großen Firmen ihre KI-Werkzeuge ausreichend absichern. Gen Digital stieg am 14.12. nachbörslich um 4,4 %, Palo Alto und Fortinet leicht.",
+   "risiko": "Im Memorandum stehen keine festen Budgets. Viele Cyberwerte sind hoch bewertet und hängen am allgemeinen Tech-Sentiment.",
+   "staerke": "hoch",
+   "beispiele": [
+    {
+     "tk": "CRWD",
+     "name": "CrowdStrike"
+    },
+    {
+     "tk": "PANW",
+     "name": "Palo Alto Networks"
+    },
+    {
+     "tk": "FTNT",
+     "name": "Fortinet"
+    },
+    {
+     "tk": "ZS",
+     "name": "Zscaler"
+    },
+    {
+     "tk": "GEN",
+     "name": "Gen Digital"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Cybersecurity Dive: Trump-Memorandum",
+     "u": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
+    },
+    {
+     "t": "Federal News Network",
+     "u": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
+    }
+   ]
+  },
+  {
+   "name": "Airlines und Reisen",
+   "datum": "11.12.",
+   "ausloeser": "Ölpreis fällt auf den tiefsten Stand seit August, Hoffnung auf Ende der Iran-Kämpfe",
+   "was": "WTI fiel an einem Tag um rund 6 % auf ≈ 77 $ je Barrel; Anfang November lag er noch über 100 $. Das US-Repräsentantenhaus stimmte dafür, die Kämpfe gegen Iran ohne Zustimmung des Kongresses zu beenden, und in Israel wurde der Premierminister abgesetzt.",
+   "warum": "Kerosin ist für Airlines einer der größten Kostenblöcke. Sinkt der Ölpreis dauerhaft, steigen die Margen direkt. United schloss +11 %, Delta und Southwest je ≈ +7 bis 8 %, Kreuzfahrtwerte ≈ +3 %.",
+   "risiko": "Hängt stark an der Geopolitik. Flammt der Konflikt wieder auf, dreht der Effekt schnell. Ölwerte fielen im Gegenzug deutlich.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "UAL",
+     "name": "United Airlines"
+    },
+    {
+     "tk": "DAL",
+     "name": "Delta"
+    },
+    {
+     "tk": "LUV",
+     "name": "Southwest"
+    },
+    {
+     "tk": "LHA",
+     "name": "Lufthansa (Xetra)"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Yahoo Finance: Marktbericht 11.12.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
+    }
+   ]
+  },
+  {
+   "name": "Strom- und Notstromtechnik für Rechenzentren",
+   "datum": "14.12.",
+   "ausloeser": "Generac: Auftragsbestand im Rechenzentrums-Geschäft fast verdreifacht",
+   "was": "Generac meldet ≈ 4,5 Mrd. $ Auftragsbestand für Rechenzentren und hat einen Liefervertrag mit Amazon (AWS) über bis zu 8 Mrd. $ (seit September, erste ≈ 2,4 Mrd. $ in 2027/28). Die Aktie stieg am 14.12. nachbörslich ≈ 4 %. Diskutiert werden zudem Abgaben für US-Konzerne, die Rechenzentren im Ausland bauen.",
+   "warum": "Egal welcher Chiphersteller gewinnt: Jedes neue Rechenzentrum braucht Stromversorgung, Notstrom und Kühlung. Diese Zulieferer profitieren breiter als einzelne Chipwerte.",
+   "risiko": "Gegenbeispiel diese Woche: Nscale stoppt den Bau eines Rechenzentrums wegen fehlender Finanzierung. Stockt der Ausbau, trifft es auch diese Zulieferer. Quelle zu den Zahlen vom 14.12. ist ein ungeprüfter Finanzdienst.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "GNRC",
+     "name": "Generac"
+    },
+    {
+     "tk": "VRT",
+     "name": "Vertiv"
+    },
+    {
+     "tk": "ETN",
+     "name": "Eaton"
+    },
+    {
+     "tk": "ENR",
+     "name": "Siemens Energy (Xetra)"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "DCD: Generac-Amazon-Vertrag",
+     "u": "https://datacenterdynamics.com/en/news/generac-signs-8bn-back-up-generator-deal-with-amazon"
+    },
+    {
+     "t": "Finexus: Generac 14.12.",
+     "u": "https://api.finexus.net/api/news/earnings/138135/html"
+    }
+   ]
+  },
+  {
+   "name": "Biotech",
+   "datum": "17. und 27.12.",
+   "ausloeser": "Branchen-ETF XBI +13 % in zwei Wochen, wichtige FDA-Entscheidungen stehen an",
+   "was": "Der Biotech-ETF XBI stieg vom 17.11. bis 2.12. von 145,29 $ auf 164,29 $ (+13,1 %, seit Jahresbeginn +34,7 %). Am 17.12. entscheidet die FDA über Corcepts Mittel Relacorilant (Cushing-Syndrom), am 27.12. über Praxis' Relutrigine (Epilepsie). Diese Woche läuft der große Hämatologie-Kongress ASH.",
+   "warum": "Biotech läuft weitgehend unabhängig vom KI-Handel. Zulassungen können einzelne Werte stark bewegen, und große Pharmakonzerne kaufen gern zu.",
+   "risiko": "FDA-Entscheidungen sind Ja-oder-Nein-Ereignisse mit großen Kurssprüngen in beide Richtungen. Steigende Zinsen belasten forschungsintensive Firmen ohne Gewinn.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "XBI",
+     "name": "SPDR S&P Biotech ETF"
+    },
+    {
+     "tk": "CORT",
+     "name": "Corcept"
+    },
+    {
+     "tk": "PRAX",
+     "name": "Praxis Precision"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "FinScans: Biotech-ETF +13 %",
+     "u": "https://finscans.com/news/2026/12/03/biotech-etf-rallies-13-as-december-medical-meetings-and-fda"
+    }
+   ]
+  },
+  {
+   "name": "Speicherchips (Memory)",
+   "datum": "16. und 17.12.",
+   "ausloeser": "Apple-Micron-Deal (8,5 Mrd. $) und Microns Rekordquartal",
+   "was": "Am 16.12. kündigten Apple und Micron 8,5 Mrd. $ für Speicherchip-Fertigung in den USA an. Am 17.12. meldete Micron 63,6 Mrd. $ Umsatz (+366 %) und 87 % Bruttomarge, Prognose 68 Mrd. $; HBM für 2027 ist ausverkauft.",
+   "warum": "Volle Auftragsbücher bis 2027 und ein fester Großabnehmer sichern Auslastung. Micron erwartet knappes Angebot bis 2028.",
+   "risiko": "Trotz Rekordzahlen fiel Micron am 18.12. um 6,2 %, Sandisk um 4,4 %: Die Prognose von 68 Mrd. $ lag unter den erhofften 70 Mrd. $. Der Chef nannte Exportlizenzen und Rechenzentrums-Finanzierung als Dämpfer; die Aktien sind 2026 schon stark gestiegen.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "MU",
+     "name": "Micron"
+    },
+    {
+     "tk": "SNDK",
+     "name": "Sandisk"
+    },
+    {
+     "tk": "WDC",
+     "name": "Western Digital"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "StockAnalysis: Micron Q1 2027",
+     "u": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+    },
+    {
+     "t": "Yahoo Finance: Micron und Apple",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+    }
+   ]
+  },
+  {
+   "name": "Kernkraft und Mini-Reaktoren",
+   "datum": "19.–21.12.",
+   "ausloeser": "Amazon will 12 Mini-Reaktoren bei Vistra mitfinanzieren",
+   "was": "Laut Bloomberg (19.12.) plant Amazon Investitionen in bis zu 12 Reaktoren vom Typ X-Energy Xe-100 (zusammen bis 960 MW) am Vistra-Standort Beaver Valley in Pennsylvania, dazu einen 20-Jahres-Stromvertrag über 1,8 GW aus den bestehenden Reaktoren. Vistra stieg am 21.12. um rund 6,5 %.",
+   "warum": "Rechenzentren brauchen dauerhaft verfügbaren Strom; ein Hyperscaler als Abnehmer und Geldgeber macht neue Reaktorprojekte finanzierbar. Am 18.12. genehmigte Texas bereits einen Amazon-Stromvertrag mit Vistras Kraftwerk Comanche Peak.",
+   "risiko": "Beide Firmen haben den Plan nicht bestätigt, ein Bautermin fehlt. Mini-Reaktoren sind kommerziell noch nicht erprobt, Genehmigungen dauern Jahre.",
+   "staerke": "mittel",
+   "beispiele": [
+    {
+     "tk": "VST",
+     "name": "Vistra"
+    },
+    {
+     "tk": "CEG",
+     "name": "Constellation Energy"
+    },
+    {
+     "tk": "OKLO",
+     "name": "Oklo"
+    }
+   ],
+   "quellen": [
+    {
+     "t": "Energy Connects (Bloomberg): Amazon und Vistra",
+     "u": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
+    },
+    {
+     "t": "ANS: Texas genehmigt Comanche-Peak-Vertrag",
+     "u": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/"
+    }
+   ]
+  }
+ ]
+}
