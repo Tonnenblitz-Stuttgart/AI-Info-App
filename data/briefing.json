@@ -1,27 +1,27 @@
 {
- "datum": "2026-12-23",
- "datumText": "Mittwoch, 23. Dezember 2026",
- "stand": "Stand: 23.12.2026, 8:05 Uhr · Schlusskurse vom 22.12.",
- "headline": "Chipwerte fallen nach Exportgesetz, Trump lässt Unterschrift offen",
- "lead": "Nach dem Kongressbeschluss zum Chip-Exportgesetz fiel der Halbleiterindex um 4,6 %, Nvidia verlor 4,6 %, AMD 5,8 % und TSMC 3,1 %. S&P senkte zusätzlich Nvidias Kreditrating auf AA−, Trump sagte zur Unterschrift nur „We'll see“. Anthropic fiel um 7,2 % auf 137,85 $, das Verbrauchervertrauen sank so stark wie seit April 2020 nicht mehr.",
+ "datum": "2026-12-24",
+ "datumText": "Donnerstag, 24. Dezember 2026",
+ "stand": "Stand: 24.12.2026, 8:05 Uhr · Schlusskurse vom 23.12.",
+ "headline": "Trump stellt sich gegen das Chip-Exportgesetz, Chipwerte und Anthropic erholen sich",
+ "lead": "Trump warnte, das vom Kongress beschlossene Chip-Exportgesetz führe zu einem „großen Handelskrieg“, und die USA verlängerten den Handelsfrieden mit China bis Juli 2027. Anthropic stieg um 10,9 % auf 152,89 $, Nvidia um 4,4 %, AMD um 2,5 %. Die PCE-Inflation liegt bei 3,8 %, die 10-jährige Rendite bei ≈ 5,02 %.",
  "aktien": [
   {
    "k": "ANT",
    "name": "Anthropic",
-   "kurs": "137,85 $",
-   "ch": -7.2,
-   "s": "−11 % vom Rekord, +66 % seit IPO",
+   "kurs": "152,89 $",
+   "ch": 10.9,
+   "s": "+84 % seit IPO, −1 % vom Rekord",
    "hoch": 155.07,
-   "kursZahl": 137.85,
-   "t": "neg",
-   "tl": "Lage: zweiter Verlusttag nach Indexaufnahme",
+   "kursZahl": 152.89,
+   "t": "pos",
+   "tl": "Lage: kräftige Erholung, Jefferies bestätigt",
    "pkt": [
-    "Schluss 137,85 $ (−7,2 %); Rekord 155,07 $ am 18.12.",
-    "Claude Opus 5.6 und Sonnet 5.6 seit 21.12. verfügbar, ohne Kursschub.",
-    "Chip-Ausverkauf nach dem Exportgesetz belastet KI-Werte insgesamt.",
-    "Lockup-Tranchen: 5.1. (303 Mio. Aktien) und 19.1. (353 Mio.)."
+    "Schluss 152,89 $ (+10,9 %), knapp unter dem Rekord von 155,07 $ (18.12.).",
+    "Jefferies bestätigt Top-Wert nach dem Start von Claude Opus 5.6 und Sonnet 5.6.",
+    "+71 % in einem Monat.",
+    "Nächste Lockup-Tranche: 5.1. (303 Mio. Aktien), dann 19.1. (353 Mio.)."
    ],
-   "why": "Einschätzung: Nach dem Ende der Indexkäufe fällt die Aktie den zweiten Tag deutlich, und am 5. Januar werden 303 Mio. weitere Aktien handelbar. Richtung abwärts bis nach der Lockup-Tranche.",
+   "why": "Einschätzung: Die neuen Modelle und die Analystenbestätigung haben die zwei Verlusttage fast vollständig aufgeholt. Gegen weitere Gewinne steht die Lockup-Tranche am 5. Januar. Richtung seitwärts bis dahin.",
    "chart": {
     "titel": "Seit dem Börsengang, tägliche Schlusskurse",
     "punkte": [
@@ -116,6 +116,10 @@
      [
       "22.12.",
       137.85
+     ],
+     [
+      "23.12.",
+      152.89
      ]
     ],
     "ref": 83,
@@ -125,20 +129,20 @@
   {
    "k": "NVDA",
    "name": "Nvidia",
-   "kurs": "134,91 $",
-   "ch": -4.6,
-   "s": "Rating-Abstufung, Exportgesetz",
+   "kurs": "≈ 140,79 $",
+   "ch": 4.4,
+   "s": "Erholung nach Trumps Aussage",
    "hoch": 243.37,
-   "kursZahl": 134.91,
-   "t": "neg",
-   "tl": "Lage: Doppelschlag aus Gesetz und Rating",
+   "kursZahl": 140.79,
+   "t": "neu",
+   "tl": "Lage: Trump stellt sich gegen das Exportgesetz",
    "pkt": [
-    "Schluss 134,91 $ (−4,6 %); −45 % vom Rekord 243,37 $.",
-    "S&P senkt Kreditrating von AA auf AA−, Ausblick negativ (Exportverstöße, Aufsicht).",
-    "Exportgesetz würde Blackwell beschränken und den H200 erfassen; Trump lässt Unterschrift offen.",
-    "Frist: Ohne Inkrafttreten bis 3.1. verfällt das Gesetz."
+    "≈ 140,79 $ (+4,4 %); −42 % vom Rekord 243,37 $.",
+    "Trump: Gesetz führt zu „großem Handelskrieg“; Verkauf an China außer Blackwell befürwortet.",
+    "Handelsfrieden mit China bis 10.7.2027 verlängert.",
+    "S&P-Rating seit 22.12. AA−, Ausblick negativ."
    ],
-   "why": "Einschätzung: Gesetz und Rating-Abstufung treffen Nvidia direkt; der einzige konkrete Gegenpol ist Trumps Zögern beim Unterschreiben. Richtung abwärts, bis die Entscheidung über das Gesetz gefallen ist.",
+   "why": "Einschätzung: Trumps offene Ablehnung des Gesetzes und der verlängerte Handelsfrieden haben den Kursrutsch vom Montag ausgeglichen. Ob das Gesetz in Kraft tritt, entscheidet sich bis Anfang Januar. Richtung seitwärts bis zur Entscheidung.",
    "chart": {
     "titel": "Monatsschluss 2026",
     "punkte": [
@@ -191,8 +195,8 @@
       152.31
      ],
      [
-      "22.12.",
-      134.91
+      "23.12.",
+      140.79
      ]
     ]
    }
@@ -200,134 +204,130 @@
   {
    "k": "AMD",
    "name": "AMD",
-   "kurs": "475,64 $",
-   "ch": -5.8,
-   "s": "Stärkster Rückgang der vier",
+   "kurs": "≈ 487,63 $",
+   "ch": 2.5,
+   "s": "Teilweise Erholung",
    "hoch": 658.52,
-   "kursZahl": 475.64,
-   "t": "neg",
-   "tl": "Lage: China-Hoffnung durch Gesetz gedämpft",
+   "kursZahl": 487.63,
+   "t": "neu",
+   "tl": "Lage: Erholung, Gesetz noch offen",
    "pkt": [
-    "Schluss 475,64 $ (−5,8 %); −28 % vom Rekord 658,52 $.",
-    "Laut Reuters fallen vergleichbare AMD-Chips unter die neuen Exportgrenzen.",
-    "Damit ist ein Teil der Rally vom 16./17.12. (+22 %) wieder abgegeben.",
+    "≈ 487,63 $ (+2,5 %) nach −5,8 % am Vortag; −26 % vom Rekord 658,52 $.",
+    "Vergleichbare AMD-Chips fallen unter das Exportgesetz, das Trump noch nicht unterschrieben hat.",
+    "Handelsfrieden mit China bis 10.7.2027 verlängert.",
     "Q4-Prognose ≈ 17 Mrd. $ Umsatz; Wells-Fargo-Ziel 650 $."
    ],
-   "why": "Einschätzung: Die Rally der Vorwoche beruhte auf der China-Öffnung, die das Gesetz jetzt begrenzt. Das Kerngeschäft wächst belegt, aber kurzfristig fehlt der Treiber. Richtung abwärts bis seitwärts.",
+   "why": "Einschätzung: AMD hat weniger aufgeholt als Nvidia; das Exportgesetz bleibt die offene Frage für das China-Geschäft. Richtung seitwärts bis zur Entscheidung über das Gesetz.",
    "chart": null
   },
   {
    "k": "TSM",
    "name": "TSMC (ADR)",
    "kurs": "≈ 347 $",
-   "ch": -3.1,
-   "s": "Mit dem Sektor gefallen",
+   "ch": 0.1,
+   "s": "Kaum verändert",
    "hoch": 487.47,
-   "kursZahl": 347.09,
+   "kursZahl": 347.5,
    "t": "neu",
-   "tl": "Lage: Sektorschwäche, eigene Zahlen stark",
+   "tl": "Lage: stabil, Taiwan erholt sich",
    "pkt": [
-    "ADR ≈ 347 $ (−3,1 %); −29 % vom Hoch 487,47 $.",
-    "In Taipeh −2,3 % auf 2.145 NT$; China macht ≈ 9 % des Umsatzes aus.",
-    "November-Umsatz +63,5 % zum Vorjahr; Q4-Prognose 52,3 bis 54,3 Mrd. $.",
-    "2-nm-Campus in Texas über 22,6 Mrd. $; Goldman-Kursziel 700 $."
+    "ADR ≈ 347 $ (≈ +0,1 % im späten Handel); −29 % vom Hoch 487,47 $.",
+    "Taiwans Börse erholte sich am 24.12. um rund 2 % nach der Verlängerung des Handelsfriedens.",
+    "Für die Q4-Prognose braucht TSMC im Dezember ≈ 17 Mrd. $ Umsatz.",
+    "Q4-Zahlen Mitte Januar."
    ],
-   "why": "Einschätzung: TSMC fiel weniger als Nvidia und AMD, weil das Gesetz auf Chipverkäufe nach China zielt und China nur ≈ 9 % des Umsatzes ausmacht. Richtung seitwärts bis zu den Q4-Zahlen Mitte Januar.",
+   "why": "Einschätzung: TSMC folgte der Erholung am 23.12. nicht, die Börse in Taipeh zog heute nach. Umsatzwachstum und Prognose sind belegt. Richtung aufwärts bis zu den Q4-Zahlen.",
    "chart": null
   }
  ],
  "changes": [
-  "Chip-Ausverkauf: SOX −4,6 %, Nvidia −4,6 %, AMD −5,8 %, TSMC −3,1 %.",
-  "Trump lässt offen, ob er das Exportgesetz unterschreibt („We'll see“).",
-  "S&P stuft Nvidias Kreditrating auf AA− ab, Ausblick negativ.",
-  "Anthropic −7,2 % auf 137,85 $; Opus 5.6 und Sonnet 5.6 erschienen.",
-  "Verbrauchervertrauen fällt auf 92,2, stärkster Rückgang seit April 2020."
+  "Anthropic +10,9 % auf 152,89 $; Jefferies bestätigt nach Opus 5.6 und Sonnet 5.6.",
+  "Trump warnt, das Exportgesetz führe zu einem „großen Handelskrieg“; noch nicht unterschrieben.",
+  "USA und China verlängern den Handelsfrieden bis 10.7.2027.",
+  "Nvidia +4,4 %, AMD +2,5 %; S&P 500 +0,8 %, Dow über 50.000.",
+  "PCE-Inflation 3,8 %, Kernrate 3,4 %.",
+  "Fortinet auf Rekordhoch; Cybersecurity-Werte leicht im Plus."
  ],
  "watch": [
-  "Heute (23.12.): PCE-Inflation November und finales BIP Q3 (14:30 Uhr).",
-  "24.12.: Börse schließt um 19 Uhr deutscher Zeit; 25.12. geschlossen.",
-  "Bis 3.1.: Trumps Entscheidung über S.6088, sonst verfällt das Gesetz.",
+  "Heute (24.12.): Börse schließt um 19 Uhr deutscher Zeit; 25.12. geschlossen.",
+  "Bis Anfang Januar: Trumps Entscheidung über S.6088 (10-Tage-Frist).",
   "5.1. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
+  "10.1.: Chinas Aussetzung der Exportkontrollen für Seltene Erden endet.",
   "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: nächste Fed-Sitzung."
  ],
  "markt": [
-  "S&P 500 7.318,07 (−0,4 %), Nasdaq 24.745,98 (−1,1 %), Dow 49.781,23 (−0,0 %).",
-  "Halbleiterindex SOX −4,6 %; Kospi −2,2 %, TSMC Taipeh −2,3 %.",
-  "Leitzins 4,00–4,25 %, Rendite 10-jähriger US-Anleihen ≈ 5,01 %; WTI 84,53 $ (+3,5 %), Gold 3.615 $.",
-  "Grundlage: Das Exportgesetz und die Nvidia-Abstufung drücken die Chipwerte, schwaches Verbrauchervertrauen und Zinsen über 5 % die Gesamtstimmung. Entlastung bringt nur ein Verzicht Trumps auf die Unterschrift."
+  "S&P 500 7.378,44 (+0,8 %), Nasdaq 25.028,96 (+1,1 %), Dow 50.106,46 (+0,7 %).",
+  "Rendite 10-jähriger US-Anleihen ≈ 5,02 %; WTI 81,29 $ (−3,6 %), Gold 3.623 $.",
+  "PCE 3,8 %, Kern 3,4 %; Q4-BIP-Schätzung (Atlanta Fed) 0,8 %; Bank of Canada erhöht auf 2,75 %.",
+  "Grundlage: Trumps Ablehnung des Exportgesetzes und der verlängerte Handelsfrieden stützen die Chipwerte. Gegenwind bleiben Inflation nahe 4 %, Zinsen über 5 % und eine schwächere Konjunktur."
  ],
  "extra": [
   {
    "tk": "CRWD",
    "name": "CrowdStrike",
    "gruppe": "Cybersecurity",
-   "kurs": "≈ 253,70 $",
-   "kursZahl": 253.66,
-   "ch": -1.0,
+   "kurs": "≈ 256,65 $",
+   "kursZahl": 256.65,
+   "ch": 1.3,
    "hoch": 286.99,
    "t": "pos",
-   "tl": "Lage: kräftig gestiegen, kurz vor dem Hoch",
+   "tl": "Lage: leicht fester, 11 % unter dem Hoch",
    "pkt": [
-    "≈ 253,70 $ am 22.12. im Handel (−1,0 %); am 18.12. +5,8 % auf 255,14 $.",
-    "52-Wochen-Spanne 85,68 bis 286,99 $, +110 % in einem Jahr.",
-    "Bringt die Falcon-Plattform auf Perplexitys „Computer“ (Mitte Dezember).",
-    "Insider verkauften in 12 Monaten Aktien für 866,8 Mio. $, keine Käufe."
+    "≈ 256,65 $ am 23.12. mittags (+1,3 %); Schluss 22.12. ≈ 253,46 $.",
+    "52-Wochen-Hoch 286,99 $, +110 % in einem Jahr.",
+    "Sektor-Rückenwind seit 18.12.: BofA-Studie, Microsofts vorgezogene Verschlüsselungsfrist."
    ],
-   "why": "Einschätzung: Der Sektor-Rückenwind vom 18.12. (BofA-Studie, Microsofts vorgezogene Verschlüsselungsfrist) ist belegt, die Aktie liegt 12 % unter dem Hoch. Die Bewertung ist mit einem KGV von über 2.000 extrem hoch. Richtung aufwärts, mit großen Ausschlägen."
+   "why": "Einschätzung: Belegter Sektor-Rückenwind, aber sehr hohe Bewertung (KGV über 2.000). Richtung aufwärts, mit großen Ausschlägen."
   },
   {
    "tk": "PANW",
    "name": "Palo Alto Networks",
    "gruppe": "Cybersecurity",
-   "kurs": "≈ 492,75 $",
-   "kursZahl": 492.75,
-   "ch": -0.1,
+   "kurs": "≈ 498,28 $",
+   "kursZahl": 498.28,
+   "ch": 1.1,
    "hoch": 503.5,
    "t": "pos",
-   "tl": "Lage: Rekordjahr, knapp unter dem Allzeithoch",
+   "tl": "Lage: nahe Allzeithoch",
    "pkt": [
-    "≈ 492,75 $ am 22.12. im Handel (−0,1 %); Rekordschluss 493,26 $ am 21.12., Allzeithoch 503,50 $ am 18.12.",
-    "+168 % seit Jahresbeginn, bestes Jahr der Firmengeschichte.",
-    "Umsatz im Quartal bis 31.10. +39 % auf 3,44 Mrd. $ (inkl. Zukäufe).",
-    "Wells Fargo hebt Kursziel auf 540 $; offen: Klage wegen Vertriebsangaben (Ende November)."
+    "≈ 498,28 $ am 23.12. mittags (+1,1 %); Allzeithoch 503,50 $ (18.12.).",
+    "+168 % seit Jahresbeginn; Umsatz im letzten Quartal +39 % auf 3,44 Mrd. $.",
+    "Wells Fargo: Kursziel 540 $; offen: Klage wegen Vertriebsangaben (Ende November)."
    ],
-   "why": "Einschätzung: Wachstum von 39 % und neue Kursziele tragen den Rekordlauf. Offenes Risiko ist die Klage wegen Vertriebsangaben aus dem November. Richtung aufwärts."
+   "why": "Einschätzung: Wachstum und Kursziele tragen den Rekordlauf. Richtung aufwärts, die Klage bleibt das offene Risiko."
   },
   {
    "tk": "FTNT",
    "name": "Fortinet",
    "gruppe": "Cybersecurity",
-   "kurs": "≈ 196 $",
-   "kursZahl": 196.03,
-   "ch": 0.5,
-   "hoch": 197.13,
+   "kurs": "≈ 199,90 $",
+   "kursZahl": 199.9,
+   "ch": 1.6,
+   "hoch": 199.9,
    "t": "pos",
-   "tl": "Lage: am Rekordhoch",
+   "tl": "Lage: neues Rekordhoch",
    "pkt": [
-    "≈ 196 $ am 22.12. im Handel (+0,5 %); Rekordschluss 195,13 $ am 21.12. (+2,8 %).",
-    "+146 % seit Jahresbeginn; 52-Wochen-Hoch 197,13 $.",
-    "Umsatz im letzten Quartal +20 % auf 2,08 Mrd. $.",
-    "Profitiert von Firewall-Erneuerungen und der Umstellung auf neue Verschlüsselung."
+    "≈ 199,90 $ am 23.12. (+1,6 %), über dem bisherigen 52-Wochen-Hoch von 197,13 $.",
+    "+146 % seit Jahresbeginn; Umsatz im letzten Quartal +20 % auf 2,08 Mrd. $."
    ],
-   "why": "Einschätzung: Rekordhoch, belegtes Umsatzwachstum von 20 % und Sektor-Rückenwind. Nach +146 % in diesem Jahr ist viel davon eingepreist. Richtung aufwärts, langsamer als bisher."
+   "why": "Einschätzung: Neues Hoch mit belegtem Wachstum, viel ist aber eingepreist. Richtung aufwärts, langsamer."
   },
   {
    "tk": "ZS",
    "name": "Zscaler",
    "gruppe": "Cybersecurity",
-   "kurs": "≈ 292 $",
-   "kursZahl": 291.92,
-   "ch": 9.0,
+   "kurs": "284,45 $",
+   "kursZahl": 284.45,
+   "ch": 5.8,
    "hoch": 309.58,
    "t": "pos",
-   "tl": "Lage: Erholung nach Abstufung Anfang Dezember",
+   "tl": "Lage: Erholung nach Abstufung",
    "pkt": [
-    "291,92 $ am 18.12. (+9,0 %), letzter belegter Schlusskurs.",
-    "52-Wochen-Hoch 309,58 $; −6 % davon entfernt.",
-    "Am 7.12. −7,8 % nach einer Analysten-Abstufung, seitdem wieder erholt.",
-    "Treiber am 18.12.: Rally im ganzen Sektor, keine Firmennachricht."
+    "Schluss 284,45 $ am 18.12. (+5,8 %), letzter belegter Schlusskurs; 52-Wochen-Hoch 309,58 $.",
+    "Am 7.12. −7,8 % nach Analysten-Abstufung, seitdem erholt.",
+    "Kein neuer belegter Kurs seit 18.12."
    ],
-   "why": "Einschätzung: Die Aktie hat den Rückschlag nach der Abstufung vom 7.12. aufgeholt, getragen vom Sektor, nicht von eigenen Nachrichten. Richtung seitwärts bis aufwärts."
+   "why": "Einschätzung: Vom Sektor getragen, ohne eigene neue Nachrichten. Richtung seitwärts bis aufwärts."
   },
   {
    "tk": "GEN",
@@ -338,141 +338,102 @@
    "ch": 3.7,
    "hoch": 33.07,
    "t": "neu",
-   "tl": "Lage: stabil, Verbrauchergeschäft (Norton, Avast)",
+   "tl": "Lage: stabil, Privatkundengeschäft",
    "pkt": [
-    "32,00 $ am 18.12. (+3,7 %), letzter belegter Schlusskurs; 52-Wochen-Hoch 33,07 $.",
-    "+20 % seit Jahresbeginn, deutlich weniger als Firmenkunden-Anbieter.",
-    "Quartal bis Oktober: Umsatz +12 % auf 1,37 Mrd. $, Gewinn je Aktie 0,74 $ (erwartet 0,72 $).",
-    "Wells Fargo: Kursziel 30 $ (vorher 28 $), Einstufung neutral, unter dem Kurs."
+    "32,00 $ am 18.12. (+3,7 %), letzter belegter Kurs; 52-Wochen-Hoch 33,07 $.",
+    "Quartal bis Oktober: Umsatz +12 % auf 1,37 Mrd. $.",
+    "Wells Fargo: Kursziel 30 $ (neutral), unter dem Kurs."
    ],
-   "why": "Einschätzung: Solides, aber langsameres Wachstum im Privatkundengeschäft; das neue Kursziel liegt unter dem aktuellen Kurs. Richtung seitwärts."
+   "why": "Einschätzung: Solides, aber langsameres Wachstum; das Kursziel liegt unter dem Kurs. Richtung seitwärts."
   }
  ],
  "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
   {
-   "t": "Vistap Global: Marktbericht 22.12.",
-   "u": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/"
+   "t": "investingLive: Marktbericht 23.12. mit PCE",
+   "u": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-23-dec-its-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/"
   },
   {
-   "t": "Motley Fool: Anthropic 22.12.",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+   "t": "Stock Titan: Handelsfrieden und Trump-Zitate",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
   },
   {
-   "t": "JKN: SOX −4,57 %, TSMC-ADR −3,06 %",
-   "u": "https://news.jkn.co.kr/editions/english/post/1188293"
+   "t": "SBS: Nvidia +4 %, Anthropic +11 %",
+   "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008907764"
   },
   {
-   "t": "24/7 Wall St.: TSMC, SK Hynix, Samsung",
-   "u": "https://247wallst.com/investing/2026/12/22/sk-hynix-samsung-and-tsmc-stocks-slide-as-congress-sends-trump-the-china-chip-bill/"
+   "t": "TokenPost: Anthropic schließt bei 152,89 $",
+   "u": "https://www.tokenpost.com/news/investing/81537"
   },
   {
-   "t": "ABC News: Trump zur Unterschrift",
-   "u": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+   "t": "GuruFocus: Jefferies bestätigt Anthropic",
+   "u": "https://www.gurufocus.com/news/9269527/ant-stock-jumps-11-as-jefferies-reaffirms-top-pick"
+  },
+  {
+   "t": "Quartz: Trump warnt vor Handelskrieg",
+   "u": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
+  },
+  {
+   "t": "MarketBeat: Cybersecurity-Kurse 23.12.",
+   "u": "https://www.marketbeat.com/instant-alerts/list-promising-cybersecurity-stocks-worth-watching-december-23rd-2026-12-23/"
+  },
+  {
+   "t": "24/7 Wall St.: Rekordjahr Palo Alto, Fortinet",
+   "u": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/"
+  },
+  {
+   "t": "StockAnalysis: Zscaler-Kurse",
+   "u": "https://stockanalysis.com/stocks/zs/history/"
   },
   {
    "t": "Reuters via Investing.com: S&P stuft Nvidia ab",
    "u": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
-  },
-  {
-   "t": "VLSI: S.6088 im Repräsentantenhaus",
-   "u": "https://www.vlsi.kr/en/house-chip-export-controls-s6088-passed-7-facts-en/"
-  },
-  {
-   "t": "Tech Startups: Anthropic sperrt KI-Forschung",
-   "u": "https://techstartups.com/2026/12/21/anthropic-to-block-claude-from-helping-researchers-build-new-ai-models-sparking-industry-backlash/"
-  },
-  {
-   "t": "Energy Connects (Bloomberg): Amazon und Vistra",
-   "u": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
   }
  ],
  "lage": [
   {
-   "datum": "22.12.",
-   "titel": "Chipwerte brechen nach Exportgesetz ein",
-   "text": "Der Halbleiterindex SOX fiel um 4,6 %: Nvidia −4,6 % auf 134,91 $, AMD −5,8 % auf 475,64 $, TSMC-ADR −3,1 % auf ≈ 347 $, Ausrüster wie KLA, Lam und Applied Materials −5,6 bis −5,9 %. In Asien verloren TSMC (Taipeh) 2,3 %, SK Hynix 5,2 % und Samsung 3,6 %. Auslöser ist das vom Kongress beschlossene Exportgesetz S.6088."
+   "datum": "23.12.",
+   "titel": "Trump: Exportgesetz führt zu „großem Handelskrieg“",
+   "text": "Trump schrieb dem Wall Street Journal, das Chip-Exportgesetz S.6088 würde „likely cause a large-scale trade war, and worse“; China solle man „alles außer Blackwell und künftigen Spitzenchips“ verkaufen. Ein Veto hat er nicht angekündigt, unterschrieben ist das Gesetz nicht; ihm bleiben 10 Tage."
   },
   {
-   "datum": "22.12.",
-   "titel": "Trump lässt Unterschrift offen",
-   "text": "Auf die Frage, ob er das Gesetz unterschreibt, sagte Trump: „We'll see, I'm looking at it now.“ Dem Wall Street Journal sagte er, das Gesetz drücke die Kurse der Chipfirmen, das sei „nicht gut für uns, weil wir Chips herstellen“. Das Gesetz würde Nvidias Blackwell-Chips beschränken und auch den H200 erfassen; es verfällt, wenn es bis zum 3.1. nicht in Kraft ist."
+   "datum": "23.12.",
+   "titel": "USA und China verlängern Handelsfrieden um sechs Monate",
+   "text": "Finanzminister Bessent und Handelsbeauftragter Greer gaben kurz vor Börsenschluss die Verlängerung des Busan-Abkommens bis 10. Juli 2027 bekannt. Chinas Aussetzung der Exportkontrollen für Seltene Erden läuft dagegen nur bis 10. Januar, eine Nachfolgeregel fehlt."
+  },
+  {
+   "datum": "23.12.",
+   "titel": "Chipwerte und Anthropic erholen sich",
+   "text": "Anthropic +10,9 % auf 152,89 $, Jefferies bestätigte die Aktie nach dem Start von Claude Opus 5.6 und Sonnet 5.6 als Top-Wert. Nvidia +4,4 %, AMD +2,5 %, Broadcom +2,8 %; TSMC-ADR kaum verändert. S&P 500 +0,8 % auf 7.378,44, Dow +0,7 % auf 50.106,46."
+  },
+  {
+   "datum": "23.12.",
+   "titel": "Inflation bleibt hoch, Konjunktur kühlt ab",
+   "text": "PCE-Preisindex November +3,8 % zum Vorjahr, Kernrate +3,4 % (beides wie erwartet oder knapp darüber). Q3-BIP bestätigt bei +4,3 %, die Atlanta-Fed-Schätzung für Q4 fiel auf 0,8 %. Aufträge langlebiger Güter −1,6 %, Rendite 10-jähriger Anleihen ≈ 5,02 %."
   },
   {
    "datum": "22.12.",
    "titel": "S&P senkt Nvidias Kreditrating",
-   "text": "S&P Global Ratings stufte Nvidia um eine Stufe von AA auf AA− ab, Ausblick negativ. Begründung: mögliche Verstöße gegen Exportregeln, laufende Ermittlungen und Mängel bei der Aufsicht über die Unternehmensführung."
-  },
-  {
-   "datum": "22.12.",
-   "titel": "Anthropic −7,2 %, neue Modelle ohne Kursschub",
-   "text": "Die Aktie schloss bei 137,85 $ (−7,2 %), zweiter Verlusttag seit der Nasdaq-100-Aufnahme und −11 % vom Rekord 155,07 $. Am 21.12. kamen Claude Opus 5.6 und Sonnet 5.6 heraus. Die nächste Lockup-Tranche (303 Mio. Aktien) folgt am 5.1."
-  },
-  {
-   "datum": "22.12.",
-   "titel": "Verbrauchervertrauen bricht ein, Öl steigt",
-   "text": "Der Conference-Board-Index fiel im Dezember auf 92,2 von 102,4 (erwartet ≈ 103), der stärkste Rückgang seit April 2020. US-Öl (WTI) stieg um 3,5 % auf 84,53 $, die 10-jährige Rendite liegt bei ≈ 5,01 %. S&P 500 −0,4 %, Nasdaq −1,1 %, damit endete eine Serie von vier Gewinntagen."
+   "text": "S&P Global Ratings stufte Nvidia von AA auf AA− ab, Ausblick negativ, wegen möglicher Exportverstöße, laufender Ermittlungen und Mängeln bei der Aufsicht. Am selben Tag fiel der Halbleiterindex nach dem Kongressbeschluss um 4,6 %."
   },
   {
    "datum": "21.12.",
    "titel": "Kongress beschließt Chip-Exportgesetz mit 331:0",
-   "text": "Kern von S.6088: Lizenzpflicht für starke KI-Chips in Gegnerstaaten, 15 Tage Vorab-Info an den Kongress, China-Lieferungen höchstens 50 % der US-Mengen, Standortprüfung ohne Abschaltpflicht, Strafen bis 1,2 Mio. $. H200-Verkäufe bleiben mit Genehmigung möglich."
+   "text": "Kern von S.6088: Lizenzpflicht für starke KI-Chips in Gegnerstaaten, 15 Tage Vorab-Info an den Kongress, China-Lieferungen höchstens 50 % der US-Mengen, Standortprüfung ohne Abschaltpflicht. Laut Reuters fallen B200/B300 und vergleichbare AMD-Chips darunter."
+  },
+  {
+   "datum": "18.–22.12.",
+   "titel": "Cybersecurity: Rekordjahr für Palo Alto und Fortinet",
+   "text": "Am 18.12. sprach die Bank of America von einem „goldenen Zeitalter“ der Cybersicherheit (Markt von 209 Mrd. $ 2025 auf 412 Mrd. $ 2030), Microsoft zog die Frist für neue Verschlüsselung auf Ende 2027 vor. Palo Alto liegt 2026 bei +168 %, Fortinet bei +146 %."
   },
   {
    "datum": "18.–21.12.",
    "titel": "Anthropic sperrt KI-Forschung in kommenden Modellen",
-   "text": "Laut Blogbeitrag vom 18.12. blockiert das nächste Claude-Opus-Modell Hilfe bei der Vortrainings-Forschung; der nächste große Trainingslauf verschiebt sich um mindestens sechs Wochen. Nvidia kommentierte auf X: „Trying to restrict research confuses us.“"
-  },
-  {
-   "datum": "19.–21.12.",
-   "titel": "Amazon plant 12 Mini-Reaktoren bei Vistra",
-   "text": "Laut Bloomberg will Amazon in bis zu 12 kleine Reaktoren (zusammen bis 960 MW) am Vistra-Standort Beaver Valley investieren und 1,8 GW Strom für 20 Jahre kaufen. Strom bleibt der Engpass für neue Rechenzentren."
+   "text": "Das nächste Claude-Opus-Modell blockiert Hilfe bei der Vortrainings-Forschung; der nächste große Trainingslauf verschiebt sich um mindestens sechs Wochen. Nvidia kritisierte den Schritt auf X."
   }
  ],
- "branchenStand": "Stand 23.12.2026. Branchen außerhalb deiner Bestände mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchenStand": "Stand 24.12.2026. Branchen außerhalb deiner Bestände und Watchlist mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
  "branchen": [
-  {
-   "name": "Cybersicherheit",
-   "datum": "11.12.",
-   "ausloeser": "Trump unterzeichnet Sicherheits-Memorandum NSPM-19 gegen KI-gestützte Cyberangriffe",
-   "was": "Bundesbehörden müssen ihre ans Internet angebundenen Systeme erfassen, Risiken bewerten, veraltete Technik ersetzen und KI zur Abwehr einsetzen. Betreiber kritischer Infrastruktur sollen Ersatzpläne für alte IT- und Steuerungstechnik oder Zero-Trust-Architektur erstellen.",
-   "warum": "Das ist ein staatlicher Auftrag zum Aufrüsten, nicht nur eine Absichtserklärung. Am selben Tag meldete Accenture, dass nur 10 % der großen Firmen ihre KI-Werkzeuge ausreichend absichern. Gen Digital stieg am 14.12. nachbörslich um 4,4 %, Palo Alto und Fortinet leicht.",
-   "risiko": "Im Memorandum stehen keine festen Budgets. Viele Cyberwerte sind hoch bewertet und hängen am allgemeinen Tech-Sentiment.",
-   "staerke": "hoch",
-   "beispiele": [
-    {
-     "tk": "CRWD",
-     "name": "CrowdStrike"
-    },
-    {
-     "tk": "PANW",
-     "name": "Palo Alto Networks"
-    },
-    {
-     "tk": "FTNT",
-     "name": "Fortinet"
-    },
-    {
-     "tk": "ZS",
-     "name": "Zscaler"
-    },
-    {
-     "tk": "GEN",
-     "name": "Gen Digital"
-    }
-   ],
-   "quellen": [
-    {
-     "t": "Cybersecurity Dive: Trump-Memorandum",
-     "u": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
-    },
-    {
-     "t": "Federal News Network",
-     "u": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
-    }
-   ],
-   "gruppe": "Cybersecurity"
-  },
   {
    "name": "Airlines und Reisen",
    "datum": "11.12.",
