@@ -1,9 +1,9 @@
 {
- "datum": "2026-12-25",
- "datumText": "Freitag, 25. Dezember 2026",
- "stand": "Stand: 25.12.2026, 8:05 Uhr · Schlusskurse vom 24.12. (verkürzter Handel)",
- "headline": "Trump will Chip-Exportgesetz unterschreiben, Anthropic auf Rekordhoch",
- "lead": "Trump hat zugesagt, das Chip-Exportgesetz S.6088 trotz seiner Bedenken zu unterschreiben; China droht mit Gegenmaßnahmen. Anthropic schloss im verkürzten Handel bei 157,05 $ (+2,7 %) auf einem neuen Rekord, Nvidia stieg 0,7 %, AMD fiel 1,2 %. Der S&P 500 erreichte den höchsten Schluss seit dem 13. November, der Halbleiterindex verlor in der Woche 4,4 %.",
+ "datum": "2026-12-26",
+ "datumText": "Samstag, 26. Dezember 2026",
+ "stand": "Stand: 26.12.2026, 8:00 Uhr · Schlusskurse vom 24.12. (25.12. Feiertag, Börse geschlossen)",
+ "headline": "Chip-Exportgesetz: Unterschrift bis 1. Januar, Börse bis Montag zu",
+ "lead": "Trump hat zugesagt, das Chip-Exportgesetz bis spätestens 1. Januar zu unterschreiben; es bringt Strafen bis 1,2 Mio. $ je Verstoß und einen Standortnachweis für die stärksten Chips. China droht mit Gegenmaßnahmen, Japan und die Niederlande protestieren. Die Börse war am 25.12. geschlossen, es gelten die Schlusskurse vom 24.12. mit Anthropic auf Rekord 157,05 $.",
  "aktien": [
   {
    "k": "ANT",
@@ -238,26 +238,25 @@
     "ADR ≈ 347 $ (Stand 23.12.; kein belegter Schluss vom 24.12.); −29 % vom Hoch 487,47 $.",
     "China macht ≈ 9 % des TSMC-Umsatzes aus; das Gesetz zielt auf Chipkäufer und Ausrüster.",
     "Für die Q4-Prognose braucht TSMC im Dezember ≈ 17 Mrd. $ Umsatz.",
-    "Q4-Zahlen Mitte Januar."
+    "Baubeginn fünftes Werk in Arizona (24.12.), US-Investition 22,6 Mrd. $."
    ],
    "why": "Einschätzung: TSMC ist vom Exportgesetz weniger betroffen als Nvidia und AMD, Umsatzwachstum und Prognose sind belegt. Richtung seitwärts bis zu den Q4-Zahlen.",
    "chart": null
   }
  ],
  "changes": [
-  "Trump will das Chip-Exportgesetz unterschreiben („I'm going to sign it“).",
-  "Anthropic +2,7 % auf Rekord 157,05 $.",
-  "Nvidia +0,7 %, AMD −1,2 %; Halbleiterindex in der Woche −4,4 %.",
-  "S&P 500 auf höchstem Schluss seit 13.11.",
-  "China droht mit Gegenmaßnahmen.",
-  "Cybersecurity: kein belegter neuer Kurs vom verkürzten Handelstag."
+  "Börse am 25.12. geschlossen, Kurse unverändert (Schluss 24.12.).",
+  "Frist für Trumps Unterschrift unter das Exportgesetz: 1. Januar.",
+  "Strafen im Gesetz: bis 1,2 Mio. $ je Verstoß, Standortnachweis für Top-Chips.",
+  "Japan und die Niederlande protestieren gegen die Regeln für Chipausrüster.",
+  "TSMC beginnt fünftes Werk in Arizona."
  ],
  "watch": [
-  "25.12. geschlossen; nächster Handelstag Montag, 28.12.",
-  "Unterschrift unter S.6088 (Trump hat sie zugesagt); danach 60 Tage für Regeln zum Fernzugriff.",
+  "Montag, 28.12.: nächster Handelstag.",
+  "Bis 1.1.: Unterschrift unter S.6088 (Trump hat sie zugesagt).",
   "5.1. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
   "10.1.: Chinas Aussetzung der Exportkontrollen für Seltene Erden endet.",
-  "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: Fed-Sitzung, laut Markt Zinserhöhung um 0,25 Punkte eingepreist."
+  "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: Fed-Sitzung."
  ],
  "markt": [
   "S&P 500 7.430,92 (+0,7 %), Nasdaq 25.187,15 (+0,6 %), Dow 50.539,15 (+0,9 %); verkürzter Handel, geringes Volumen.",
@@ -357,6 +356,14 @@
  "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
   {
+   "t": "Al Jazeera: Was im Chip-Gesetz steht",
+   "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+  },
+  {
+   "t": "Distill: Chip-Wochenbriefing 25.12.",
+   "u": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-25"
+  },
+  {
    "t": "Axios: Trump will das Gesetz unterschreiben",
    "u": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
   },
@@ -395,21 +402,19 @@
   {
    "t": "GuruFocus: Jefferies bestätigt Anthropic",
    "u": "https://www.gurufocus.com/news/9269527/ant-stock-jumps-11-as-jefferies-reaffirms-top-pick"
-  },
-  {
-   "t": "Quartz: Trump warnt vor Handelskrieg",
-   "u": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
-  },
-  {
-   "t": "MarketBeat: Cybersecurity-Kurse 23.12.",
-   "u": "https://www.marketbeat.com/instant-alerts/list-promising-cybersecurity-stocks-worth-watching-december-23rd-2026-12-23/"
-  },
-  {
-   "t": "24/7 Wall St.: Rekordjahr Palo Alto, Fortinet",
-   "u": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/"
   }
  ],
  "lage": [
+  {
+   "datum": "25.12.",
+   "titel": "Exportgesetz: Frist bis 1. Januar, höhere Strafen",
+   "text": "Trump hat das Gesetz seit dem 21.12. auf dem Tisch und muss bis 1.1. unterschreiben oder ein Veto einlegen; er hat die Unterschrift zugesagt. Strafen steigen von 300.000 $ auf 1,2 Mio. $ je Verstoß, die Verjährung verdoppelt sich auf 10 Jahre, die stärksten Chips brauchen einen Standortnachweis. China kündigt „entschlossene Gegenmaßnahmen“ an, Japan und die Niederlande haben Einwände (ASML-Ausrüstung)."
+  },
+  {
+   "datum": "24.12.",
+   "titel": "TSMC beginnt fünftes Werk in Arizona",
+   "text": "TSMC hat den Bau seines fünften Werks in Arizona begonnen und plant einen Standort in Brazos County, Texas; die US-Investition wird mit 22,6 Mrd. $ angegeben, vor Ort gibt es Widerstand."
+  },
   {
    "datum": "24.12.",
    "titel": "Trump: „Ich werde es unterschreiben“",
@@ -439,19 +444,9 @@
    "datum": "23.12.",
    "titel": "Inflation bleibt hoch, Konjunktur kühlt ab",
    "text": "PCE-Preisindex November +3,8 % zum Vorjahr, Kernrate +3,4 % (beides wie erwartet oder knapp darüber). Q3-BIP bestätigt bei +4,3 %, die Atlanta-Fed-Schätzung für Q4 fiel auf 0,8 %. Aufträge langlebiger Güter −1,6 %, Rendite 10-jähriger Anleihen ≈ 5,02 %."
-  },
-  {
-   "datum": "21.12.",
-   "titel": "Kongress beschließt Chip-Exportgesetz mit 331:0",
-   "text": "Kern von S.6088: Lizenzpflicht für starke KI-Chips in Gegnerstaaten, 15 Tage Vorab-Info an den Kongress, China-Lieferungen höchstens 50 % der US-Mengen, Standortprüfung ohne Abschaltpflicht. Laut Reuters fallen B200/B300 und vergleichbare AMD-Chips darunter."
-  },
-  {
-   "datum": "18.–22.12.",
-   "titel": "Cybersecurity: Rekordjahr für Palo Alto und Fortinet",
-   "text": "Am 18.12. sprach die Bank of America von einem „goldenen Zeitalter“ der Cybersicherheit (Markt von 209 Mrd. $ 2025 auf 412 Mrd. $ 2030), Microsoft zog die Frist für neue Verschlüsselung auf Ende 2027 vor. Palo Alto liegt 2026 bei +168 %, Fortinet bei +146 %."
   }
  ],
- "branchenStand": "Stand 25.12.2026. Branchen außerhalb deiner Bestände und Watchlist mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchenStand": "Stand 26.12.2026. Branchen außerhalb deiner Bestände und Watchlist mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
  "branchen": [
   {
    "name": "Strom- und Notstromtechnik für Rechenzentren",
