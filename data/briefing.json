@@ -1,9 +1,9 @@
 {
- "datum": "2026-12-26",
- "datumText": "Samstag, 26. Dezember 2026",
- "stand": "Stand: 26.12.2026, 8:00 Uhr · Schlusskurse vom 24.12. (25.12. Feiertag, Börse geschlossen)",
- "headline": "Chip-Exportgesetz: Unterschrift bis 1. Januar, Börse bis Montag zu",
- "lead": "Trump hat zugesagt, das Chip-Exportgesetz bis spätestens 1. Januar zu unterschreiben; es bringt Strafen bis 1,2 Mio. $ je Verstoß und einen Standortnachweis für die stärksten Chips. China droht mit Gegenmaßnahmen, Japan und die Niederlande protestieren. Die Börse war am 25.12. geschlossen, es gelten die Schlusskurse vom 24.12. mit Anthropic auf Rekord 157,05 $.",
+ "datum": "2026-12-27",
+ "datumText": "Sonntag, 27. Dezember 2026",
+ "stand": "Stand: 27.12.2026, 8:00 Uhr · Schlusskurse vom 24.12. (Wochenende, Börse geschlossen)",
+ "headline": "Exportgesetz vor Unterschrift, China erwägt Gegenschlag bei Seltenen Erden",
+ "lead": "Trump hat erneut zugesagt, das Chip-Exportgesetz bis 1. Januar zu unterschreiben; China erwägt laut Reuters neue Exportgrenzen für Seltene Erden. Nvidia will mit eigenen Modellen (Nemotron 4, Anfang 2027) zu den führenden KI-Entwicklern aufschließen. Die Börse öffnet am Montag wieder, es gelten die Schlusskurse vom 24.12.",
  "aktien": [
   {
    "k": "ANT",
@@ -144,7 +144,7 @@
     "Schluss 141,83 $ (+0,7 %); −42 % vom Rekord 243,37 $.",
     "Trump will S.6088 unterschreiben: Blackwell nach China nur noch mit Lizenz, China-Mengen höchstens 50 % der US-Mengen.",
     "Die Aussage kam um 18:38 Uhr deutscher Zeit, kurz vor Handelsschluss.",
-    "S&P-Rating seit 22.12. AA−, Ausblick negativ."
+    "Eigene Spitzenmodelle geplant: Nemotron 4 Anfang 2027, laut Wired 26 Mrd. $ über fünf Jahre (26.12.)."
    ],
    "why": "Einschätzung: Mit Trumps Zusage wird das Exportgesetz sehr wahrscheinlich Gesetz und begrenzt Nvidias China-Geschäft dauerhaft. Der Markt hat das am verkürzten Handelstag kaum noch verarbeitet. Richtung abwärts zum Handelsstart am 28.12.",
    "chart": {
@@ -245,15 +245,14 @@
   }
  ],
  "changes": [
-  "Börse am 25.12. geschlossen, Kurse unverändert (Schluss 24.12.).",
-  "Frist für Trumps Unterschrift unter das Exportgesetz: 1. Januar.",
-  "Strafen im Gesetz: bis 1,2 Mio. $ je Verstoß, Standortnachweis für Top-Chips.",
-  "Japan und die Niederlande protestieren gegen die Regeln für Chipausrüster.",
-  "TSMC beginnt fünftes Werk in Arizona."
+  "Wochenende, Kurse unverändert (Schluss 24.12.).",
+  "Trump bekräftigt: Er unterschreibt das Exportgesetz (Frist 1.1.).",
+  "China erwägt laut Reuters Exportgrenzen bis zum Verbot für Seltene Erden.",
+  "Nvidia plant eigene Spitzenmodelle (Nemotron 4, Anfang 2027)."
  ],
  "watch": [
   "Montag, 28.12.: nächster Handelstag.",
-  "Bis 1.1.: Unterschrift unter S.6088 (Trump hat sie zugesagt).",
+  "Bis 1.1.: Unterschrift unter S.6088.",
   "5.1. und 19.1.: weitere Anthropic-Lockups (303 und 353 Mio. Aktien).",
   "10.1.: Chinas Aussetzung der Exportkontrollen für Seltene Erden endet.",
   "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: Fed-Sitzung."
@@ -356,6 +355,14 @@
  "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
   {
+   "t": "Onmanorama (Reuters): Trump will unterschreiben, China droht",
+   "u": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
+  },
+  {
+   "t": "BeInCrypto: Nvidia baut eigene Modelle",
+   "u": "https://beincrypto.com/nvidia-stock-huang-ai-models-customers"
+  },
+  {
    "t": "Al Jazeera: Was im Chip-Gesetz steht",
    "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
   },
@@ -394,17 +401,19 @@
   {
    "t": "SBS: Nvidia +4 %, Anthropic +11 %",
    "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008907764"
-  },
-  {
-   "t": "TokenPost: Anthropic schließt bei 152,89 $",
-   "u": "https://www.tokenpost.com/news/investing/81537"
-  },
-  {
-   "t": "GuruFocus: Jefferies bestätigt Anthropic",
-   "u": "https://www.gurufocus.com/news/9269527/ant-stock-jumps-11-as-jefferies-reaffirms-top-pick"
   }
  ],
  "lage": [
+  {
+   "datum": "26.12.",
+   "titel": "Trump bekräftigt Unterschrift, China erwägt Seltene-Erden-Verbot",
+   "text": "Trump wiederholte in Mar-a-Lago, er werde das Chip-Exportgesetz lesen und unterschreiben; die Frist endet am 1.1. Chinas Handelsministerium kündigt „entschlossene Gegenmaßnahmen“ an, laut Reuters erwägt Peking neue Exportgrenzen für Seltene Erden bis hin zu einem Verbot."
+  },
+  {
+   "datum": "26.12.",
+   "titel": "Nvidia baut eigene KI-Modelle",
+   "text": "Jensen Huang sagte im Podcast No Priors, Nvidia wolle bei den fortschrittlichsten KI-Modellen führen; Nemotron 4 kommt Anfang 2027. Laut Wired plant Nvidia 26 Mrd. $ über fünf Jahre für offene Modelle. Huang erwartet, dass OpenAI und Anthropic bei allgemeinen Modellen vorn bleiben."
+  },
   {
    "datum": "25.12.",
    "titel": "Exportgesetz: Frist bis 1. Januar, höhere Strafen",
@@ -434,19 +443,9 @@
    "datum": "23.12.",
    "titel": "USA und China verlängern Handelsfrieden um sechs Monate",
    "text": "Finanzminister Bessent und Handelsbeauftragter Greer gaben kurz vor Börsenschluss die Verlängerung des Busan-Abkommens bis 10. Juli 2027 bekannt. Chinas Aussetzung der Exportkontrollen für Seltene Erden läuft dagegen nur bis 10. Januar, eine Nachfolgeregel fehlt."
-  },
-  {
-   "datum": "23.12.",
-   "titel": "Chipwerte und Anthropic erholen sich",
-   "text": "Anthropic +10,9 % auf 152,89 $, Jefferies bestätigte die Aktie nach dem Start von Claude Opus 5.6 und Sonnet 5.6 als Top-Wert. Nvidia +4,4 %, AMD +2,5 %, Broadcom +2,8 %; TSMC-ADR kaum verändert. S&P 500 +0,8 % auf 7.378,44, Dow +0,7 % auf 50.106,46."
-  },
-  {
-   "datum": "23.12.",
-   "titel": "Inflation bleibt hoch, Konjunktur kühlt ab",
-   "text": "PCE-Preisindex November +3,8 % zum Vorjahr, Kernrate +3,4 % (beides wie erwartet oder knapp darüber). Q3-BIP bestätigt bei +4,3 %, die Atlanta-Fed-Schätzung für Q4 fiel auf 0,8 %. Aufträge langlebiger Güter −1,6 %, Rendite 10-jähriger Anleihen ≈ 5,02 %."
   }
  ],
- "branchenStand": "Stand 26.12.2026. Branchen außerhalb deiner Bestände und Watchlist mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchenStand": "Stand 27.12.2026. Branchen außerhalb deiner Bestände und Watchlist mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
  "branchen": [
   {
    "name": "Strom- und Notstromtechnik für Rechenzentren",
