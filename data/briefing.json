@@ -1,27 +1,27 @@
 {
- "datum": "2026-12-28",
- "datumText": "Montag, 28. Dezember 2026",
- "stand": "Stand: 28.12.2026, 8:00 Uhr · Schlusskurse vom 24.12. (heute erster Handelstag nach Weihnachten)",
- "headline": "Trump lässt Chip-Gesetz ohne Unterschrift in Kraft treten und erklärt China-Gespräche für gescheitert",
- "lead": "Trump unterschreibt das Chip-Exportgesetz nicht, legt aber auch kein Veto ein; damit tritt es bis 1. Januar automatisch in Kraft. Gleichzeitig erklärte er die Handelsgespräche mit China für „DEAD“, Peking droht mit Gegenmaßnahmen bei Seltenen Erden. Heute ist der erste Handelstag seit dem 24.12.; die Kurse sind noch die Schlusskurse vom 24.12.",
+ "datum": "2026-12-29",
+ "datumText": "Dienstag, 29. Dezember 2026",
+ "stand": "Stand: 29.12.2026, 8:00 Uhr · Schlusskurse vom 28.12.",
+ "headline": "Kuba-Angriff und Exportgesetz: Börse kaum bewegt, Chipindex im Plus",
+ "lead": "Die USA haben den Hafen von Havanna angegriffen, die Indizes gaben nur 0,2 bis 0,4 % nach. Am ersten Handelstag nach Trumps Kehrtwende zum Exportgesetz schloss der Halbleiterindex 0,8 % im Plus, Nvidia blieb bei 141,85 $, TSMC fiel 1,4 %. Anthropic gab 1,8 % auf 154,16 $ nach, eine Woche vor der ersten großen Lockup-Tranche.",
  "aktien": [
   {
    "k": "ANT",
    "name": "Anthropic",
-   "kurs": "157,05 $",
-   "ch": 2.7,
-   "s": "Rekordschluss, +89 % seit IPO",
+   "kurs": "154,16 $",
+   "ch": -1.8,
+   "s": "Knapp unter Rekord",
    "hoch": 157.05,
-   "kursZahl": 157.05,
-   "t": "pos",
-   "tl": "Lage: neues Rekordhoch",
+   "kursZahl": 154.16,
+   "t": "neu",
+   "tl": "Lage: Gewinnmitnahme vor Lockup",
    "pkt": [
-    "Schluss 157,05 $ (+2,7 %), neuer Rekord über 155,07 $ (18.12.).",
-    "Jefferies bestätigt Top-Wert nach Claude Opus 5.6 und Sonnet 5.6 (23.12.).",
-    "+89 % seit IPO zu 83 $.",
-    "Lockups: 5.1. (303 Mio. Aktien, ≈ 2,2 % der Aktien), 19.1. und 2.2. (je 354 Mio.)."
+    "Schluss 154,16 $ (−1,8 %); Rekord 157,05 $ am 24.12.; +86 % seit IPO zu 83 $.",
+    "Leerverkäufe: 196 Mio. Aktien, +79 % in einem Monat, 14 % des Streubesitzes.",
+    "Lockups: 5.1. (303 Mio. Aktien), 19.1. und 2.2. (je 354 Mio.).",
+    "Analysten-Kursziel im Schnitt 149 $, Citi 185 $, Jefferies 165 $."
    ],
-   "why": "Einschätzung: Rekordschluss 157,05 $ am 24.12., getragen von den neuen Modellen und Analysten (Citi-Ziel 185 $). Am 5. Januar werden 303 Mio. weitere Aktien handelbar, bis 2.2. insgesamt ≈ 1 Mrd. Richtung seitwärts bis zur ersten Lockup-Tranche.",
+   "why": "Einschätzung: Der Kurs liegt 2 % unter dem Rekord, die Leerverkäufe haben sich in einem Monat fast verdoppelt. Am 5. Januar werden 303 Mio. weitere Aktien handelbar. Richtung seitwärts bis leicht abwärts bis zur Lockup-Tranche.",
    "chart": {
     "titel": "Seit dem Börsengang, tägliche Schlusskurse",
     "punkte": [
@@ -124,6 +124,10 @@
      [
       "24.12.",
       157.05
+     ],
+     [
+      "28.12.",
+      154.16
      ]
     ],
     "ref": 83,
@@ -133,20 +137,20 @@
   {
    "k": "NVDA",
    "name": "Nvidia",
-   "kurs": "141,83 $",
-   "ch": 0.7,
-   "s": "Gesetz kommt, Kurs hält",
+   "kurs": "141,85 $",
+   "ch": 0.0,
+   "s": "Unverändert trotz Gesetz",
    "hoch": 243.37,
-   "kursZahl": 141.83,
+   "kursZahl": 141.85,
    "t": "neg",
-   "tl": "Lage: Exportgesetz kommt, China-Gespräche gestoppt",
+   "tl": "Lage: Exportgesetz kommt, Kurs stabil",
    "pkt": [
-    "Schluss 141,83 $ (+0,7 %); −42 % vom Rekord 243,37 $.",
-    "S.6088 wird bis 1.1. ohne Unterschrift Gesetz (27.12.): Blackwell nach China nur mit Lizenz, China-Mengen höchstens 50 % der US-Mengen.",
+    "Schluss 141,85 $ (±0 %); −42 % vom Rekord 243,37 $.",
+    "S.6088 wird bis 1.1. ohne Unterschrift Gesetz: Blackwell nach China nur mit Lizenz, China-Mengen höchstens 50 % der US-Mengen.",
     "Trump erklärt die China-Handelsgespräche für „DEAD“ (27.12.).",
-    "Eigene Spitzenmodelle geplant: Nemotron 4 Anfang 2027, laut Wired 26 Mrd. $ über fünf Jahre (26.12.)."
+    "Eigene Spitzenmodelle geplant: Nemotron 4 Anfang 2027 (26.12.)."
    ],
-   "why": "Einschätzung: Das Exportgesetz tritt bis 1.1. ohne Trumps Unterschrift in Kraft und begrenzt Nvidias China-Geschäft dauerhaft; zusätzlich hat Trump die China-Handelsgespräche für gescheitert erklärt. Beides ist seit dem letzten Handelstag neu. Richtung abwärts zum Handelsstart am 28.12.",
+   "why": "Einschätzung: Der erste Handelstag nach der Nachricht brachte keinen weiteren Verlust; der Chipindex schloss im Plus. Das Gesetz begrenzt das China-Geschäft trotzdem dauerhaft. Richtung seitwärts auf niedrigem Niveau.",
    "chart": {
     "titel": "Monatsschluss 2026",
     "punkte": [
@@ -199,8 +203,8 @@
       152.31
      ],
      [
-      "24.12.",
-      141.83
+      "28.12.",
+      141.85
      ]
     ]
    }
@@ -208,61 +212,61 @@
   {
    "k": "AMD",
    "name": "AMD",
-   "kurs": "481,58 $",
-   "ch": -1.2,
-   "s": "Leicht schwächer",
+   "kurs": "≈ 484 $",
+   "ch": 0.6,
+   "s": "Leicht erholt",
    "hoch": 658.52,
-   "kursZahl": 481.58,
-   "t": "neg",
-   "tl": "Lage: Exportgesetz kommt",
+   "kursZahl": 484.47,
+   "t": "neu",
+   "tl": "Lage: stabil nach Exportgesetz",
    "pkt": [
-    "Schluss 481,58 $ (−1,2 %); −27 % vom Rekord 658,52 $.",
+    "Schluss ≈ 484 $ (+0,6 %, mittags noch −2 %); −26 % vom Rekord 658,52 $.",
     "Vergleichbare AMD-Chips fallen unter S.6088, das bis 1.1. ohne Unterschrift Gesetz wird.",
-    "Halbleiterindex in der Woche −4,4 %.",
+    "Halbleiterindex +0,8 % am 28.12.",
     "Q4-Prognose ≈ 17 Mrd. $ Umsatz; Wells-Fargo-Ziel 650 $."
    ],
-   "why": "Einschätzung: Mit der angekündigten Unterschrift fällt die China-Hoffnung weg, die die Rally Mitte Dezember trug. Richtung abwärts bis seitwärts.",
+   "why": "Einschätzung: AMD hat die Tagesverluste wieder aufgeholt, das Exportgesetz ist eingepreist. Der Halbleiterindex schloss im Plus. Richtung seitwärts.",
    "chart": null
   },
   {
    "k": "TSM",
    "name": "TSMC (ADR)",
-   "kurs": "≈ 347 $",
-   "ch": 0.1,
-   "s": "Stand 23.12.",
+   "kurs": "343,30 $",
+   "ch": -1.4,
+   "s": "Schwächer nach Gesetz",
    "hoch": 487.47,
-   "kursZahl": 347.5,
-   "t": "neu",
-   "tl": "Lage: stabil, wenig China-Abhängigkeit",
+   "kursZahl": 343.3,
+   "t": "neg",
+   "tl": "Lage: Ausrüster-Regeln belasten",
    "pkt": [
-    "ADR ≈ 347 $ (Stand 23.12.; kein belegter Schluss vom 24.12.); −29 % vom Hoch 487,47 $.",
-    "China macht ≈ 9 % des TSMC-Umsatzes aus; das Gesetz zielt auf Chipkäufer und Ausrüster.",
-    "Für die Q4-Prognose braucht TSMC im Dezember ≈ 17 Mrd. $ Umsatz.",
+    "ADR 343,30 $ (−1,4 %); −30 % vom Hoch 487,47 $.",
+    "Das Gesetz verlangt auch von Verbündeten gleiche Exportregeln für Chipausrüstung (MATCH-Klausel); Taiwan und Japan sind betroffen.",
+    "Für die Q4-Prognose braucht TSMC im Dezember ≈ 546 Mrd. NT$ Umsatz.",
     "Baubeginn fünftes Werk in Arizona (24.12.), US-Investition 22,6 Mrd. $."
    ],
-   "why": "Einschätzung: TSMC ist vom Exportgesetz weniger betroffen als Nvidia und AMD, Umsatzwachstum und Prognose sind belegt. Richtung seitwärts bis zu den Q4-Zahlen.",
+   "why": "Einschätzung: TSMC fiel als einer der wenigen Chipwerte, weil das Gesetz auch Lieferketten in Asien trifft. Die Dezember-Umsätze kommen um den 10. Januar. Richtung seitwärts bis leicht abwärts bis dahin.",
    "chart": null
   }
  ],
  "changes": [
-  "Trump unterschreibt das Chip-Exportgesetz nicht, legt aber kein Veto ein: Es wird bis 1.1. automatisch Gesetz.",
-  "Trump erklärt die China-Handelsgespräche für „DEAD“.",
-  "China droht erneut mit Gegenmaßnahmen, Fokus Seltene Erden.",
-  "Anthropic-Lockups: 5.1. (303 Mio.), 19.1. (354 Mio.), 2.2. (354 Mio. Aktien).",
-  "Heute erster Handelstag seit 24.12."
+  "US-Angriff auf Kubas Hafen Havanna; Indizes leicht im Minus.",
+  "Halbleiterindex dreht auf +0,8 %, Nvidia unverändert bei 141,85 $.",
+  "Anthropic −1,8 % auf 154,16 $; Leerverkäufe +79 % in einem Monat.",
+  "TSMC −1,4 % auf 343,30 $.",
+  "Seltene-Erden-Werte steigen bis zu 19 %."
  ],
  "watch": [
-  "Heute, 28.12.: erster Handelstag nach Weihnachten.",
+  "Mittwoch, 30.12., 20 Uhr deutscher Zeit: Protokoll der Fed-Sitzung vom Dezember.",
   "1.1.: Chip-Exportgesetz wird ohne Unterschrift Gesetz; US-Börse geschlossen.",
   "5.1., 19.1. und 2.2.: Anthropic-Lockups (303, 354 und 354 Mio. Aktien).",
-  "10.1.: Chinas Aussetzung der Exportkontrollen für Seltene Erden endet.",
+  "10.1.: Chinas Aussetzung der Exportkontrollen für Seltene Erden endet; um den 10.1. TSMC-Dezemberumsatz.",
   "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: Fed-Sitzung."
  ],
  "markt": [
-  "S&P 500 7.430,92 (+0,7 %), Nasdaq 25.187,15 (+0,6 %), Dow 50.539,15 (+0,9 %); verkürzter Handel, geringes Volumen.",
-  "Halbleiterindex −0,9 % am Tag, −4,4 % in der Woche.",
-  "Der Markt preist für Januar eine Zinserhöhung um 0,25 Punkte ein.",
-  "Grundlage: Breite Indizes steigen, Chipwerte bleiben durch das kommende Exportgesetz belastet. Gegenwind sind Inflation nahe 4 % und eine erwartete Zinserhöhung."
+  "S&P 500 7.418,97 (−0,16 %), Nasdaq 25.090,63 (−0,38 %), Dow 50.481,92 (−0,11 %).",
+  "Halbleiterindex +0,84 %; VIX 15,6 (vorher 14,8).",
+  "Rendite 10-jähriger US-Anleihen 5,04 %, 2-jähriger 4,85 %; Leitzins seit 9.12. 4,00–4,25 %, Inflation 3,7 %.",
+  "Grundlage: Der Markt nahm Kuba-Angriff und Exportgesetz gelassen; Gegenwind bleiben Renditen über 5 % und hohe Inflation."
  ],
  "extra": [
   {
@@ -279,7 +283,7 @@
     "≈ 256,65 $ am 23.12. mittags (+1,3 %); Schluss 22.12. ≈ 253,46 $.",
     "52-Wochen-Hoch 286,99 $, +110 % in einem Jahr.",
     "Sektor-Rückenwind seit 18.12.: BofA-Studie, Microsofts vorgezogene Verschlüsselungsfrist.",
-    "Kein belegter Kurs vom 24.12., Stand 23.12."
+    "Kein belegter Schlusskurs seit 23.12.; angezeigt ist der letzte belegte Kurs."
    ],
    "why": "Einschätzung: Belegter Sektor-Rückenwind, aber sehr hohe Bewertung (KGV über 2.000). Richtung aufwärts, mit großen Ausschlägen."
   },
@@ -297,7 +301,7 @@
     "≈ 498,28 $ am 23.12. mittags (+1,1 %); Allzeithoch 503,50 $ (18.12.).",
     "+168 % seit Jahresbeginn; Umsatz im letzten Quartal +39 % auf 3,44 Mrd. $.",
     "Wells Fargo: Kursziel 540 $; offen: Klage wegen Vertriebsangaben (Ende November).",
-    "Kein belegter Kurs vom 24.12., Stand 23.12."
+    "Kein belegter Schlusskurs seit 23.12.; angezeigt ist der letzte belegte Kurs."
    ],
    "why": "Einschätzung: Wachstum und Kursziele tragen den Rekordlauf. Richtung aufwärts, die Klage bleibt das offene Risiko."
   },
@@ -314,7 +318,7 @@
    "pkt": [
     "≈ 199,90 $ am 23.12. (+1,6 %), über dem bisherigen 52-Wochen-Hoch von 197,13 $.",
     "+146 % seit Jahresbeginn; Umsatz im letzten Quartal +20 % auf 2,08 Mrd. $.",
-    "Kein belegter Kurs vom 24.12., Stand 23.12."
+    "Kein belegter Schlusskurs seit 23.12.; angezeigt ist der letzte belegte Kurs."
    ],
    "why": "Einschätzung: Neues Hoch mit belegtem Wachstum, viel ist aber eingepreist. Richtung aufwärts, langsamer."
   },
@@ -331,7 +335,8 @@
    "pkt": [
     "Schluss 284,45 $ am 18.12. (+5,8 %), letzter belegter Schlusskurs; 52-Wochen-Hoch 309,58 $.",
     "Am 7.12. −7,8 % nach Analysten-Abstufung, seitdem erholt.",
-    "Kein neuer belegter Kurs seit 18.12."
+    "Kein neuer belegter Kurs seit 18.12.",
+    "Kein belegter Schlusskurs seit 23.12.; angezeigt ist der letzte belegte Kurs."
    ],
    "why": "Einschätzung: Vom Sektor getragen, ohne eigene neue Nachrichten. Richtung seitwärts bis aufwärts."
   },
@@ -348,13 +353,34 @@
    "pkt": [
     "32,00 $ am 18.12. (+3,7 %), letzter belegter Kurs; 52-Wochen-Hoch 33,07 $.",
     "Quartal bis Oktober: Umsatz +12 % auf 1,37 Mrd. $.",
-    "Wells Fargo: Kursziel 30 $ (neutral), unter dem Kurs."
+    "Wells Fargo: Kursziel 30 $ (neutral), unter dem Kurs.",
+    "Kein belegter Schlusskurs seit 23.12.; angezeigt ist der letzte belegte Kurs."
    ],
    "why": "Einschätzung: Solides, aber langsameres Wachstum; das Kursziel liegt unter dem Kurs. Richtung seitwärts."
   }
  ],
  "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
+  {
+   "t": "Company Chronicle: Börsenschluss 28.12., Chipindex +0,8 %",
+   "u": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+  },
+  {
+   "t": "Vistap: Tagesbericht 28.12. (Anthropic 154,16 $)",
+   "u": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+  },
+  {
+   "t": "JKN: TSMC 343,30 $",
+   "u": "https://news.jkn.co.kr/editions/english/post/1204977"
+  },
+  {
+   "t": "FinanceFeeds: Anthropic-Leerverkäufe",
+   "u": "https://financefeeds.com/anthropic-ant-stock-157-monday-record-close-short-interest-up-79-percent-bull-165-bear-135/"
+  },
+  {
+   "t": "Yahoo Finance: Kuba-Angriff und Märkte",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
+  },
   {
    "t": "Yahoo Finance: Trump unterschreibt Chip-Gesetz nicht",
    "u": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
@@ -386,29 +412,19 @@
   {
    "t": "Axios: Trump will das Gesetz unterschreiben",
    "u": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
-  },
-  {
-   "t": "Kitco (Reuters): Börsenschluss 24.12.",
-   "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
-  },
-  {
-   "t": "Kalkine: Anthropic 157,05 $, Nvidia 141,83 $",
-   "u": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher"
-  },
-  {
-   "t": "StatMuse: AMD-Schlusskurse",
-   "u": "https://www.statmuse.com/money/ask/amd-stock-price-history-2026"
-  },
-  {
-   "t": "Stock Titan: Marktbericht 24.12.",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
-  },
-  {
-   "t": "investingLive: Marktbericht 23.12. mit PCE",
-   "u": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-23-dec-its-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/"
   }
  ],
  "lage": [
+  {
+   "datum": "28.12.",
+   "titel": "US-Angriff auf Kuba, Börse leicht im Minus",
+   "text": "Die USA griffen über Nacht den Hafen von Havanna an; Trump nannte es einen „Präzisionsschlag“ gegen Kubas Drohnen- und Raketenprogramm, weitere Angriffe seien nicht geplant. S&P 500 −0,16 % auf 7.418,97, Nasdaq −0,38 % auf 25.090,63, Dow −0,11 % auf 50.481,92. Öl ≈ 80 $ je Barrel, Rendite 10-jähriger US-Anleihen 5,04 %."
+  },
+  {
+   "datum": "28.12.",
+   "titel": "Chipindex dreht ins Plus, Anthropic gibt nach",
+   "text": "Der Halbleiterindex lag mittags 0,7 % im Minus und schloss 0,8 % im Plus; Broadcom +1,4 %, Micron −1,8 %. Nvidia schloss unverändert bei 141,85 $, TSMC −1,4 % auf 343,30 $, Anthropic −1,8 % auf 154,16 $. Werte für Seltene Erden stiegen stark (USA Rare Earth +13,1 %, Critical Metals +19,4 %)."
+  },
   {
    "datum": "27.12.",
    "titel": "Kehrtwende: Trump unterschreibt Chip-Gesetz nicht, es wird trotzdem Gesetz",
@@ -418,11 +434,6 @@
    "datum": "27.12.",
    "titel": "China droht, EU und Japan warnen",
    "text": "Chinas Handelsministerium: Wenn die USA festhalten, werde China „entschlossen Gegenmaßnahmen ergreifen“; Peking erwägt laut Reuters schärfere Exportgrenzen für Seltene Erden. Besonders kritisiert wird die MATCH-Klausel, die Verbündete zu gleichen Exportregeln für Chipausrüstung drängt; EU und Japan warnen vor Schäden für Lieferketten."
-  },
-  {
-   "datum": "26.12.",
-   "titel": "Trump bekräftigt Unterschrift, China erwägt Seltene-Erden-Verbot",
-   "text": "Trump wiederholte in Mar-a-Lago, er werde das Chip-Exportgesetz lesen und unterschreiben; die Frist endet am 1.1. Chinas Handelsministerium kündigt „entschlossene Gegenmaßnahmen“ an, laut Reuters erwägt Peking neue Exportgrenzen für Seltene Erden bis hin zu einem Verbot."
   },
   {
    "datum": "26.12.",
@@ -441,54 +452,12 @@
   },
   {
    "datum": "24.12.",
-   "titel": "Trump: „Ich werde es unterschreiben“",
-   "text": "Im NBC-Interview sagte Trump zum Chip-Exportgesetz S.6088: „I think it's a bill that can cause lots of problems but I'm going to sign it.“ Bis zum Abend war es noch nicht unterschrieben. Chinas Botschaft kündigte „entschlossene Gegenmaßnahmen“ an; China wägt laut Berichten Exportgrenzen für Seltene Erden ab."
-  },
-  {
-   "datum": "24.12.",
    "titel": "Anthropic schließt auf Rekordhoch",
    "text": "Im verkürzten Handel bis 19 Uhr deutscher Zeit stieg Anthropic um 2,7 % auf 157,05 $, ein neuer Rekordschluss. S&P 500 +0,7 % auf 7.430,92 (höchster Schluss seit 13.11.), Dow +0,9 % auf 50.539,15, Nasdaq +0,6 % auf 25.187,15. Der Halbleiterindex fiel 0,9 % und verlor in der Woche 4,4 %."
   }
  ],
- "branchenStand": "Stand 28.12.2026. Branchen außerhalb deiner Bestände und Watchlist mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchenStand": "Stand 29.12.2026. Branchen außerhalb deiner Bestände und Watchlist mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
  "branchen": [
-  {
-   "name": "Strom- und Notstromtechnik für Rechenzentren",
-   "datum": "14.12.",
-   "ausloeser": "Generac: Auftragsbestand im Rechenzentrums-Geschäft fast verdreifacht",
-   "was": "Generac meldet ≈ 4,5 Mrd. $ Auftragsbestand für Rechenzentren und hat einen Liefervertrag mit Amazon (AWS) über bis zu 8 Mrd. $ (seit September, erste ≈ 2,4 Mrd. $ in 2027/28). Die Aktie stieg am 14.12. nachbörslich ≈ 4 %. Diskutiert werden zudem Abgaben für US-Konzerne, die Rechenzentren im Ausland bauen.",
-   "warum": "Egal welcher Chiphersteller gewinnt: Jedes neue Rechenzentrum braucht Stromversorgung, Notstrom und Kühlung. Diese Zulieferer profitieren breiter als einzelne Chipwerte.",
-   "risiko": "Gegenbeispiel diese Woche: Nscale stoppt den Bau eines Rechenzentrums wegen fehlender Finanzierung. Stockt der Ausbau, trifft es auch diese Zulieferer. Quelle zu den Zahlen vom 14.12. ist ein ungeprüfter Finanzdienst.",
-   "staerke": "mittel",
-   "beispiele": [
-    {
-     "tk": "GNRC",
-     "name": "Generac"
-    },
-    {
-     "tk": "VRT",
-     "name": "Vertiv"
-    },
-    {
-     "tk": "ETN",
-     "name": "Eaton"
-    },
-    {
-     "tk": "ENR",
-     "name": "Siemens Energy (Xetra)"
-    }
-   ],
-   "quellen": [
-    {
-     "t": "DCD: Generac-Amazon-Vertrag",
-     "u": "https://datacenterdynamics.com/en/news/generac-signs-8bn-back-up-generator-deal-with-amazon"
-    },
-    {
-     "t": "Finexus: Generac 14.12.",
-     "u": "https://api.finexus.net/api/news/earnings/138135/html"
-    }
-   ]
-  },
   {
    "name": "Biotech",
    "datum": "17. und 27.12.",
