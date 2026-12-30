@@ -1,27 +1,27 @@
 {
- "datum": "2026-12-29",
- "datumText": "Dienstag, 29. Dezember 2026",
- "stand": "Stand: 29.12.2026, 8:00 Uhr · Schlusskurse vom 28.12.",
- "headline": "Kuba-Angriff und Exportgesetz: Börse kaum bewegt, Chipindex im Plus",
- "lead": "Die USA haben den Hafen von Havanna angegriffen, die Indizes gaben nur 0,2 bis 0,4 % nach. Am ersten Handelstag nach Trumps Kehrtwende zum Exportgesetz schloss der Halbleiterindex 0,8 % im Plus, Nvidia blieb bei 141,85 $, TSMC fiel 1,4 %. Anthropic gab 1,8 % auf 154,16 $ nach, eine Woche vor der ersten großen Lockup-Tranche.",
+ "datum": "2026-12-30",
+ "datumText": "Mittwoch, 30. Dezember 2026",
+ "stand": "Stand: 30.12.2026, 8:00 Uhr · Schlusskurse vom 29.12. (Anthropic und AMD: letzter belegter Kurs 28.12.)",
+ "headline": "Chipwerte fallen vor Inkrafttreten des Exportgesetzes, Renditen über 5 %",
+ "lead": "Drei Tage bevor das Chip-Exportgesetz in Kraft tritt, fielen die Chipwerte breit: Micron −4,5 %, Nvidia −1,2 % auf 140,11 $, TSMC −1,6 %. Die Rendite 10-jähriger US-Anleihen stieg auf 5,07 %, die Indizes schlossen den zweiten Tag im Minus. Anthropic lag im Handel bis zu 3 % im Plus; ein belegter Schlusskurs fehlt noch.",
  "aktien": [
   {
    "k": "ANT",
    "name": "Anthropic",
    "kurs": "154,16 $",
    "ch": -1.8,
-   "s": "Knapp unter Rekord",
+   "s": "Schluss 29.12. nicht belegt",
    "hoch": 157.05,
    "kursZahl": 154.16,
    "t": "neu",
-   "tl": "Lage: Gewinnmitnahme vor Lockup",
+   "tl": "Lage: knapp unter Rekord vor Lockup",
    "pkt": [
-    "Schluss 154,16 $ (−1,8 %); Rekord 157,05 $ am 24.12.; +86 % seit IPO zu 83 $.",
-    "Leerverkäufe: 196 Mio. Aktien, +79 % in einem Monat, 14 % des Streubesitzes.",
-    "Lockups: 5.1. (303 Mio. Aktien), 19.1. und 2.2. (je 354 Mio.).",
-    "Analysten-Kursziel im Schnitt 149 $, Citi 185 $, Jefferies 165 $."
+    "Letzter belegter Schluss 154,16 $ (28.12.); am 29.12. im Handel bis 158,85 $ (+3 %), Schlusskurs nicht belegt.",
+    "Q3-Umsatz 16,96 Mrd. $ (Q2: 11,56 Mrd.); Rechenkosten 9,86 Mrd. $ = 58 % des Umsatzes.",
+    "Leerverkäufe: 196 Mio. Aktien, +79 % in einem Monat.",
+    "Lockups: 5.1. (303 Mio. Aktien), 19.1. und 2.2. (je ≈ 354 Mio.)."
    ],
-   "why": "Einschätzung: Der Kurs liegt 2 % unter dem Rekord, die Leerverkäufe haben sich in einem Monat fast verdoppelt. Am 5. Januar werden 303 Mio. weitere Aktien handelbar. Richtung seitwärts bis leicht abwärts bis zur Lockup-Tranche.",
+   "why": "Einschätzung: Anthropic hielt sich am 29.12. im Handel gegen den schwachen Chipsektor im Plus. Der Umsatz wächst stark, am 5. Januar werden aber 303 Mio. weitere Aktien handelbar. Richtung seitwärts bis zur Lockup-Tranche.",
    "chart": {
     "titel": "Seit dem Börsengang, tägliche Schlusskurse",
     "punkte": [
@@ -137,20 +137,20 @@
   {
    "k": "NVDA",
    "name": "Nvidia",
-   "kurs": "141,85 $",
-   "ch": 0.0,
-   "s": "Unverändert trotz Gesetz",
+   "kurs": "140,11 $",
+   "ch": -1.2,
+   "s": "Chipwerte unter Druck",
    "hoch": 243.37,
-   "kursZahl": 141.85,
+   "kursZahl": 140.11,
    "t": "neg",
-   "tl": "Lage: Exportgesetz kommt, Kurs stabil",
+   "tl": "Lage: Exportgesetz tritt Freitag in Kraft",
    "pkt": [
-    "Schluss 141,85 $ (±0 %); −42 % vom Rekord 243,37 $.",
-    "S.6088 wird bis 1.1. ohne Unterschrift Gesetz: Blackwell nach China nur mit Lizenz, China-Mengen höchstens 50 % der US-Mengen.",
-    "Trump erklärt die China-Handelsgespräche für „DEAD“ (27.12.).",
-    "Eigene Spitzenmodelle geplant: Nemotron 4 Anfang 2027 (26.12.)."
+    "Schluss 140,11 $ (−1,2 %); −42 % vom Rekord 243,37 $.",
+    "S.6088 wird am 1.1. ohne Unterschrift Gesetz: Blackwell nach China nur mit Lizenz, China-Mengen höchstens 50 % der US-Mengen.",
+    "Chip-ETF SMH −1,7 %, Micron −4,5 % am 29.12.",
+    "Eigene Spitzenmodelle geplant: Nemotron 4 Anfang 2027."
    ],
-   "why": "Einschätzung: Der erste Handelstag nach der Nachricht brachte keinen weiteren Verlust; der Chipindex schloss im Plus. Das Gesetz begrenzt das China-Geschäft trotzdem dauerhaft. Richtung seitwärts auf niedrigem Niveau.",
+   "why": "Einschätzung: Mit dem Exportgesetz ab Freitag und steigenden Renditen über 5 % fehlt ein Auslöser für eine Erholung. Der Chipsektor verlor am 29.12. breit. Richtung abwärts bis seitwärts.",
    "chart": {
     "titel": "Monatsschluss 2026",
     "punkte": [
@@ -203,8 +203,8 @@
       152.31
      ],
      [
-      "28.12.",
-      141.85
+      "29.12.",
+      140.11
      ]
     ]
    }
@@ -214,59 +214,59 @@
    "name": "AMD",
    "kurs": "≈ 484 $",
    "ch": 0.6,
-   "s": "Leicht erholt",
+   "s": "Stand 28.12.",
    "hoch": 658.52,
    "kursZahl": 484.47,
-   "t": "neu",
-   "tl": "Lage: stabil nach Exportgesetz",
+   "t": "neg",
+   "tl": "Lage: Chipsektor schwach",
    "pkt": [
-    "Schluss ≈ 484 $ (+0,6 %, mittags noch −2 %); −26 % vom Rekord 658,52 $.",
-    "Vergleichbare AMD-Chips fallen unter S.6088, das bis 1.1. ohne Unterschrift Gesetz wird.",
-    "Halbleiterindex +0,8 % am 28.12.",
+    "Letzter belegter Schluss ≈ 484 $ (28.12.); am 29.12. im Minus, Schlusskurs nicht belegt; −26 % vom Rekord 658,52 $.",
+    "Vergleichbare AMD-Chips fallen unter S.6088, das am 1.1. Gesetz wird.",
+    "Chip-ETF SMH −1,7 % am 29.12.",
     "Q4-Prognose ≈ 17 Mrd. $ Umsatz; Wells-Fargo-Ziel 650 $."
    ],
-   "why": "Einschätzung: AMD hat die Tagesverluste wieder aufgeholt, das Exportgesetz ist eingepreist. Der Halbleiterindex schloss im Plus. Richtung seitwärts.",
+   "why": "Einschätzung: AMD fiel am 29.12. mit dem gesamten Chipsektor. Das Exportgesetz begrenzt das China-Geschäft ab Freitag. Richtung seitwärts bis leicht abwärts.",
    "chart": null
   },
   {
    "k": "TSM",
    "name": "TSMC (ADR)",
-   "kurs": "343,30 $",
-   "ch": -1.4,
-   "s": "Schwächer nach Gesetz",
+   "kurs": "≈ 338 $",
+   "ch": -1.6,
+   "s": "Zweiter Verlusttag",
    "hoch": 487.47,
-   "kursZahl": 343.3,
+   "kursZahl": 337.8,
    "t": "neg",
    "tl": "Lage: Ausrüster-Regeln belasten",
    "pkt": [
-    "ADR 343,30 $ (−1,4 %); −30 % vom Hoch 487,47 $.",
-    "Das Gesetz verlangt auch von Verbündeten gleiche Exportregeln für Chipausrüstung (MATCH-Klausel); Taiwan und Japan sind betroffen.",
+    "ADR ≈ 338 $ (−1,6 %); −31 % vom Hoch 487,47 $.",
+    "Das Gesetz verlangt auch von Verbündeten gleiche Exportregeln für Chipausrüstung (MATCH-Klausel).",
     "Für die Q4-Prognose braucht TSMC im Dezember ≈ 546 Mrd. NT$ Umsatz.",
     "Baubeginn fünftes Werk in Arizona (24.12.), US-Investition 22,6 Mrd. $."
    ],
-   "why": "Einschätzung: TSMC fiel als einer der wenigen Chipwerte, weil das Gesetz auch Lieferketten in Asien trifft. Die Dezember-Umsätze kommen um den 10. Januar. Richtung seitwärts bis leicht abwärts bis dahin.",
+   "why": "Einschätzung: TSMC verlor den zweiten Tag in Folge, zusammen mit dem Chipsektor und belastet durch die Regeln für Ausrüster. Die Dezember-Umsätze kommen um den 10. Januar. Richtung seitwärts bis leicht abwärts bis dahin.",
    "chart": null
   }
  ],
  "changes": [
-  "US-Angriff auf Kubas Hafen Havanna; Indizes leicht im Minus.",
-  "Halbleiterindex dreht auf +0,8 %, Nvidia unverändert bei 141,85 $.",
-  "Anthropic −1,8 % auf 154,16 $; Leerverkäufe +79 % in einem Monat.",
-  "TSMC −1,4 % auf 343,30 $.",
-  "Seltene-Erden-Werte steigen bis zu 19 %."
+  "Chipwerte fallen: Micron −4,5 %, SMH −1,7 %, Nvidia −1,2 %, TSMC −1,6 %.",
+  "Indizes zweiten Tag im Minus: S&P 500 −0,34 %, Nasdaq −0,61 %.",
+  "Rendite 10-jähriger US-Anleihen steigt auf 5,07 %.",
+  "Anthropic im Handel bis 158,85 $ (+3 %), Schlusskurs nicht belegt.",
+  "Heute 20 Uhr: Protokoll der Fed-Dezembersitzung."
  ],
  "watch": [
-  "Mittwoch, 30.12., 20 Uhr deutscher Zeit: Protokoll der Fed-Sitzung vom Dezember.",
-  "1.1.: Chip-Exportgesetz wird ohne Unterschrift Gesetz; US-Börse geschlossen.",
-  "5.1., 19.1. und 2.2.: Anthropic-Lockups (303, 354 und 354 Mio. Aktien).",
+  "Heute, 30.12., 20 Uhr deutscher Zeit: Protokoll der Fed-Sitzung vom Dezember.",
+  "Freitag, 1.1.: Chip-Exportgesetz wird ohne Unterschrift Gesetz; US-Börse geschlossen.",
+  "5.1., 19.1. und 2.2.: Anthropic-Lockups (303 und je ≈ 354 Mio. Aktien).",
   "10.1.: Chinas Aussetzung der Exportkontrollen für Seltene Erden endet; um den 10.1. TSMC-Dezemberumsatz.",
-  "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: Fed-Sitzung."
+  "Mitte Januar: TSMC-Quartalszahlen; 26.–27.1.: Fed-Sitzung; 9.2.: Anhörung von fünf KI-Chefs im Kongress."
  ],
  "markt": [
-  "S&P 500 7.418,97 (−0,16 %), Nasdaq 25.090,63 (−0,38 %), Dow 50.481,92 (−0,11 %).",
-  "Halbleiterindex +0,84 %; VIX 15,6 (vorher 14,8).",
-  "Rendite 10-jähriger US-Anleihen 5,04 %, 2-jähriger 4,85 %; Leitzins seit 9.12. 4,00–4,25 %, Inflation 3,7 %.",
-  "Grundlage: Der Markt nahm Kuba-Angriff und Exportgesetz gelassen; Gegenwind bleiben Renditen über 5 % und hohe Inflation."
+  "S&P 500 7.393,40 (−0,34 %), Nasdaq 24.936,33 (−0,61 %), Dow 50.455,94 (−0,05 %).",
+  "Chip-ETF SMH −1,7 %; VIX 15,5.",
+  "Rendite 10-jähriger US-Anleihen 5,07 % (vorher 5,04 %); Leitzins 4,00–4,25 %, Inflation 3,7 %.",
+  "Grundlage: Steigende Renditen und das Exportgesetz drücken Tech- und Chipwerte; Cisco erreichte dagegen ein Rekordhoch (+2,1 %) dank KI-Netzwerktechnik."
  ],
  "extra": [
   {
@@ -318,6 +318,7 @@
    "pkt": [
     "≈ 199,90 $ am 23.12. (+1,6 %), über dem bisherigen 52-Wochen-Hoch von 197,13 $.",
     "+146 % seit Jahresbeginn; Umsatz im letzten Quartal +20 % auf 2,08 Mrd. $.",
+    "Kein belegter Schlusskurs seit 23.12.; angezeigt ist der letzte belegte Kurs.",
     "Kein belegter Schlusskurs seit 23.12.; angezeigt ist der letzte belegte Kurs."
    ],
    "why": "Einschätzung: Neues Hoch mit belegtem Wachstum, viel ist aber eingepreist. Richtung aufwärts, langsamer."
@@ -362,6 +363,26 @@
  "disc": "Hinweis: Keine Anlageberatung. Oben stehen belegte Fakten mit Quelle; die Einschätzung je Aktie ist meine Bewertung dieser Fakten. Einzelne Kurse stammen aus Nachrichtenseiten und sind mit ≈ markiert.",
  "quellen": [
   {
+   "t": "Yahoo Finance: Börse 29.12., Micron führt Chipwerte tiefer",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+  },
+  {
+   "t": "Stock Titan: Marktbericht 29.12.",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+  },
+  {
+   "t": "Motley Fool: Nasdaq fällt, Nvidia 140,11 $",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+  },
+  {
+   "t": "Kalkine: Anthropic Q3-Zahlen und Lockups",
+   "u": "https://kalkine.com/news/artificial-intelligence/what-is-keeping-anthropic-nasdaqant-among-the-busiest-stocks-near-a-usd-2-trillion-value"
+  },
+  {
+   "t": "FinanceFeeds: Anthropic 158,85 $ im Handel",
+   "u": "https://financefeeds.com/anthropic-stock-near-159-claude-desktops-hidden-umber-finch-test-pulled/"
+  },
+  {
    "t": "Company Chronicle: Börsenschluss 28.12., Chipindex +0,8 %",
    "u": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
   },
@@ -392,38 +413,23 @@
   {
    "t": "FinanceFeeds: Anthropic-Lockups",
    "u": "https://financefeeds.com/anthropic-ant-stock-157-saturday-week-ahead-lock-up-5-january-bull-165-bear-138/"
-  },
-  {
-   "t": "Onmanorama (Reuters): Trump will unterschreiben, China droht",
-   "u": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
-  },
-  {
-   "t": "BeInCrypto: Nvidia baut eigene Modelle",
-   "u": "https://beincrypto.com/nvidia-stock-huang-ai-models-customers"
-  },
-  {
-   "t": "Al Jazeera: Was im Chip-Gesetz steht",
-   "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
-  },
-  {
-   "t": "Distill: Chip-Wochenbriefing 25.12.",
-   "u": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-25"
-  },
-  {
-   "t": "Axios: Trump will das Gesetz unterschreiben",
-   "u": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
   }
  ],
  "lage": [
   {
-   "datum": "28.12.",
-   "titel": "US-Angriff auf Kuba, Börse leicht im Minus",
-   "text": "Die USA griffen über Nacht den Hafen von Havanna an; Trump nannte es einen „Präzisionsschlag“ gegen Kubas Drohnen- und Raketenprogramm, weitere Angriffe seien nicht geplant. S&P 500 −0,16 % auf 7.418,97, Nasdaq −0,38 % auf 25.090,63, Dow −0,11 % auf 50.481,92. Öl ≈ 80 $ je Barrel, Rendite 10-jähriger US-Anleihen 5,04 %."
+   "datum": "29.12.",
+   "titel": "Chipwerte fallen, Micron −4,5 %",
+   "text": "Micron fiel 4,5 % auf 712,35 $, weil die Speicherpreise langsamer steigen und das Pentagon den chinesischen Konkurrenten CXMT von seiner Liste mit Militärverbindungen strich. Der Chip-ETF SMH verlor 1,7 %, Nvidia 1,2 % auf 140,11 $, TSMC 1,6 %. S&P 500 −0,34 % auf 7.393,40, Nasdaq −0,61 % auf 24.936,33, Dow −0,05 % auf 50.455,94."
+  },
+  {
+   "datum": "29.12.",
+   "titel": "Renditen steigen, Exportgesetz tritt Freitag in Kraft",
+   "text": "Die Rendite 10-jähriger US-Anleihen stieg von 5,04 % auf 5,07 %. Das Chip-Exportgesetz wird am Freitag, 1.1., ohne Trumps Unterschrift Gesetz; Chinas Außenministerium fordert den Stopp und droht mit Gegenmaßnahmen. Am 9.2. sollen fünf KI-Chefs vor dem Energie- und Handelsausschuss des Repräsentantenhauses aussagen."
   },
   {
    "datum": "28.12.",
-   "titel": "Chipindex dreht ins Plus, Anthropic gibt nach",
-   "text": "Der Halbleiterindex lag mittags 0,7 % im Minus und schloss 0,8 % im Plus; Broadcom +1,4 %, Micron −1,8 %. Nvidia schloss unverändert bei 141,85 $, TSMC −1,4 % auf 343,30 $, Anthropic −1,8 % auf 154,16 $. Werte für Seltene Erden stiegen stark (USA Rare Earth +13,1 %, Critical Metals +19,4 %)."
+   "titel": "US-Angriff auf Kuba, Börse leicht im Minus",
+   "text": "Die USA griffen über Nacht den Hafen von Havanna an; Trump nannte es einen „Präzisionsschlag“ gegen Kubas Drohnen- und Raketenprogramm, weitere Angriffe seien nicht geplant. S&P 500 −0,16 % auf 7.418,97, Nasdaq −0,38 % auf 25.090,63, Dow −0,11 % auf 50.481,92. Öl ≈ 80 $ je Barrel, Rendite 10-jähriger US-Anleihen 5,04 %."
   },
   {
    "datum": "27.12.",
@@ -441,11 +447,6 @@
    "text": "Jensen Huang sagte im Podcast No Priors, Nvidia wolle bei den fortschrittlichsten KI-Modellen führen; Nemotron 4 kommt Anfang 2027. Laut Wired plant Nvidia 26 Mrd. $ über fünf Jahre für offene Modelle. Huang erwartet, dass OpenAI und Anthropic bei allgemeinen Modellen vorn bleiben."
   },
   {
-   "datum": "25.12.",
-   "titel": "Exportgesetz: Frist bis 1. Januar, höhere Strafen",
-   "text": "Trump hat das Gesetz seit dem 21.12. auf dem Tisch und muss bis 1.1. unterschreiben oder ein Veto einlegen; er hat die Unterschrift zugesagt. Strafen steigen von 300.000 $ auf 1,2 Mio. $ je Verstoß, die Verjährung verdoppelt sich auf 10 Jahre, die stärksten Chips brauchen einen Standortnachweis. China kündigt „entschlossene Gegenmaßnahmen“ an, Japan und die Niederlande haben Einwände (ASML-Ausrüstung)."
-  },
-  {
    "datum": "24.12.",
    "titel": "TSMC beginnt fünftes Werk in Arizona",
    "text": "TSMC hat den Bau seines fünften Werks in Arizona begonnen und plant einen Standort in Brazos County, Texas; die US-Investition wird mit 22,6 Mrd. $ angegeben, vor Ort gibt es Widerstand."
@@ -456,7 +457,7 @@
    "text": "Im verkürzten Handel bis 19 Uhr deutscher Zeit stieg Anthropic um 2,7 % auf 157,05 $, ein neuer Rekordschluss. S&P 500 +0,7 % auf 7.430,92 (höchster Schluss seit 13.11.), Dow +0,9 % auf 50.539,15, Nasdaq +0,6 % auf 25.187,15. Der Halbleiterindex fiel 0,9 % und verlor in der Woche 4,4 %."
   }
  ],
- "branchenStand": "Stand 29.12.2026. Branchen außerhalb deiner Bestände und Watchlist mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
+ "branchenStand": "Stand 30.12.2026. Branchen außerhalb deiner Bestände und Watchlist mit frischem, konkretem Auslöser (alle höchstens 14 Tage alt). Keine Kaufempfehlung.",
  "branchen": [
   {
    "name": "Biotech",
